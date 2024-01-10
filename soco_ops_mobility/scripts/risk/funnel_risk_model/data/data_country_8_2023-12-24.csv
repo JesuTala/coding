@@ -1,0 +1,15 @@
+,driver_uuid,status,city_name,first_completed_trip_timestamp,last_completed_trip_timestamp,days_active,class,pdl,doc_uuid,shared_vins_with_rejected_drivers,same_ids_with_rejected_drivers,shared_devices_with_rejected_drivers
+0,cfb35cf6-4606-4287-81d8-367be8568850,Applied,Buenos Aires,,,,,,,,,4.0
+1,594d5cf4-568c-4482-9f4c-aaafc1cd1898,Active,Buenos Aires,,,,B.1,No,,17.0,0.0,
+2,7b4173ce-d519-4ee1-b78d-0df36aa4550b,Applied,Buenos Aires,,,,,,,,,4.0
+3,c2faa39c-042a-42a6-b7f9-d0ed26677d2b,Active,Ciudad de Santa Fe,,,,B1,No,,3.0,,0.0
+4,1794da0f-64ed-4b93-8265-6ea5fc0b1a69,Applied,Tucuman,,,,,,,3.0,1.0,
+5,a1b2df71-e047-4a8d-90c0-b318ea56c53a,Applied,Buenos Aires,,,,,,,,,4.0
+6,51052995-4549-4206-b2c6-c02ea7125dbe,Active,San Fernando del Valle de Catamarca,2023-12-23 14:39:10.000,2023-12-24 03:48:13.000,0.0,A22 D22,Yes,,26.0,,3.0
+7,51052995-4549-4206-b2c6-c02ea7125dbe,Active,San Fernando del Valle de Catamarca,2023-12-23 14:39:10.000,2023-12-24 03:48:13.000,0.0,A22 D22,Yes,,26.0,,
+8,c7b96162-3d45-46ad-abbc-3607252340d9,Active,Santiago del Estero,2023-12-22 04:36:23.000,2023-12-23 04:20:19.000,1.0,A1.3 B1,No,,,,3.0
+9,8e95263f-3ac3-47b7-b1bc-e4bdd88fc8f1,Active,Santiago del Estero,2023-12-22 04:38:25.000,2023-12-23 04:26:59.000,1.0,A1.3 D1 D3 E1,Yes,,0.0,,3.0
+10,79314b9f-12a1-4cc1-b566-0b24f05bece4,Pending Interview,San Salvador de Jujuy,,,,,,,26.0,,
+11,79314b9f-12a1-4cc1-b566-0b24f05bece4,Pending Interview,San Salvador de Jujuy,,,,,,,26.0,,23.0
+12,1ed352d3-c342-4f5f-bfac-942557fe7b6e,Active,Ciudad de Santa Fe,,,,A2.1 B1,No,,3.0,,2.0
+13,1ed352d3-c342-4f5f-bfac-942557fe7b6e,Active,Ciudad de Santa Fe,,,,A2.1 B1,No,,3.0,,0.0

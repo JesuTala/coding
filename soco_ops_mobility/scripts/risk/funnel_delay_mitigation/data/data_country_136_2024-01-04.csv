@@ -1,0 +1,3 @@
+,driver_uuid,status,driver_flow,last_status_update_timestamp,signup_timestamp,city_name,diftime_h,diftime_d,country_name
+0,872b053e-8e74-4d7d-889b-71ebe0100b23,Pending Interview,P2P,2023-12-31 09:33:45.000,2023-12-20 23:57:05.000,Encarnacion,96,4,Paraguay
+1,d6543649-0985-4ad6-9cb2-64e8fd19ee2a,Pending Interview,P2P,2024-01-02 21:52:33.000,2024-01-02 03:46:44.000,Asuncion,36,1,Paraguay

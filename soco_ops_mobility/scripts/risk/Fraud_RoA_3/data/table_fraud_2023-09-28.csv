@@ -1,0 +1,5 @@
+driver_uuid;city_name;days_in_app;total_life_trips;last_trips;median_distance_km;unique_riders_rate;cash_trip_rate;rejected_date;is_fraudulent
+204b4c8a-4648-4a4f-ac22-fc0195b0ab39;Tucuman;18;182;182;0.0;0.55;1.0;2023-09-28 11:00:55.388;1.0
+242deed0-c1f0-4915-85ed-f96e0071478e;Tucuman;62;103;103;2.4;0.35;0.98;2023-09-28 11:00:55.388;1.0
+999fc91d-8666-41e6-9183-1a884baf3b26;Tucuman;32;170;170;0.0;0.54;1.0;2023-09-28 11:00:55.388;1.0
+c4cccb30-d4fd-4359-adcd-a03a75e46096;Tucuman;20;215;215;2.1;0.75;1.0;2023-09-28 11:00:55.388;1.0

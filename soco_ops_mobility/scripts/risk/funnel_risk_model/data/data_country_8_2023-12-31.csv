@@ -1,0 +1,21 @@
+,driver_uuid,status,city_name,first_completed_trip_timestamp,last_completed_trip_timestamp,days_active,class,pdl,doc_uuid,shared_vins_with_rejected_drivers,same_ids_with_rejected_drivers,shared_devices_with_rejected_drivers
+0,69cc1cb2-3275-4a25-a62b-4c3a39dfeb7d,Applied,Buenos Aires,,,,,,,,,3.0
+1,b5436622-29de-41d6-8687-9a043d82f271,Pending Interview,Corrientes,,,,,,,19.0,,23.0
+2,b5436622-29de-41d6-8687-9a043d82f271,Pending Interview,Corrientes,,,,,,,19.0,,1.0
+3,6e917c61-1ba4-4b74-8c80-7c6cd316b41e,Pending Interview,Buenos Aires,,,,,,,,,3.0
+4,4086b63b-301d-48ac-afeb-a0a8c97d554c,Active,Salta,,,,A1.4 D1 D3 E1,Yes,,,,6.0
+5,4086b63b-301d-48ac-afeb-a0a8c97d554c,Active,Salta,,,,A1.4 D1 D3 E1,Yes,,1.0,,6.0
+6,1a1021f7-bb65-4582-bce5-7291b89da4f0,Applied,Salta,,,,,,,,,5.0
+7,727961ae-666f-4375-8279-01168090d0ba,Waitlisted (Auto-Reactivation),Ciudad de Santa Fe,2023-12-30 00:53:21.000,2023-12-30 02:56:51.000,0.0,,,,2.0,,3.0
+8,1d64e2a2-4a74-4279-bca7-415196ea3102,Active,Bahia Blanca,,,,B.1,No,,2.0,,38.0
+9,eff0e5ab-cbc3-4944-af2c-2e1c3bbbfada,Waitlisted (Auto-Reactivation),Buenos Aires,,,,,,,1.0,,110.0
+10,ac386277-d9a2-44eb-b95d-3daa827b7927,Pending Interview,Buenos Aires,,,,,,,3.0,,
+11,ac386277-d9a2-44eb-b95d-3daa827b7927,Pending Interview,Buenos Aires,,,,,,,3.0,,0.0
+12,eff0e5ab-cbc3-4944-af2c-2e1c3bbbfada,Waitlisted (Auto-Reactivation),Buenos Aires,,,,,,,,,110.0
+13,eff0e5ab-cbc3-4944-af2c-2e1c3bbbfada,Waitlisted (Auto-Reactivation),Buenos Aires,,,,,,,,,3.0
+14,eff0e5ab-cbc3-4944-af2c-2e1c3bbbfada,Waitlisted (Auto-Reactivation),Buenos Aires,,,,,,,1.0,,3.0
+15,d0550286-53dc-4231-8f2d-1d045e0c6beb,Applied,Tucuman,,,,,,,,,5.0
+16,50f8a575-d298-4be7-8220-3d17ee02db4d,Applied,Posadas,,,,,,,,,4.0
+17,fa24fe0c-de3f-4f9c-8574-39e56fbad547,Waitlisted (Auto-Reactivation),Santiago del Estero,,,,,,,3.0,,
+18,484b1eb2-e41a-48da-b042-8baba1da2a2c,Applied,Salta,,,,,,,1.0,0.0,6.0
+19,1f0f8a51-42a8-454d-b963-a083b41d3045,Waitlisted (Auto-Reactivation),Salta,,,,,,,3.0,,

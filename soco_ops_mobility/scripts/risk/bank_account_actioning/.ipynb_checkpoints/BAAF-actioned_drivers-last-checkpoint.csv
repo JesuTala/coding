@@ -1,0 +1,2 @@
+driver_uuid,signup_country_id,signup_country_name,signup_city_id,signup_city_name,firstname,lastname,contact_number,email,signup_timestamp,days_from_su,lifetime_completed_trips,status,token_value,count_fraudsters_token
+b61d6e66-c2ef-465a-93f4-f0781c9e8df5,8,Argentina,1169,Tucuman,ENZO GABRIEL,GARCIA,3812085044,garciaenzoref01@gmail.com,2023-05-18 23:58:22.000,81,0,Waitlisted (Auto-Reactivation),469058ea-5db2-4651-9618-b3747a4e9be8,38

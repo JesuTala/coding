@@ -1,0 +1,3 @@
+driver_uuid,signup_country_id,signup_country_name,signup_city_id,signup_city_name,firstname,lastname,contact_number,email,signup_timestamp,days_from_su,lifetime_completed_trips,status,token_value,count_fraudsters_token
+d4a13a22-a4aa-43bc-acaa-b48c16a35575,8,Argentina,1895,Santiago del Estero,DIEGO HERNAN,MORENO,3815375849,diegomoreno198729@gmail.com,2023-12-27 03:20:43.000,12,80,Active,469058ea-5db2-4651-9618-b3747a4e9be8,43
+56d2139c-b807-4c8c-854b-8c5b3165eb97,8,Argentina,1895,Santiago del Estero,GUILLERMO ADRIAN,RODRIGUEZ,3815336720,guillermoadrian1972@gmail.com,2023-12-02 03:32:06.000,37,45,Waitlisted (Auto-Reactivation),3ef366fc-8808-4b19-82e8-aa7b3cf2d843,23

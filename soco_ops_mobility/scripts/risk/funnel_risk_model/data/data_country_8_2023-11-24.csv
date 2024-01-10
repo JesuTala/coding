@@ -1,0 +1,26 @@
+,driver_uuid,status,first_completed_trip_timestamp,last_completed_trip_timestamp,days_active,class,pdl,doc_uuid,shared_vins_with_rejected_drivers,same_ids_with_rejected_drivers,shared_devices_with_rejected_drivers
+0,259fc053-784d-4e82-81f6-eb7fb0629047,Pending Interview,,,,,,,,3.0,0.0
+1,0aee1536-c59d-41ea-b155-8fce21aadfb1,Applied,,,,,,,0.0,,9.0
+2,4b4479d8-59db-4bfd-a69e-b4f1efd78c5f,Active,,,,B1 B2 D1,Yes,,1.0,,3.0
+3,cadd2364-98fe-4196-8100-3b9e3f7cd807,Pending Interview,,,,,,,62.0,,
+4,f5fc2852-8853-4862-9eca-b1a346833a7c,Applied,,,,,,,,,9.0
+5,f11c9972-ec42-48bb-a042-02c134b94093,Pending Interview,,,,,,,25.0,,
+6,393b4cd4-b63d-4aff-8854-a37a549eddf7,Active,2023-11-23 21:38:17.000,2023-11-24 05:21:06.000,0.0,A.1.4 B.1,No,,2.0,,3.0
+7,080321a3-89ad-4e82-9565-48cc9a5769e2,Applied,,,,,,,,,11.0
+8,4b4479d8-59db-4bfd-a69e-b4f1efd78c5f,Active,,,,B1 B2 D1,Yes,,,,3.0
+9,48a8d44c-a8f9-4382-89bf-0cb680a57ad1,Applied,,,,,,,,,7.0
+10,393b4cd4-b63d-4aff-8854-a37a549eddf7,Active,2023-11-23 21:38:17.000,2023-11-24 05:21:06.000,0.0,A.1.4 B.1,No,,2.0,,5.0
+11,fee32df2-c886-45fc-86b6-30640321f634,Pending Interview,,,,,,,3.0,,72.0
+12,d818bbf3-b8f3-4c80-b6a0-5f044a3c3c48,Active,,,,a.1.2 b.1,No,,3.0,,
+13,9299f463-a5a5-4ec7-baa8-9c8ba882a603,Pending Interview,,,,,,,1.0,,6.0
+14,fee32df2-c886-45fc-86b6-30640321f634,Pending Interview,,,,,,,3.0,,0.0
+15,afe3032c-8b36-4f71-a602-a66017fe1551,Applied,,,,,,,,,6.0
+16,f5708309-9dda-495e-923a-e1bf06469456,Active,,,,B1 B2 D1,Yes,,1.0,,3.0
+17,f5708309-9dda-495e-923a-e1bf06469456,Active,,,,B1 B2 D1,Yes,,0.0,,3.0
+18,ae21794b-618b-4423-a8ce-62fbae6f16a9,Pending Interview,,,,,,,5.0,,1.0
+19,c39578c5-4828-4f27-8d7a-9d7c0b453d22,Active,2023-11-14 14:19:47.000,2023-11-18 17:12:41.000,9.0,A3 B1 B2 D1,Yes,,0.0,,3.0
+20,8db8f963-1a04-4d5e-9d6a-7e23a31174ba,Pending Interview,,,,,,,1.0,,6.0
+21,4825bbd0-8ecf-4800-871d-664906c64b8d,Pending Interview,,,,,,,12.0,,4.0
+22,4825bbd0-8ecf-4800-871d-664906c64b8d,Pending Interview,,,,,,,12.0,,22.0
+23,cb00a89f-e940-4758-9c42-538d9c528146,Pending Interview,,,,,,,0.0,,9.0
+24,1b566815-3861-420b-a6a4-1e26a25b58be,Applied,,,,,,,,,3.0

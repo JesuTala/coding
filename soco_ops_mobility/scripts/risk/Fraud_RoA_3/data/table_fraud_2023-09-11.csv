@@ -1,0 +1,13 @@
+driver_uuid;city_name;time_in_app;total_life_trips;last_trips;median_distance_km;unique_riders_rate;cash_trip_rate;is_fraudulent
+1e2782c3-b037-4f4c-bf57-ce6246f20416;Salta;10;43;43;0.0;0.06;1.0;1.0
+22fe6ac7-2a7e-42d1-bae6-829f803b794e;San Salvador de Jujuy;10;47;47;0.5;0.39;1.0;1.0
+614d20a1-1005-4971-8b15-33535f421fc6;Tucuman;32;65;65;0.0;0.95;1.0;1.0
+6acff3e5-1f23-4089-8885-427ff226b364;Tucuman;31;160;160;0.7;0.81;1.0;1.0
+6cce13de-105f-439d-864f-57b0e2c1f340;Tucuman;33;160;160;0.1;0.1;1.0;1.0
+b5a9ae66-6c38-43d8-a3a1-a4cbc3607d79;Tucuman;41;153;153;0.5;0.74;1.0;1.0
+c2105264-5ba2-4ce8-85e2-e6f49d393b92;Tucuman;29;160;160;0.9;0.68;1.0;1.0
+d231fa7e-c5dd-47c1-9959-4e6471e26e03;Tucuman;37;122;122;0.0;0.26;1.0;1.0
+e8816853-a764-4a7f-aedd-bf994404c584;Tucuman;34;160;160;0.4;0.67;1.0;1.0
+f3668470-35cc-41ec-a4ed-1d488b88bae8;Salta;18;70;70;0.0;0.0;0.99;1.0
+f3a9cc17-ecd2-461e-9f6d-a7c41da0a244;Salta;13;71;71;0.0;0.05;1.0;1.0
+f6cc9e4b-7fe7-473c-9879-581765d8aadd;Salta;13;60;60;0.0;0.43;1.0;1.0

@@ -1,0 +1,19 @@
+,driver_uuid,status,city_name,first_completed_trip_timestamp,last_completed_trip_timestamp,days_active,class,pdl,doc_uuid,shared_vins_with_rejected_drivers,same_ids_with_rejected_drivers,shared_devices_with_rejected_drivers
+0,ad39c56a-2457-433a-85df-090ebea18502,Applied,Mar del Plata,,,,,,,,,5.0
+1,b03106a2-a7bc-4acf-a77e-a84f7d8ced45,Applied,Buenos Aires,,,,,,,,,5.0
+2,b03106a2-a7bc-4acf-a77e-a84f7d8ced45,Applied,Buenos Aires,,,,,,,,,28.0
+3,b0ca9c9c-5f76-428f-a15b-d191f0c1944c,Pending Interview,Salta,,,,,,,3.0,,
+4,b0ca9c9c-5f76-428f-a15b-d191f0c1944c,Pending Interview,Salta,,,,,,,3.0,,0.0
+5,795aac10-e894-4862-86db-04ad222436aa,Applied,Bahia Blanca,,,,,,,,,5.0
+6,af85b793-3f35-4239-959f-88d21e320a03,Applied,Buenos Aires,,,,,,,,,28.0
+7,173ceefe-9bbb-4422-9fbc-2e796e557abd,Active,Buenos Aires,,,,A1.4 B2,No,,42.0,,
+8,40e403f6-9465-4b3f-9faf-e383f4402866,Active,"Cordoba, AR",,,,D3,Yes,,3.0,,2.0
+9,af85b793-3f35-4239-959f-88d21e320a03,Applied,Buenos Aires,,,,,,,,,5.0
+10,40e403f6-9465-4b3f-9faf-e383f4402866,Active,"Cordoba, AR",,,,D3,Yes,,3.0,,
+11,2f48b9e5-ee0a-4409-971a-8c4662d1de82,Applied,Buenos Aires,,,,,,,,,3.0
+12,43a0bb09-74ef-4af9-b01c-f54e53da1d33,Applied,Ciudad de Santa Fe,,,,,,,,,3.0
+13,06eb2621-85f6-4f7c-a4cd-d6efec75d117,Applied,San Fernando del Valle de Catamarca,,,,,,,,,19.0
+14,50a9e674-55e3-4400-8645-8b7f251d0c4f,Applied,Buenos Aires,,,,,,,,,28.0
+15,f6f2bbfb-c63a-4f66-b8ce-4f5ed99d288d,Applied,Tucuman,,,,,,,,,24.0
+16,50a9e674-55e3-4400-8645-8b7f251d0c4f,Applied,Buenos Aires,,,,,,,,,5.0
+17,97cfa295-0057-44f1-aa09-0ef57770802f,Active,Ciudad de Santa Fe,,,,B1,No,,3.0,,3.0

@@ -1,0 +1,61 @@
+,driver_uuid,status,city_name,first_completed_trip_timestamp,last_completed_trip_timestamp,days_active,class,pdl,doc_uuid,shared_vins_with_rejected_drivers,same_ids_with_rejected_drivers,shared_devices_with_rejected_drivers
+0,6a9d6169-7b1f-4c65-a63f-3fc1ca7b62f9,Applied,Buenos Aires,,,,,,,,,4.0
+1,58aa2e4f-22ef-4e2a-b6f1-2e336ec45286,Waitlisted (Auto-Reactivation),Salta,,,,,,,7.0,1.0,3.0
+2,58aa2e4f-22ef-4e2a-b6f1-2e336ec45286,Waitlisted (Auto-Reactivation),Salta,,,,,,,7.0,1.0,8.0
+3,58aa2e4f-22ef-4e2a-b6f1-2e336ec45286,Waitlisted (Auto-Reactivation),Salta,,,,,,,,1.0,3.0
+4,8ee41429-151d-40a5-91ed-a0abe8b01041,Applied,"Cordoba, AR",,,,,,,,,4.0
+5,3db94ab9-f8b4-4591-bf98-0ffa86e6bb5e,Applied,Buenos Aires,,,,,,,,,4.0
+6,228a1c53-21a1-4c0d-bbd0-c7326c87c990,Waitlisted (Auto-Reactivation),Salta,,,,,,,4.0,,0.0
+7,58aa2e4f-22ef-4e2a-b6f1-2e336ec45286,Waitlisted (Auto-Reactivation),Salta,,,,,,,7.0,1.0,2.0
+8,58aa2e4f-22ef-4e2a-b6f1-2e336ec45286,Waitlisted (Auto-Reactivation),Salta,,,,,,,,1.0,8.0
+9,466dc796-156b-48e9-97ea-b513a03a7d0d,Waitlisted (Auto-Reactivation),Costa Atlantica,,,,,,,3.0,,1.0
+10,f4141f6f-0085-44ed-a13c-feb2ab768eef,Active,Ciudad de Santa Fe,,,,D1,Yes,,7.0,,
+11,f2c7810c-3a68-4391-9338-caddaebbb6b1,Applied,Buenos Aires,,,,,,,,,3.0
+12,ddfa3dfd-5b12-4c2e-bd1c-a77e1c9075d6,Waitlisted (Auto-Reactivation),Salta,,,,,,,,,3.0
+13,c5f09d4c-6a16-4a52-9253-a6afe3988ada,Applied,Buenos Aires,,,,,,,,,3.0
+14,466dc796-156b-48e9-97ea-b513a03a7d0d,Waitlisted (Auto-Reactivation),Costa Atlantica,,,,,,,3.0,,
+15,24b89aae-b51a-4dee-86aa-6d79b28dace8,Applied,Bahia Blanca,,,,,,,,,4.0
+16,f4141f6f-0085-44ed-a13c-feb2ab768eef,Active,Ciudad de Santa Fe,,,,D1,Yes,,7.0,,2.0
+17,172ae3fb-9b75-4e82-9e89-a4e647b1de65,Applied,Bahia Blanca,,,,,,,,,4.0
+18,a8736896-cb0e-45c1-aff0-17edb77af7b4,Applied,Bahia Blanca,,,,,,,22.0,,0.0
+19,9984ffbf-8dc0-4c8a-b60e-d9720f424f31,Applied,Bahia Blanca,,,,,,,22.0,,2.0
+20,8f935d28-a721-43d4-b20f-fc2b722f8865,Waitlisted (Auto-Reactivation),Salta,,,,,,,3.0,,
+21,8f935d28-a721-43d4-b20f-fc2b722f8865,Waitlisted (Auto-Reactivation),Salta,,,,,,,3.0,,0.0
+22,fbef9de2-3bde-4649-a50d-52277f9d1252,Applied,Bahia Blanca,,,,,,,4.0,,7.0
+23,7760f3f2-42af-4ac0-b9ee-bd3234dc229a,Applied,Bahia Blanca,,,,,,,4.0,,0.0
+24,9571b5a1-8dd4-40f3-9823-6756d990dc58,Applied,Bahia Blanca,,,,,,,,,4.0
+25,55cd593d-8747-4f3e-a0e5-491d3ec4ed6c,Applied,Mendoza,,,,,,,,,3.0
+26,6e28eba7-77c9-4bfa-b558-6b777841912a,Applied,Necochea,,,,,,,,1.0,4.0
+27,0c088b16-c0a3-4ba7-8e85-6656f2a3edb4,Waitlisted (Auto-Reactivation),Salta,,,,,,,1.0,,3.0
+28,8619a447-a8f2-42b4-ae57-9f65067bd705,Active,Buenos Aires,,,,A.2 B.1 D.1,Yes,,0.0,,114.0
+29,a49ca887-10b2-426b-9401-d11dc9b29fba,Applied,Buenos Aires,,,,,,,,,3.0
+30,fa4893e8-4338-46ab-adfc-bf348dbf9ff1,Applied,Buenos Aires,,,,,,,,,3.0
+31,9d2d9755-e47d-4ef4-b2c6-89bef7bb1320,Applied,Bahia Blanca,,,,,,,22.0,,0.0
+32,97cdf2e8-a2bf-450d-816b-6855c229992e,Applied,Bahia Blanca,,,,,,,,,4.0
+33,fc99d7da-0894-4cbb-b0f0-4ab1cc81eae3,Waitlisted (Auto-Reactivation),Salta,,,,,,,0.0,,3.0
+34,b545f185-39f4-4ed4-b4bd-aa99c4d557f9,Active,Formosa,2023-12-26 20:30:30.000,2024-01-04 14:05:07.000,11.0,BA,No,,3.0,,
+35,b545f185-39f4-4ed4-b4bd-aa99c4d557f9,Active,Formosa,2023-12-26 20:30:30.000,2024-01-04 14:05:07.000,11.0,BA,No,,3.0,,0.0
+36,b545f185-39f4-4ed4-b4bd-aa99c4d557f9,Active,Formosa,2023-12-26 20:30:30.000,2024-01-04 14:05:07.000,11.0,BA,No,,3.0,,1.0
+37,70e144fe-6391-4c5c-81f7-e12914623c46,Active,Bahia Blanca,2024-01-07 05:41:08.000,2024-01-07 07:59:26.000,0.0,B1,No,,4.0,,6.0
+38,6e2e3557-2d4c-4f6b-b7f8-2dc21319569e,Waitlisted (Auto-Reactivation),Bahia Blanca,,,,,,,22.0,1.0,2.0
+39,70e144fe-6391-4c5c-81f7-e12914623c46,Active,Bahia Blanca,2024-01-07 05:41:08.000,2024-01-07 07:59:26.000,0.0,B1,No,,4.0,,0.0
+40,6e2e3557-2d4c-4f6b-b7f8-2dc21319569e,Waitlisted (Auto-Reactivation),Bahia Blanca,,,,,,,22.0,1.0,42.0
+41,3c7720f6-6539-4e82-88f3-9da7a9c58235,Applied,Buenos Aires,,,,,,,,,3.0
+42,84638887-a61c-4cd6-b68e-e84dfabdde0f,Applied,Salta,,,,,,,,,3.0
+43,fb72fa1e-f45d-490f-a670-6bf10e2ed368,Applied,Mendoza,,,,,,,,,5.0
+44,3826e839-0901-4949-a093-05bccca85969,Waitlisted (Auto-Reactivation),Salta,,,,,,,3.0,,
+45,3826e839-0901-4949-a093-05bccca85969,Waitlisted (Auto-Reactivation),Salta,,,,,,,3.0,,0.0
+46,24ced5c2-5400-4348-bfd1-d3f25b9e6f20,Pending Interview,Buenos Aires,,,,,,,8.0,,0.0
+47,42874214-5351-4f49-a39b-53d4fe9c19d5,Applied,Buenos Aires,,,,,,,,,28.0
+48,24ced5c2-5400-4348-bfd1-d3f25b9e6f20,Pending Interview,Buenos Aires,,,,,,,8.0,,2.0
+49,53fdbeaf-5ea3-4e34-8ffd-674fec01aec2,Applied,Bahia Blanca,,,,,,,22.0,,0.0
+50,f13cf34b-289d-43f5-bcf3-b6d1953ec2d1,Waitlisted (Auto-Reactivation),Salta,2024-01-04 02:22:01.000,2024-01-06 03:36:48.000,2.0,,,,2.0,,5.0
+51,7b0b923d-b7b8-4386-8c63-a8ab2a862357,Waitlisted (Auto-Reactivation),Salta,,,,,,,1.0,,3.0
+52,9b8b64b6-02ef-4f16-b68f-98baf2429bf7,Applied,Bahia Blanca,,,,,,,22.0,,2.0
+53,0000d4d5-d4a2-4424-8493-7a12926edb56,Applied,Bahia Blanca,,,,,,,4.0,,4.0
+54,b9b9aa32-bb25-498d-bc9a-5158b29d52cb,Waitlisted (Auto-Reactivation),Buenos Aires,2023-12-17 23:45:17.000,2023-12-22 21:31:41.000,20.0,,,,3.0,,
+55,42a86f04-2b67-4dc0-a40d-a9fb4e820027,Applied,Bahia Blanca,,,,,,,,,4.0
+56,1ca3fe7f-cb37-49fb-8620-3543575e94a5,Waitlisted (Auto-Reactivation),Salta,,,,,,,4.0,,
+57,268cc03a-831e-4e25-bcac-79edef02caba,Applied,Buenos Aires,,,,,,,,,4.0
+58,952cf2c9-ffff-4138-aa2b-8701d98c352b,Applied,Santiago del Estero,,,,,,,,,3.0
+59,fdc64fd5-6b8b-4306-bf60-080b56eccd99,Waitlisted (Auto-Reactivation),Salta,,,,,,,,,3.0

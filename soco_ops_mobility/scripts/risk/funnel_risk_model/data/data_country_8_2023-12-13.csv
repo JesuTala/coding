@@ -1,0 +1,7 @@
+,driver_uuid,status,city_name,first_completed_trip_timestamp,last_completed_trip_timestamp,days_active,class,pdl,doc_uuid,shared_vins_with_rejected_drivers,same_ids_with_rejected_drivers,shared_devices_with_rejected_drivers
+0,26cd5c2b-06c5-43d8-9ac1-e883838783e2,Pending Interview,Salta,,,,,,,5.0,,0
+1,26cd5c2b-06c5-43d8-9ac1-e883838783e2,Pending Interview,Salta,,,,,,,5.0,,2
+2,0fbed281-10a0-43f3-ab18-9d987a9c1c31,Applied,Ushuaia,,,,,,,,,3
+3,80ec8dae-8a77-4590-a1f4-ea17a880d729,Applied,Bahia Blanca,,,,,,,,,4
+4,b01c8a66-c60c-438c-abb3-f7fdd4794772,Applied,Tucuman,,,,,,,,,3
+5,853d7b30-01ec-4047-b589-eb8b7d409320,Applied,Buenos Aires,,,,,,,,,6

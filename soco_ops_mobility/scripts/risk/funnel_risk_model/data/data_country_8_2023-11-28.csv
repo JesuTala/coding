@@ -1,0 +1,8 @@
+,driver_uuid,status,city_name,first_completed_trip_timestamp,last_completed_trip_timestamp,days_active,class,pdl,doc_uuid,shared_vins_with_rejected_drivers,same_ids_with_rejected_drivers,shared_devices_with_rejected_drivers
+0,04298548-9040-4d24-89e5-8ebfc4143546,Applied,Tucuman,,,,,,,,,5
+1,4a7f2d27-5fa3-41c2-83ae-32df07179e7a,Applied,Salta,,,,,,,,,4
+2,7cb26a7f-0220-47fa-a8ce-f4dd853ad3d7,Applied,Salta,,,,,,,,,8
+3,7788a7f2-5ff1-4369-9016-9a8f313da3f4,Applied,Buenos Aires,,,,,,,,,8
+4,7cb26a7f-0220-47fa-a8ce-f4dd853ad3d7,Applied,Salta,,,,,,,,,10
+5,5e75c43f-4d5c-4ca6-85e1-b13f1e456743,Active,Santiago del Estero,,,,B1,No,,,,3
+6,8bd9011c-cd06-41fa-85da-b9c20ee4f1d4,Applied,Comodoro Rivadavia,,,,,,,3.0,,3

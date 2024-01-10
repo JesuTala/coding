@@ -1,0 +1,3 @@
+driver_uuid;city_name;days_in_app;total_life_trips;last_trips;median_distance_km;unique_riders_rate;cash_trip_rate;rejected_date;is_fraudulent
+58ceb8ad-1aa3-4e77-9e9a-f46d475f5f9b;Tucuman;29;123;123;0.3;0.84;0.95;2023-11-25 03:00:22.877;1.0
+a13b876a-ee38-4710-a2e5-44b566285443;Corrientes;8;81;81;1.6;0.44;0.99;2023-11-25 03:00:22.877;1.0

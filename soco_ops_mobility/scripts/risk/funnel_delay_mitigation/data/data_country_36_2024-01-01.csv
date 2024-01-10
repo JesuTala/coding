@@ -1,0 +1,51 @@
+,driver_uuid,status,driver_flow,last_status_update_timestamp,signup_timestamp,city_name,diftime_h,diftime_d,country_name
+0,667fcc52-be53-4cfb-a066-0cd626db3a78,Pending Interview,P2P,2023-12-11 16:38:58.000,2023-12-06 21:00:21.000,Santiago,497,20,Chile
+1,04631f40-7aea-4eaf-9a75-7aae81cb7697,Pending Interview,P2P,2023-12-29 12:26:55.000,2023-12-28 02:30:28.000,Santiago,69,2,Chile
+2,8b46e92c-efae-4cfd-9bd3-1630950c982c,Pending Interview,P2P,2023-12-28 15:19:07.000,2023-12-27 05:46:30.000,Santiago,90,3,Chile
+3,41b6165b-3513-4743-8a17-e5dc95d2f3f3,Pending Interview,P2P,2023-12-27 19:53:56.000,2023-12-05 19:51:14.000,Puerto Montt,110,4,Chile
+4,8ee7d97e-aa95-4e7e-9ed4-0bb2c13e67e0,Pending Interview,P2P,2023-12-31 01:53:29.000,2023-12-26 21:50:07.000,Rancagua,32,1,Chile
+5,cb89369e-291b-4e50-9a9e-28bb66e07c61,Pending Interview,P2P,2023-12-29 18:15:15.000,2023-12-27 16:29:20.000,Concepcion,63,2,Chile
+6,6eaa2ae5-3dfc-4ec4-8799-21260737265c,Pending Interview,P2P,2023-12-28 18:29:33.000,2023-12-27 14:05:55.000,Santiago,87,3,Chile
+7,250b39e6-4a8b-4018-85ab-99e0af7435a8,Pending Interview,P2P,2023-12-29 17:34:36.000,2023-12-27 16:23:52.000,Antofagasta,64,2,Chile
+8,e71036ff-33d7-47a8-b88e-e30ace361a23,Pending Interview,Logistics,2023-12-29 18:36:21.000,2023-12-29 17:31:10.000,Santiago,63,2,Chile
+9,1fb33fc3-46dd-4583-a2db-69db12a96fb0,Pending Interview,P2P,2023-12-29 13:04:25.000,2023-12-26 21:34:22.000,Santiago,68,2,Chile
+10,235d8bfe-0646-43ec-a0d0-4f3109611a20,Pending Interview,Logistics,2023-12-30 19:08:47.000,2023-12-30 03:31:14.000,Santiago,38,1,Chile
+11,0f7b03ca-6f92-4d3f-856c-9db31c36b3f0,Pending Interview,P2P,2023-12-30 17:52:13.000,2023-12-26 20:04:44.000,Santiago,40,1,Chile
+12,2b81fff1-b6a3-4884-925f-523c09a56399,Pending Interview,P2P,2023-12-29 18:09:17.000,2023-12-28 13:36:40.000,Calama,63,2,Chile
+13,9049b0c8-3b4e-4727-9866-be34a04612ea,Pending Interview,P2P,2023-12-30 19:29:05.000,2023-12-29 18:48:58.000,La Serena,38,1,Chile
+14,9c23b243-fded-4bf4-b155-ecf79880ef79,Pending Interview,P2P,2023-12-29 15:37:25.000,2023-12-27 19:34:15.000,Santiago,66,2,Chile
+15,977c30c3-99c7-4e52-9f4c-2cc5b407b89f,Pending Interview,P2P,2023-12-29 04:49:26.000,2023-12-27 22:55:14.000,Santiago,77,3,Chile
+16,10e74d70-f754-42c7-8e52-9e2d0e11f3ee,Pending Interview,P2P,2023-12-27 16:24:46.000,2023-12-15 02:26:55.000,Santiago,113,4,Chile
+17,51da6867-a625-43d2-a860-ac7dee0ec332,Pending Interview,P2P,2023-12-30 15:59:54.000,2023-12-29 15:34:09.000,La Serena,42,1,Chile
+18,5fc6a03d-3f4a-4533-9081-6afea7f318fe,Pending Interview,P2P,2023-12-30 16:58:36.000,2023-12-27 01:21:23.000,Osorno,41,1,Chile
+19,0e661bbf-f181-40d0-af72-af245e595f1d,Pending Interview,Logistics,2023-12-29 12:14:52.000,2023-12-21 06:29:46.000,Santiago,69,2,Chile
+20,8026d547-f5a9-472d-9fc4-e19aa35b960c,Pending Interview,P2P,2023-12-28 19:56:11.000,2023-12-27 17:13:05.000,Iquique,86,3,Chile
+21,d7cd3529-ad1d-45f0-b32e-d1a5b4796dee,Pending Interview,P2P,2023-12-30 13:00:07.000,2023-12-01 21:15:35.000,Santiago,45,1,Chile
+22,0f560ff2-830d-43ed-b45f-64f2198f1cf6,Pending Interview,P2P,2023-12-30 13:00:16.000,2023-12-02 03:48:25.000,Concepcion,45,1,Chile
+23,a9a2bbd3-1efe-4acf-bcaa-fd4be09d8bcc,Pending Interview,UberEats,2023-12-27 05:08:36.000,2023-12-17 06:39:32.000,Santiago,124,5,Chile
+24,c310c022-1666-471d-b1df-c7d3d0f461d5,Pending Interview,P2P,2023-12-24 16:45:33.000,2023-12-11 19:39:35.000,Santiago,185,7,Chile
+25,c4a676f1-8268-4e29-b407-77cc888b371e,Pending Interview,Fleet,2023-12-29 21:10:24.000,2023-12-28 00:38:30.000,Santiago,60,2,Chile
+26,cc89e3be-6b91-4339-8cf4-7509ac9c3ebb,Pending Interview,P2P,2023-12-29 19:07:47.000,2023-12-28 17:23:48.000,Santiago,62,2,Chile
+27,e651039f-bdf6-4715-b205-9a9e1745cb8e,Pending Interview,P2P,2023-12-30 15:18:13.000,2023-12-28 11:54:06.000,Santiago,42,1,Chile
+28,28c748f6-5920-450c-b1c2-2aca58f98165,Pending Interview,P2P,2023-12-30 04:17:14.000,2023-12-14 03:12:09.000,Santiago,53,2,Chile
+29,d508dde5-327a-45bd-b6ea-385d841776f7,Pending Interview,P2P,2023-12-30 15:27:05.000,2023-12-27 10:09:32.000,Punta Arenas,42,1,Chile
+30,7f8a6aa1-cf6e-4723-9d72-dfca562d4046,Pending Interview,P2P,2023-12-30 18:50:00.000,2023-12-22 02:06:24.000,Valparaiso,39,1,Chile
+31,91ae2ad0-9866-4405-8afa-16d85b013662,Pending Interview,P2P,2023-12-29 12:49:01.000,2023-12-27 15:21:52.000,Rancagua,69,2,Chile
+32,873f4422-ba07-47b9-b6f4-9503a48a9dfd,Pending Interview,Logistics,2023-12-27 21:18:37.000,2023-12-17 17:21:45.000,Santiago,108,4,Chile
+33,7f52da0e-fb1b-4d33-9506-0ad71107560d,Pending Interview,P2P,2023-12-29 16:02:25.000,2023-12-28 13:23:41.000,Temuco,66,2,Chile
+34,249ebfbf-a538-4707-b3a9-61805d3e3bfc,Pending Interview,UberEats,2023-12-30 16:53:23.000,2023-12-30 11:55:21.000,Santiago,41,1,Chile
+35,4ee4475c-f486-4778-877c-f4514b23775b,Pending Interview,Fleet,2023-12-30 16:35:07.000,2023-12-24 00:48:11.000,Santiago,41,1,Chile
+36,f99b34db-5e80-40a0-90ae-db34ef989196,Pending Interview,UberEats,2023-12-28 00:53:53.000,2023-12-26 22:23:12.000,Santiago,105,4,Chile
+37,4d0f6b18-4854-407f-b9ef-1d58890b04e4,Pending Interview,Motorbike,2023-12-20 21:16:11.000,2023-12-15 17:27:03.000,Santiago,276,11,Chile
+38,fe1564e0-ed5c-4cf4-8c25-ba726388ebe3,Pending Interview,Taxi,2023-12-29 16:18:03.000,2023-12-28 13:35:51.000,Santiago,65,2,Chile
+39,78c5af3c-a7dc-4d1d-9585-25899c3b8660,Pending Interview,P2P,2023-12-30 12:59:30.000,2023-12-23 15:31:05.000,Santiago,45,1,Chile
+40,d5624fe8-aec0-4038-944b-d794611fa43c,Pending Interview,P2P,2023-12-27 18:47:53.000,2023-12-26 12:14:05.000,Santiago,111,4,Chile
+41,8fa95886-bda0-40ec-a6dc-986509e05ea4,Pending Interview,UberEats,2023-12-28 05:28:28.000,2023-12-26 20:20:59.000,Talca,100,4,Chile
+42,bed91fc1-362a-4707-bf00-cb4ea4212b93,Pending Interview,P2P,2023-12-28 16:26:57.000,2023-12-27 14:59:24.000,Puerto Montt,89,3,Chile
+43,a4cd799d-56e7-425a-99d5-59dbefb591bd,Pending Interview,P2P,2023-12-29 18:07:46.000,2023-12-28 16:27:34.000,Santiago,63,2,Chile
+44,0c63869c-a9fb-4429-a862-81ee742d7616,Pending Interview,P2P,2023-12-29 19:48:45.000,2023-12-27 18:15:21.000,Valparaiso,62,2,Chile
+45,28fb4a82-82ad-4e80-8053-8fa320f7ca2a,Pending Interview,P2P,2023-12-23 16:47:16.000,2023-12-12 17:16:33.000,Concepcion,209,8,Chile
+46,27d4c27c-cc8a-4455-92c9-368c2f919ba2,Pending Interview,P2P,2023-12-30 04:17:27.000,2023-12-20 16:28:14.000,Santiago,53,2,Chile
+47,d0724dfd-875e-4a14-8a60-9b5cc46ca637,Pending Interview,P2P,2023-12-27 19:53:44.000,2023-12-02 15:39:14.000,Santiago,110,4,Chile
+48,b749cce6-aa9d-4c51-a5f2-079bdee04c00,Pending Interview,Logistics,2023-12-27 07:27:26.000,2023-12-27 01:39:54.000,Valparaiso,122,5,Chile
+49,5f7736b4-23f4-43b6-beb0-0d8ce1df98bb,Pending Interview,P2P,2023-12-29 18:04:01.000,2023-12-28 15:39:24.000,Puerto Montt,63,2,Chile

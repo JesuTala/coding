@@ -1,0 +1,40 @@
+,driver_uuid,status,city_name,first_completed_trip_timestamp,last_completed_trip_timestamp,days_active,class,pdl,doc_uuid,shared_vins_with_rejected_drivers,same_ids_with_rejected_drivers,shared_devices_with_rejected_drivers
+0,26faa1f4-2572-4aa8-84b8-5009412416ee,Waitlisted (Auto-Reactivation),Ciudad de Santa Fe,2023-10-09 20:07:14.000,2023-10-10 20:59:31.000,58.0,,,,2.0,,3.0
+1,e26e0fe1-0f82-4693-9b49-ad5cb0c80408,Active,Buenos Aires,2023-12-02 10:20:00.000,2023-12-05 05:55:03.000,4.0,B1,No,,,,3.0
+2,c6686707-f927-4a09-83e5-4f870b68777d,Active,Buenos Aires,2023-12-05 21:55:28.000,2023-12-06 21:57:47.000,1.0,A.1.4 B.1,No,,2.0,,17.0
+3,c6686707-f927-4a09-83e5-4f870b68777d,Active,Buenos Aires,2023-12-05 21:55:28.000,2023-12-06 21:57:47.000,1.0,A.1.4 B.1,No,,2.0,,3.0
+4,89e36488-a046-4b3e-b5fa-7710c099a343,Waitlisted (Auto-Reactivation),Salta,2023-11-10 23:21:05.000,2023-11-11 05:18:07.000,26.0,,,,3.0,,
+5,89e36488-a046-4b3e-b5fa-7710c099a343,Waitlisted (Auto-Reactivation),Salta,2023-11-10 23:21:05.000,2023-11-11 05:18:07.000,26.0,,,,3.0,,0.0
+6,4dc0bbe9-ad26-45c4-ac1b-9ef9137df91d,Waitlisted (Auto-Reactivation),Salta,2023-11-16 23:45:03.000,2023-11-17 16:10:37.000,20.0,,,,3.0,,1.0
+7,4dc0bbe9-ad26-45c4-ac1b-9ef9137df91d,Waitlisted (Auto-Reactivation),Salta,2023-11-16 23:45:03.000,2023-11-17 16:10:37.000,20.0,,,,3.0,,
+8,d9739615-fc59-4779-b439-8004a2d1ec6d,Applied,Tucuman,,,,,,,,,3.0
+9,4dc0bbe9-ad26-45c4-ac1b-9ef9137df91d,Waitlisted (Auto-Reactivation),Salta,2023-11-16 23:45:03.000,2023-11-17 16:10:37.000,20.0,,,,3.0,,0.0
+10,a7639e2b-9572-4211-a83a-d2c804732d81,Waitlisted (Auto-Reactivation),Buenos Aires,,,,,,,,,3.0
+11,9ed75f05-a012-400c-9feb-94ad01be9cfc,Active,Buenos Aires,,,,A.1.2 B.1 D.1 D.3 D.4,Yes,,0.0,,79.0
+12,7191330a-9338-42bd-be41-a2d521280a7f,Applied,Buenos Aires,,,,,,,,,3.0
+13,13f17be7-6d53-47a1-bf38-6f1de8d7daf4,Active,Salta,2023-10-19 21:54:48.000,2023-10-19 23:45:13.000,48.0,D1 D3,Yes,,3.0,,
+14,04b5a093-991d-43ca-a6ec-bdebf7dddbe6,Active,San Salvador de Jujuy,,,,A1.4 E1,No,,3.0,0.0,
+15,41ed7339-4f9d-4bf9-a441-8bf2e800cbe0,Waitlisted (Auto-Reactivation),Salta,2023-11-16 22:33:12.000,2023-11-17 14:50:01.000,20.0,,,,3.0,,
+16,41ed7339-4f9d-4bf9-a441-8bf2e800cbe0,Waitlisted (Auto-Reactivation),Salta,2023-11-16 22:33:12.000,2023-11-17 14:50:01.000,20.0,,,,3.0,,0.0
+17,402e1187-6b64-42f8-a044-87dd0535a106,Waitlisted (Auto-Reactivation),Ciudad de Santa Fe,2023-10-05 15:21:43.000,2023-10-08 13:50:32.000,62.0,,,,2.0,,3.0
+18,7e6865f2-0f93-46be-9c6a-7da99825a55a,Pending Interview,Buenos Aires,,,,,,,,,7.0
+19,03d6cea4-6993-4625-b15d-b1d0df93c8a6,Pending Interview,Buenos Aires,,,,,,,6.0,,0.0
+20,c3345b27-4fc3-4bfd-817d-a01ce20c0607,Pending Interview,Buenos Aires,,,,,,,5.0,,2.0
+21,6d185ca0-a2df-48f3-85b9-ceca34a9a1a4,Active,Corrientes,,,,A.2.1 D.1,Yes,,3.0,,5.0
+22,a2ca2390-21d1-4e07-8321-18312dd44802,Applied,Tucuman,,,,,,,,,3.0
+23,7a238343-fd03-4b1f-8e99-2fb53bdc88c2,Active,Corrientes,,,,A.2.1 D.1,Yes,,3.0,,1.0
+24,6d185ca0-a2df-48f3-85b9-ceca34a9a1a4,Active,Corrientes,,,,A.2.1 D.1,Yes,,3.0,,4.0
+25,67ea5b9e-c872-4860-9318-59ed22916e73,Applied,Buenos Aires,,,,,,,,,3.0
+26,7a238343-fd03-4b1f-8e99-2fb53bdc88c2,Active,Corrientes,,,,A.2.1 D.1,Yes,,6.0,,3.0
+27,7a238343-fd03-4b1f-8e99-2fb53bdc88c2,Active,Corrientes,,,,A.2.1 D.1,Yes,,6.0,,1.0
+28,7a238343-fd03-4b1f-8e99-2fb53bdc88c2,Active,Corrientes,,,,A.2.1 D.1,Yes,,6.0,,0.0
+29,7a238343-fd03-4b1f-8e99-2fb53bdc88c2,Active,Corrientes,,,,A.2.1 D.1,Yes,,3.0,,3.0
+30,7a238343-fd03-4b1f-8e99-2fb53bdc88c2,Active,Corrientes,,,,A.2.1 D.1,Yes,,6.0,,
+31,7a238343-fd03-4b1f-8e99-2fb53bdc88c2,Active,Corrientes,,,,A.2.1 D.1,Yes,,3.0,,
+32,7a238343-fd03-4b1f-8e99-2fb53bdc88c2,Active,Corrientes,,,,A.2.1 D.1,Yes,,3.0,,0.0
+33,025dab9b-90d1-47a2-ab28-dc70f3e6027a,Applied,Tucuman,,,,,,,,,15.0
+34,45e38bfb-0e0a-4c6c-8145-10f23ead5839,Applied,Buenos Aires,,,,,,,,,17.0
+35,22790910-9609-460b-a33f-dcaaeb7a3714,Pending Interview,Tucuman,,,,,,,3.0,1.0,
+36,a062e5d8-fb75-4f54-809c-0616857bc098,Applied,Puerto Iguazu,,,,,,,,,6.0
+37,487ddc76-3ae2-4d0f-a68f-b1cb0990b2a5,Waitlisted (Auto-Reactivation),Ciudad de Santa Fe,2023-10-18 22:12:01.000,2023-10-20 01:14:06.000,49.0,,,,1.0,,3.0
+38,fb472b3b-f88a-479e-9eb6-77122dd60e2e,Active,Ciudad de Santa Fe,2023-12-06 10:16:04.000,2023-12-07 10:48:52.000,0.0,A2.1 B1,No,,2.0,,3.0

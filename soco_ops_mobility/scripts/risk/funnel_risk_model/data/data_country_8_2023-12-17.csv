@@ -1,0 +1,65 @@
+,driver_uuid,status,city_name,first_completed_trip_timestamp,last_completed_trip_timestamp,days_active,class,pdl,doc_uuid,shared_vins_with_rejected_drivers,same_ids_with_rejected_drivers,shared_devices_with_rejected_drivers
+0,5cd98b59-dbad-4e85-930f-240bdee6395f,Waitlisted (Auto-Reactivation),Salta,2023-11-28 00:04:28.000,2023-11-28 14:55:01.000,18.0,,,,,,7.0
+1,dea78bf3-faa5-422d-a321-19a22ab961be,Waitlisted (Auto-Reactivation),Buenos Aires,2023-11-23 00:05:00.000,2023-11-23 00:05:00.000,23.0,,,,3.0,,
+2,30e5cc99-58a1-4f5f-9b15-ecba0384b080,Waitlisted (Auto-Reactivation),Salta,2023-11-28 00:03:49.000,2023-11-28 14:53:37.000,18.0,,,,,,7.0
+3,73185714-e47b-4708-bd44-5d9166ee4fbc,Waitlisted (Auto-Reactivation),Buenos Aires,2023-12-14 22:48:24.000,2023-12-16 13:44:04.000,2.0,,,,0.0,,6.0
+4,c820b543-7547-4870-b2db-01a9ad7429cf,Waitlisted (Auto-Reactivation),Salta,,,,,,,3.0,,
+5,b557691c-0011-43fc-b2f5-bfd52fcfe233,Active,Ciudad de Santa Fe,,,,A2.1 B1,No,,3.0,,3.0
+6,6fd65557-1497-42d7-baa2-04a7fd6a2375,Applied,Ciudad de Santa Fe,,,,,,,2.0,,3.0
+7,ba444118-17a5-4a81-941e-53b672840837,Waitlisted (Auto-Reactivation),Salta,2023-11-28 01:23:59.000,2023-11-28 16:09:23.000,18.0,,,,1.0,,7.0
+8,c820b543-7547-4870-b2db-01a9ad7429cf,Waitlisted (Auto-Reactivation),Salta,,,,,,,3.0,,6.0
+9,5fd345a6-5ebd-4a67-9e90-9044d1dfb670,Applied,Rio Cuarto,,,,,,,,1.0,3.0
+10,fdf11b2a-c8cf-4771-8db7-6ac6a1b7a330,Waitlisted (Auto-Reactivation),Ciudad de Santa Fe,,,,,,,0.0,,5.0
+11,20d683e1-f306-4598-967d-719a424270ee,Active,Salta,2023-12-17 01:16:21.000,2023-12-17 01:47:46.000,0.0,A1.3 B1,No,,3.0,,
+12,2ed2cd5a-cd65-48ee-98d2-11f750056c58,Waitlisted (Auto-Reactivation),Santiago del Estero,2023-11-12 19:11:05.000,2023-11-12 23:10:42.000,34.0,,,,,0.0,3.0
+13,33b23d51-979f-4bd6-84b9-9db335bf31e4,Waitlisted (Auto-Reactivation),Tucuman,,,,,,,,0.0,3.0
+14,33b23d51-979f-4bd6-84b9-9db335bf31e4,Waitlisted (Auto-Reactivation),Tucuman,,,,,,,,0.0,20.0
+15,a23389c8-044d-45b9-b23d-6fe16a9a0e81,Waitlisted (Auto-Reactivation),Buenos Aires,2023-12-15 11:37:34.000,2023-12-16 12:19:22.000,1.0,,,,2.0,,6.0
+16,a781142a-21b1-48a5-82ec-499525378c88,Waitlisted (Auto-Reactivation),Rosario,2023-11-18 14:24:21.000,2023-11-21 17:49:29.000,28.0,,,,4.0,2.0,4.0
+17,63f4e76d-7c59-42fb-bb0d-ced982d83100,Applied,Ciudad de Santa Fe,,,,,,,,,3.0
+18,464a8e8d-e465-45af-b426-3fc36d325d88,Active,San Fernando del Valle de Catamarca,2023-12-16 17:15:12.000,2023-12-17 01:25:50.000,0.0,A22 D22,Yes,,16.0,,
+19,464a8e8d-e465-45af-b426-3fc36d325d88,Active,San Fernando del Valle de Catamarca,2023-12-16 17:15:12.000,2023-12-17 01:25:50.000,0.0,A22 D22,Yes,,16.0,,17.0
+20,26f6b311-c9fa-47f1-9d9f-890881409ed4,Waitlisted (Auto-Reactivation),Parana,,,,,,,2.0,,3.0
+21,1841c4db-2fad-4ca7-9fcb-a09037ba4b4e,Active,Salta,,,,A1.2 B1,No,,1.0,,3.0
+22,b66fabcf-bbfd-4de5-844f-29c6881b74b6,Waitlisted (Auto-Reactivation),San Salvador de Jujuy,,,,,,,5.0,0.0,
+23,e128a634-4d5e-49c7-8319-f827a47e8577,Waitlisted (Auto-Reactivation),Santiago del Estero,2023-11-12 19:04:32.000,2023-11-12 23:03:02.000,34.0,,,,4.0,0.0,
+24,bee62c59-9d92-4634-8467-64f94d99fd8d,Active,Ciudad de Santa Fe,2023-12-16 03:50:47.000,2023-12-17 02:53:19.000,0.0,B1,No,,2.0,,3.0
+25,42b84575-6962-4e7b-accc-3e7e9307a03b,Applied,Buenos Aires,,,,,,,,,7.0
+26,fde0442f-eb54-4ca1-b0dc-9940bd3337b4,Pending Interview,Buenos Aires,,,,,,,2.0,,3.0
+27,aec5697b-82ab-4619-9b16-640effd98267,Waitlisted (Auto-Reactivation),Salta,,,,,,,4.0,,
+28,b66fabcf-bbfd-4de5-844f-29c6881b74b6,Waitlisted (Auto-Reactivation),San Salvador de Jujuy,,,,,,,5.0,0.0,2.0
+29,b176d328-82d1-4244-aa70-b966d8d06a06,Waitlisted (Auto-Reactivation),Salta,,,,,,,3.0,0.0,
+30,3c2bf3f3-28d2-40d5-80a0-a20b5df265d8,Active,Tucuman,,,,A1.3 B1,No,,,,3.0
+31,c16abcff-e79f-4f3a-9bbd-f81b7c28c699,Pending Interview,Buenos Aires,,,,,,,,,4.0
+32,3f7a1ff3-75e9-4591-ac3f-c2caa7fb3ada,Waitlisted (Auto-Reactivation),Salta,2023-11-25 01:48:00.000,2023-11-25 17:40:02.000,21.0,,,,3.0,,
+33,3f7a1ff3-75e9-4591-ac3f-c2caa7fb3ada,Waitlisted (Auto-Reactivation),Salta,2023-11-25 01:48:00.000,2023-11-25 17:40:02.000,21.0,,,,3.0,,1.0
+34,2c2d35e7-1015-44b6-8981-daab3390a435,Waitlisted (Auto-Reactivation),Salta,2023-12-15 01:36:39.000,2023-12-15 16:07:03.000,1.0,,,,3.0,,2.0
+35,2c2d35e7-1015-44b6-8981-daab3390a435,Waitlisted (Auto-Reactivation),Salta,2023-12-15 01:36:39.000,2023-12-15 16:07:03.000,1.0,,,,3.0,,6.0
+36,2c2d35e7-1015-44b6-8981-daab3390a435,Waitlisted (Auto-Reactivation),Salta,2023-12-15 01:36:39.000,2023-12-15 16:07:03.000,1.0,,,,3.0,,
+37,37559a54-45c7-4d68-a03e-5595c6e4fc6b,Applied,Buenos Aires,,,,,,,4.0,,2.0
+38,37559a54-45c7-4d68-a03e-5595c6e4fc6b,Applied,Buenos Aires,,,,,,,4.0,,
+39,638d0675-1128-45dd-9137-23c6d7da6e30,Waitlisted (Auto-Reactivation),Salta,2023-11-28 00:47:43.000,2023-11-28 15:37:45.000,18.0,,,,1.0,,7.0
+40,b1e0d636-c6f6-474b-a592-accda03af71f,Waitlisted (Auto-Reactivation),Salta,2023-10-28 03:04:16.000,2023-10-28 12:16:05.000,49.0,,,,4.0,,0.0
+41,b1e0d636-c6f6-474b-a592-accda03af71f,Waitlisted (Auto-Reactivation),Salta,2023-10-28 03:04:16.000,2023-10-28 12:16:05.000,49.0,,,,4.0,,
+42,7e5c5e78-0f37-4a81-ac42-30d0d32affe9,Waitlisted (Auto-Reactivation),Salta,2023-11-28 00:47:44.000,2023-11-28 15:39:34.000,18.0,,,,0.0,,7.0
+43,679ee060-a017-4608-a867-1caf53e28d5c,Waitlisted (Auto-Reactivation),Salta,2023-11-11 01:27:36.000,2023-11-11 06:38:27.000,35.0,,,,3.0,,
+44,679ee060-a017-4608-a867-1caf53e28d5c,Waitlisted (Auto-Reactivation),Salta,2023-11-11 01:27:36.000,2023-11-11 06:38:27.000,35.0,,,,3.0,,0.0
+45,c105fc06-57d3-45ce-beef-1859ebe2ba92,Applied,Tucuman,,,,,,,1.0,,20.0
+46,0a3703eb-0587-4929-bdec-0f23de96f70b,Waitlisted (Auto-Reactivation),Buenos Aires,2023-12-16 01:18:10.000,2023-12-16 05:10:36.000,0.0,,,,1.0,,6.0
+47,22d0e357-31c4-4626-a471-771d7474659b,Active,Salta,2023-12-17 00:14:00.000,2023-12-17 10:47:37.000,0.0,A1.2 B1,No,,0.0,,5.0
+48,998a0b94-f7f8-4ad1-9339-1848f3236bda,Pending Interview,Buenos Aires,,,,,,,9.0,,
+49,998a0b94-f7f8-4ad1-9339-1848f3236bda,Pending Interview,Buenos Aires,,,,,,,9.0,,1.0
+50,49a008a3-fd51-42dc-b703-c878ad417423,Waitlisted (Auto-Reactivation),Salta,2023-11-25 03:29:23.000,2023-11-25 18:44:00.000,21.0,,,,3.0,,1.0
+51,49a008a3-fd51-42dc-b703-c878ad417423,Waitlisted (Auto-Reactivation),Salta,2023-11-25 03:29:23.000,2023-11-25 18:44:00.000,21.0,,,,3.0,,0.0
+52,49a008a3-fd51-42dc-b703-c878ad417423,Waitlisted (Auto-Reactivation),Salta,2023-11-25 03:29:23.000,2023-11-25 18:44:00.000,21.0,,,,3.0,,
+53,25d88ecf-bf4e-4887-8f19-eac4c0ad5b84,Waitlisted (Auto-Reactivation),Salta,2023-11-27 23:29:05.000,2023-11-28 14:16:00.000,19.0,,,,,,7.0
+54,997e516b-b8c0-4020-bea6-d0bd456f1e67,Waitlisted (Auto-Reactivation),Salta,2023-11-04 03:09:36.000,2023-11-04 04:18:28.000,42.0,,,,2.0,,3.0
+55,b1b46764-1e05-480d-a9ae-9ff19b99f249,Waitlisted (Auto-Reactivation),Buenos Aires,,,,,,,6.0,0.0,1.0
+56,8addb806-e84d-4ca7-a6a9-6355849a70f8,Waitlisted (Auto-Reactivation),Salta,2023-12-09 22:08:08.000,2023-12-11 01:14:18.000,7.0,,,,5.0,,0.0
+57,8addb806-e84d-4ca7-a6a9-6355849a70f8,Waitlisted (Auto-Reactivation),Salta,2023-12-09 22:08:08.000,2023-12-11 01:14:18.000,7.0,,,,5.0,,
+58,39921dc7-c338-4af5-8ba1-e0e832d9ec10,Pending Interview,Buenos Aires,,,,,,,6.0,,
+59,13101543-c2eb-4c77-9fb5-ab1a60c08d55,Waitlisted (Auto-Reactivation),Salta,,,,,,,8.0,0.0,1.0
+60,d1bb23af-892d-4421-9600-1b1efa5cbeea,Applied,Buenos Aires,,,,,,,,,3.0
+61,b5424eed-51c9-4066-8361-213b5bb53101,Waitlisted (Auto-Reactivation),Salta,2023-10-28 04:07:31.000,2023-10-28 11:31:44.000,49.0,,,,3.0,,
+62,b5424eed-51c9-4066-8361-213b5bb53101,Waitlisted (Auto-Reactivation),Salta,2023-10-28 04:07:31.000,2023-10-28 11:31:44.000,49.0,,,,3.0,,1.0
+63,b5424eed-51c9-4066-8361-213b5bb53101,Waitlisted (Auto-Reactivation),Salta,2023-10-28 04:07:31.000,2023-10-28 11:31:44.000,49.0,,,,3.0,,0.0

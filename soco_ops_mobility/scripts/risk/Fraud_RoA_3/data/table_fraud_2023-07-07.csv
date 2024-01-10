@@ -1,0 +1,26 @@
+driver_uuid;city_name;median_distance_km;distinct_riders_over_trips;incentive_vs_earns_rate;total_life_trips;fraud_rate_same_riders;fraud_median_distance
+0080d3f1-1131-4844-84e1-39122d991c08;Tucuman;1.0;0.5;4.68;497;1.0;1.0
+32b2fbdb-a8fb-411b-9725-2cd50afa76b1;Tucuman;0.7;0.5;22.52;350;1.0;1.0
+9c619007-6829-45a1-b3f3-bc570f9a2634;Tucuman;1.3;0.9;8.41;201;1.0;1.0
+20827c01-0e71-4eb5-9b21-34a884378fee;San Salvador de Jujuy;1.2;0.33;;339;1.0;1.0
+c9e05e19-f66a-473c-b1ab-fd8ffd763b97;Tucuman;1.2;0.3;7.67;156;1.0;1.0
+8d5349a8-d209-4741-8241-cf5d867d95e5;Cordoba, AR;0.7;0.5;20.9;441;1.0;1.0
+3d039ab1-dc46-4af7-b4c7-4dab6449a296;Tucuman;1.1;0.63;18.69;294;1.0;1.0
+79f32478-adc3-41b6-a767-031f72f38853;Cordoba, AR;0.4;0.5;22.2;153;1.0;1.0
+fb6cb377-7bbb-44d4-a18e-74807c88eb7f;Tucuman;1.5;0.63;3.52;74;1.0;1.0
+508e1ffb-e684-427e-8476-8c622522dc93;Salta;1.4;0.79;70.82;449;1.0;1.0
+96c5da5d-6c15-4885-8142-84e5cdb8fc28;Corrientes;1.1;0.55;44.93;63;1.0;1.0
+9d9fcce9-e1aa-4285-8f4a-350c67170d26;Tucuman;0.0;0.69;;59;1.0;1.0
+fc1e49c1-6a31-4f3e-9f10-5bc2e2ca11bc;Ciudad de Santa Fe;1.4;0.4;;22;1.0;1.0
+c9880cb6-11d7-43d6-aabc-58cb16e4508f;Tucuman;0.0;0.89;31.86;81;1.0;1.0
+b5c87470-460c-4c12-8523-4086d81425d1;Corrientes;1.4;0.7;46.11;60;1.0;1.0
+23394d78-19f2-4af1-961c-2f81dbf07ed8;San Salvador de Jujuy;1.1;0.68;;31;1.0;1.0
+08a0249f-e97b-4457-9e95-6a383ab54d7b;San Salvador de Jujuy;1.1;0.58;;36;1.0;1.0
+e18db619-0f3b-4afd-8e64-93cc666b9fe3;Corrientes;1.3;0.4;38.13;60;1.0;1.0
+3bc59c50-fae2-4b15-827f-4a4c5bc13df5;Corrientes;1.5;0.38;26.66;60;1.0;1.0
+85b7fbe2-8a5d-42b1-b0f4-44b36a5813a3;Corrientes;1.0;0.55;45.53;12;1.0;1.0
+e1cb86be-1c49-4a2f-a98b-0892e8e51083;Tucuman;0.0;0.73;;70;1.0;1.0
+00cda295-96e2-461c-899d-6c406f0286d8;Corrientes;1.4;0.8;47.09;10;1.0;1.0
+10e73e6d-c87b-4e8b-a040-3e45b53e2f3f;San Salvador de Jujuy;1.5;0.9;;39;1.0;1.0
+0ac61379-d5a8-45d5-8d15-bc04a94a7138;Corrientes;1.3;0.33;;60;1.0;1.0
+ca18b0a0-155d-47b1-9703-6a659f3def0c;Ciudad de Santa Fe;1.1;0.67;;6;1.0;1.0

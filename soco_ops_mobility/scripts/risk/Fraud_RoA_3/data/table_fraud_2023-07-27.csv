@@ -1,0 +1,10 @@
+driver_uuid;city_name;total_life_trips;last_trips;median_distance_km;unique_riders_rate;cash_trip_rate;is_fraudulent
+302188d1-ac92-41f7-a9de-bb73173ac506;Tucuman;35;35;0.0;1.0;1.0;1.0
+31460c91-16cb-4ecc-8e32-842549cab7eb;Tucuman;59;59;0.0;0.95;1.0;1.0
+4682052c-3e91-4df5-a1ad-0e173b2445c6;Tucuman;40;40;0.0;0.89;1.0;1.0
+57d1cfb5-e1b4-479a-8d61-5273d00aebfc;Tucuman;43;43;0.0;0.84;1.0;1.0
+620c7d9b-4963-4328-8082-45e5ae0af689;Corrientes;34;34;1.5;0.48;1.0;1.0
+6c4c7198-26b3-4985-b190-93c0fcc24d34;Tucuman;40;40;0.0;0.92;1.0;1.0
+789bf71a-49fb-4bbd-bacb-b4ea822c71df;Tucuman;40;40;0.0;0.79;1.0;1.0
+89bf1657-af11-47b8-a3f5-623a99245d6a;Tucuman;37;37;0.0;1.0;1.0;1.0
+a86efff6-f878-46f7-bc4a-8a3ea9b6753f;Tucuman;40;40;0.0;1.0;1.0;1.0

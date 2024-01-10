@@ -1,0 +1,4 @@
+,driver_uuid,status,driver_flow,last_status_update_timestamp,signup_timestamp,city_name,diftime_h,diftime_d,country_name
+0,60d2465f-767b-414d-ad66-1dd849af47b3,Pending Interview,P2P,2023-11-30 22:32:28.000,2023-11-30 22:24:27.000,Salta,286,11,Argentina
+1,1bf09208-8159-4b60-b18e-ae11dd710d0b,Pending Interview,P2P,2023-12-04 01:56:23.000,2023-12-02 06:07:48.000,Buenos Aires,210,8,Argentina
+2,22790910-9609-460b-a33f-dcaaeb7a3714,Pending Interview,P2P,2023-12-06 21:37:15.000,2023-12-05 00:31:38.000,Tucuman,142,5,Argentina

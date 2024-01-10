@@ -1,0 +1,22 @@
+,driver_uuid,status,city_name,first_completed_trip_timestamp,last_completed_trip_timestamp,days_active,class,pdl,doc_uuid,shared_vins_with_rejected_drivers,same_ids_with_rejected_drivers,shared_devices_with_rejected_drivers
+0,fdf148fd-c0cf-4c41-989d-e1556b51182a,Applied,San Fernando del Valle de Catamarca,,,,,,,,,3.0
+1,8157690e-9d5c-4767-9f82-3eecc71b9689,Pending Interview,Buenos Aires,,,,,,,14.0,,1.0
+2,f154c272-6576-401e-87cf-68f88e674f4f,Active,San Fernando del Valle de Catamarca,,,,A22 D22,Yes,,24.0,1.0,
+3,c719d241-cdf7-401b-885d-25bac5423686,Applied,Buenos Aires,,,,,,,,,3.0
+4,9e50dbd6-9423-488e-a5fd-f4149c0f48ee,Applied,Buenos Aires,,,,,,,,,3.0
+5,c74e0274-babd-4387-a370-c328d0b0fb6d,Pending Interview,Bahia Blanca,,,,,,,14.0,0.0,
+6,f154c272-6576-401e-87cf-68f88e674f4f,Active,San Fernando del Valle de Catamarca,,,,A22 D22,Yes,,24.0,1.0,1.0
+7,c74e0274-babd-4387-a370-c328d0b0fb6d,Pending Interview,Bahia Blanca,,,,,,,,0.0,35.0
+8,72e61a59-e393-4c68-a473-eafd305e381a,Applied,Buenos Aires,,,,,,,14.0,,1.0
+9,c74e0274-babd-4387-a370-c328d0b0fb6d,Pending Interview,Bahia Blanca,,,,,,,14.0,0.0,35.0
+10,cf843e2f-7476-4fff-b254-8dfb22984d80,Pending Interview,Buenos Aires,,,,,,,14.0,,1.0
+11,f7f1e255-f940-4c42-93ff-e8c18f95112a,Active,Ciudad de Santa Fe,,,,B1,No,,3.0,,1.0
+12,f7f1e255-f940-4c42-93ff-e8c18f95112a,Active,Ciudad de Santa Fe,,,,B1,No,,3.0,,
+13,4e29df30-3d5e-4194-915f-03942ff1fc90,Active,Buenos Aires,,,,A3 B1 B2 D1 D2,Yes,,3.0,0.0,0.0
+14,dcf5e69f-4e4a-44ab-8c9c-8edbac18767a,Active,Buenos Aires,,,,B1,No,,3.0,,
+15,dcf5e69f-4e4a-44ab-8c9c-8edbac18767a,Active,Buenos Aires,,,,B1,No,,3.0,,1.0
+16,85c55a3d-1237-452d-a6a4-e5a8fe4cb3b5,Pending Interview,Bahia Blanca,,,,,,,14.0,,35.0
+17,85c55a3d-1237-452d-a6a4-e5a8fe4cb3b5,Pending Interview,Bahia Blanca,,,,,,,,,35.0
+18,85c55a3d-1237-452d-a6a4-e5a8fe4cb3b5,Pending Interview,Bahia Blanca,,,,,,,14.0,,
+19,8f2d4935-ec91-4cd4-9120-aa066b92c23b,Applied,Corrientes,,,,,,,,,3.0
+20,dc2a7a16-5256-44bb-82b0-f3f1cba39e83,Pending Interview,Buenos Aires,,,,,,,14.0,,1.0

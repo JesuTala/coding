@@ -1,0 +1,17 @@
+,driver_uuid,status,first_completed_trip_timestamp,last_completed_trip_timestamp,days_active,class,pdl,doc_uuid,shared_vins_with_rejected_drivers,same_ids_with_rejected_drivers,shared_devices_with_rejected_drivers
+0,60eb6673-1006-4f00-b6bd-6e6c9bb6b7c8,Active,,,,A.1.2 D.1,Yes,,,0.0,68.0
+1,e2cb46b3-692e-4b7c-affb-a5ea8d2f0279,Applied,,,,,,,,,43.0
+2,e2cb46b3-692e-4b7c-affb-a5ea8d2f0279,Applied,,,,,,,,,6.0
+3,f74ebf28-eb38-4e39-b722-f7abe78dfd37,Active,,,,A.1.2 B.1,No,,1.0,,12.0
+4,3424ed63-faf7-48e4-9ef9-10817709c041,Active,,,,E+,No,,1.0,,3.0
+5,1f652e5c-955c-47bf-ad21-3a80c7bc49fe,Active,,,,E,No,,1.0,,3.0
+6,497f1f73-1587-4270-baa5-7ed42c24c1a3,Active,2023-11-21 19:51:37.000,2023-11-22 02:18:29.000,0.0,A1-D2,Yes,,0.0,,6.0
+7,118c80b6-dc05-45cd-aaa6-d1e1937d1224,Pending Interview,,,,,,,0.0,,4.0
+8,118c80b6-dc05-45cd-aaa6-d1e1937d1224,Pending Interview,,,,,,,0.0,,6.0
+9,7d4d2918-e2c9-4139-a67c-b1c28bdefff4,Pending Interview,,,,,,,2.0,,3.0
+10,0636bf58-c355-4a5b-a51c-5e7e00d06413,Active,,,,E+,No,,1.0,,3.0
+11,478c10e2-66e1-4f8f-8c70-48f5c5d40ca3,Active,,,,E,No,,2.0,,3.0
+12,4151e615-be4a-4733-ab98-1a186e1f1721,Active,,,,E,No,,2.0,,3.0
+13,fc6dbce5-f07c-40aa-ad70-d42b98932d24,Pending Interview,,,,,,,36.0,,
+14,5ed02ada-85ec-4c24-9ad8-7c6a3f959391,Pending Interview,,,,,,,6.0,,5.0
+15,5ed02ada-85ec-4c24-9ad8-7c6a3f959391,Pending Interview,,,,,,,6.0,,6.0

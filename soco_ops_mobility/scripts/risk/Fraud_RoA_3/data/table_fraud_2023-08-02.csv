@@ -1,0 +1,17 @@
+driver_uuid;city_name;total_life_trips;last_trips;median_distance_km;unique_riders_rate;cash_trip_rate;is_fraudulent
+226b2f05-717b-4af5-80c4-cff435cdf54b;San Salvador de Jujuy;31;31;0.8;0.46;1.0;1.0
+2380da03-6740-442f-9bee-6a9c24663a71;Comodoro Rivadavia;1939;422;0.3;0.98;0.95;1.0
+3e5bafa8-814f-46a1-a23e-3cca10395cff;Tucuman;80;80;0.0;1.0;1.0;1.0
+5d184d44-695f-411b-b722-fb630e1d7f41;Tucuman;90;90;0.0;1.0;1.0;1.0
+61ee1017-3af9-455d-a670-3d8e84e5bb4f;Tucuman;80;80;0.0;1.0;1.0;1.0
+6409d6ee-ab78-4609-9fa7-f377947f4dcd;Tucuman;80;80;0.0;1.0;1.0;1.0
+6e1fbc56-c126-43ab-99f3-1f6f904e179b;Tucuman;75;75;0.0;1.0;1.0;1.0
+760e10f9-d4ec-4ff8-95bf-a707500bbef6;Tucuman;80;80;0.0;0.96;1.0;1.0
+877c2357-0937-498c-9d2a-f08e5cedc782;Tucuman;31;31;0.0;1.0;1.0;1.0
+96519c2b-f48a-4774-883d-a0ce74aa3bb8;Salta;49;49;1.5;0.62;1.0;1.0
+b7a3fc79-47b9-494b-80b0-20f8b1f690b7;Tucuman;80;80;0.0;1.0;1.0;1.0
+b8bca5a5-4531-45b9-a9b1-e9e45c7299e0;San Salvador de Jujuy;40;40;0.9;0.75;1.0;1.0
+bd594d09-2907-44ee-9b61-574b64058d73;Tucuman;80;80;0.0;1.0;1.0;1.0
+d61a536a-a95d-4e54-b826-a08b7751e4d6;Tucuman;80;80;0.0;1.0;0.99;1.0
+f9a6afdd-9637-41f3-bdb8-1d7452a364e3;San Salvador de Jujuy;37;37;1.1;0.5;1.0;1.0
+fd7cc023-0d96-4f79-9e9d-17076b80b9df;Tucuman;90;90;0.0;1.0;1.0;1.0

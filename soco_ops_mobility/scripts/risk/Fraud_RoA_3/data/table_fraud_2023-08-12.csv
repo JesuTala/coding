@@ -1,0 +1,3 @@
+driver_uuid;city_name;total_life_trips;last_trips;median_distance_km;unique_riders_rate;cash_trip_rate;is_fraudulent
+96189ff2-b4df-4e3d-9bc4-d28cdf62e8e0;San Salvador de Jujuy;31;31;0.5;0.67;1.0;1.0
+f4cc1d84-200b-493c-bfa6-80599f716dcc;Tucuman;119;119;0.0;0.51;1.0;1.0

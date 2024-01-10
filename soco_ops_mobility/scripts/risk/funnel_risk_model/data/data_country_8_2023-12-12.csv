@@ -1,0 +1,16 @@
+,driver_uuid,status,city_name,first_completed_trip_timestamp,last_completed_trip_timestamp,days_active,class,pdl,doc_uuid,shared_vins_with_rejected_drivers,same_ids_with_rejected_drivers,shared_devices_with_rejected_drivers
+0,60896427-d419-4235-bc3a-eaed70aaf514,Active,Buenos Aires,,,,A3 B1 B2 D1 D2,Yes,,,,6.0
+1,56ee79d9-dbbb-4996-afae-b7c0f72d195e,Applied,Mar del Plata,,,,,,,,,23.0
+2,56c1ec72-f87a-4f1a-9f3f-fd2ddff97ebc,Active,San Fernando del Valle de Catamarca,2023-12-10 23:11:37.000,2023-12-11 04:36:14.000,1.0,A22 D22,Yes,,9.0,0.0,
+3,56c1ec72-f87a-4f1a-9f3f-fd2ddff97ebc,Active,San Fernando del Valle de Catamarca,2023-12-10 23:11:37.000,2023-12-11 04:36:14.000,1.0,A22 D22,Yes,,9.0,0.0,14.0
+4,80adf37a-4bd4-42bd-bfec-dcd92f138000,Applied,Buenos Aires,,,,,,,,,5.0
+5,37735c51-5150-4abb-a842-7ac01e43db8b,Active,Buenos Aires,2023-12-12 02:27:33.000,2023-12-12 06:02:34.000,0.0,A3 B1 B2 D1 D2,Yes,,2.0,,3.0
+6,37735c51-5150-4abb-a842-7ac01e43db8b,Active,Buenos Aires,2023-12-12 02:27:33.000,2023-12-12 06:02:34.000,0.0,A3 B1 B2 D1 D2,Yes,,2.0,,6.0
+7,ad01bdbc-edef-4e2b-b05f-272b473288b9,Applied,Buenos Aires,,,,,,,,,6.0
+8,99c13fe6-58c7-4ab8-a678-b1887e83b6b8,Pending Interview,Salta,,,,,,,0.0,,9.0
+9,57a4f972-927a-4927-aaa4-f81621078223,Active,Buenos Aires,,,,A.1.4 B.2 C.3 D.1 D.3 D.4 E.1 E.2,Yes,,4.0,,
+10,57a4f972-927a-4927-aaa4-f81621078223,Active,Buenos Aires,,,,A.1.4 B.2 C.3 D.1 D.3 D.4 E.1 E.2,Yes,,4.0,,4.0
+11,488cc180-c646-4b70-9255-60815e12a1ff,Active,Buenos Aires,2023-12-11 19:07:32.000,2023-12-11 23:31:13.000,0.0,A3 B1 B2 D1 D2,Yes,,,,6.0
+12,815a0880-317c-45fa-aff2-c23ac0db1fbf,Applied,San Fernando del Valle de Catamarca,,,,,,,9.0,0.0,14.0
+13,331f4ac1-8e47-4363-85b8-1da8405d19d2,Applied,Posadas,,,,,,,,,3.0
+14,815a0880-317c-45fa-aff2-c23ac0db1fbf,Applied,San Fernando del Valle de Catamarca,,,,,,,9.0,0.0,1.0

@@ -1,0 +1,5 @@
+driver_uuid;city_name;days_in_app;total_life_trips;last_trips;median_distance_km;unique_riders_rate;cash_trip_rate;rejected_date;is_fraudulent
+21566e67-69bf-4ddf-83e6-b00246575557;Salta;26;80;80;0.0;0.06;1.0;2023-11-06 11:00:30.076;1.0
+506a29a3-5814-431e-9130-bba3ce7eed45;Comodoro Rivadavia;147;1023;118;0.1;1.0;0.84;2023-11-06 11:00:30.076;1.0
+90e0227a-bdff-4960-8717-152d53dd8b92;Tucuman;45;160;160;0.0;0.56;1.0;2023-11-06 11:00:30.076;1.0
+977dc60b-12bc-4b71-bc4c-e40dd2d80d05;Tucuman;28;160;160;0.0;0.77;1.0;2023-11-06 11:00:30.076;1.0

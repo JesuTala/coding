@@ -1,0 +1,8 @@
+driver_uuid,driver_flow,city_name,days_in_app,total_incentives,total_life_trips,last_trips,median_distance_km,num_riders_fraud_flag,num_legit_riders,unique_riders_rate,cash_trip_rate,biggest_price_repetition,max_trips_per_hour,fraud_rate_same_riders,fraud_median_distance,fraud_amount_trips_per_hour,fraud_cash_method,fraud_biggest_price_repetition,fraud_points
+19c277f8-61b7-431a-8779-5f8d6c391829,SUV,Tucuman,99,114600.0,632,333,3.32,10,175,0.53,0.91,2,9,12.0,0.0,0.0,0.0,0.0,12.0
+45b1b2fb-99aa-48c7-a829-b76c4b7255b3,P2P,Salta,41,200000.0,30,30,2.85,4,15,0.5,1.0,2,5,12.0,0.0,0.0,0.0,0.0,12.0
+4792811c-b494-473b-8806-6b32c94e5b98,SUV,Posadas,102,41800.0,350,124,2.53,3,66,0.53,0.89,2,5,12.0,0.0,0.0,0.0,0.0,12.0
+6b235fb1-6af0-4967-a568-ae3a2e55a450,SUV,Formosa,86,130900.0,457,252,2.51,13,131,0.52,0.9,3,5,12.0,0.0,0.0,0.0,0.0,12.0
+98e696fc-5138-41db-822e-9e181bafb2b5,P2P,Salta,57,39367.0,43,43,0.66,12,17,0.4,1.0,2,12,12.0,0.0,0.0,0.0,0.0,12.0
+99da05b4-5e8a-45b0-a7a8-2725123bbf41,P2P,Salta,57,249182.0,45,45,0.69,16,11,0.24,1.0,2,6,12.0,0.0,0.0,0.0,0.0,12.0
+ba0314f0-be95-49f1-ab6c-55ddfbcf2d5a,P2P,Buenos Aires,224,6700.0,561,93,0.0,0,93,1.0,0.65,1,2,0.0,12.0,0.0,0.0,0.0,12.0

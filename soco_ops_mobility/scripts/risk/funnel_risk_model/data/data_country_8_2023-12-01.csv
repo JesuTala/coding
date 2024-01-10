@@ -1,0 +1,22 @@
+,driver_uuid,status,city_name,first_completed_trip_timestamp,last_completed_trip_timestamp,days_active,class,pdl,doc_uuid,shared_vins_with_rejected_drivers,same_ids_with_rejected_drivers,shared_devices_with_rejected_drivers
+0,90f5f1af-898a-4141-ad37-d906d3b03476,Applied,Salta,,,,,,,,,4.0
+1,0974fc60-3aa9-4d86-8744-16198ab25b7c,Active,Buenos Aires,,,,A1.2 B1,No,,2.0,1.0,3.0
+2,60d2465f-767b-414d-ad66-1dd849af47b3,Pending Interview,Salta,,,,,,,0.0,,8.0
+3,854a148c-4760-48db-acd9-98a43028c6c1,Applied,Buenos Aires,,,,,,,,,3.0
+4,e9ee5ca4-9d86-429d-a4c4-1f682a904a37,Pending Interview,Salta,,,,,,,,,8.0
+5,c08d8d14-e78b-431b-a833-a2ac287d788b,Pending Interview,Salta,,,,,,,4.0,,8.0
+6,c08d8d14-e78b-431b-a833-a2ac287d788b,Pending Interview,Salta,,,,,,,4.0,,0.0
+7,f5d0cd62-8fa4-41ff-81a6-5bd0a7adeba5,Applied,Ushuaia,,,,,,,,,9.0
+8,a258e6ed-e006-4b38-bace-c038a9d19d4b,Pending Interview,Corrientes,,,,,,,4.0,,17.0
+9,ad793554-13bb-4fe9-a79b-8e7cdad00689,Active,Corrientes,,,,A1.2 B1,No,,2.0,,6.0
+10,a258e6ed-e006-4b38-bace-c038a9d19d4b,Pending Interview,Corrientes,,,,,,,4.0,,0.0
+11,c99700b1-e470-40f5-8c3d-7a92c0b13f1b,Active,Buenos Aires,2023-11-29 21:39:26.000,2023-11-30 00:23:10.000,1.0,A.1.4 B.1,No,,1.0,,14.0
+12,ad793554-13bb-4fe9-a79b-8e7cdad00689,Active,Corrientes,,,,A1.2 B1,No,,2.0,,23.0
+13,41bfbb9b-e777-438e-a1cc-abcb1c375020,Active,Buenos Aires,,,,A.1.2 B.1,No,,1.0,,77.0
+14,41bfbb9b-e777-438e-a1cc-abcb1c375020,Active,Buenos Aires,,,,A.1.2 B.1,No,,,,77.0
+15,7e17c8e4-a1ad-4cc0-88a1-1361dab58ac4,Pending Interview,Corrientes,,,,,,,2.0,0.0,23.0
+16,8e7a9ac0-a622-4a63-b826-b71ef22eb787,Pending Interview,Puerto Iguazu,,,,,,,12.0,0.0,
+17,361f487f-3f16-49cc-9fd3-982bcaa3b6e6,Active,San Fernando del Valle de Catamarca,,,,A22 D22,Yes,,6.0,,
+18,fc36a031-6dba-44e5-9731-02c887310d35,Applied,Posadas,,,,,,,,,4.0
+19,1512965b-d156-4b08-92d1-42abb230460b,Pending Interview,Corrientes,,,,,,,4.0,1.0,0.0
+20,1512965b-d156-4b08-92d1-42abb230460b,Pending Interview,Corrientes,,,,,,,4.0,1.0,17.0

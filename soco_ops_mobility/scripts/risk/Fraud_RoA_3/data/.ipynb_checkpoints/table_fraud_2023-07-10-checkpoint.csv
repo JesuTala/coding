@@ -1,0 +1,12 @@
+driver_uuid;city_name;median_distance_km;distinct_riders_over_trips;incentive_vs_earns_rate;total_life_trips;fraud_rate_same_riders;fraud_median_distance
+fb10966f-e379-4bf1-bef9-e58e979f9bf6;Posadas;1.0;0.5;60.65;5;1.0;1.0
+6f1b83db-f23d-4939-b637-44b84440bec3;Corrientes;1.3;0.8;;10;1.0;1.0
+d3f9e9ad-6bc0-4fdf-a26d-b3b263ea0e31;Cordoba, AR;1.3;0.53;10.64;442;1.0;1.0
+28e9d5ae-bbc1-4858-b4ce-68a0a1459d25;Cordoba, AR;1.4;0.88;5.47;494;1.0;1.0
+ac0fc38c-0c40-44a6-b9ce-4732420cddc2;Tucuman;1.2;0.78;31.43;445;1.0;1.0
+61f87d68-6e95-4266-a66b-872ba382e4e3;Corrientes;1.4;0.5;16.86;29;1.0;1.0
+ca5f76bd-55f2-4978-a11e-bcf0cbaa81a1;Tucuman;0.7;0.5;6.84;337;1.0;1.0
+ff34fd49-a7da-4be5-a982-d85884156232;Ciudad de Santa Fe;1.2;0.3;44.01;30;1.0;1.0
+644b777a-db3c-4b2e-9180-83fd6f537206;Ciudad de Santa Fe;1.1;0.6;62.11;128;1.0;1.0
+44401436-4e58-4c96-8a37-f01179bb21d9;Ciudad de Santa Fe;1.3;0.63;47.62;187;1.0;1.0
+e0c5a68a-1912-461d-b161-44505d7d565f;Tucuman;0.0;0.87;;81;1.0;1.0

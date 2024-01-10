@@ -1,0 +1,54 @@
+,driver_uuid,status,city_name,first_completed_trip_timestamp,last_completed_trip_timestamp,days_active,class,pdl,doc_uuid,shared_vins_with_rejected_drivers,same_ids_with_rejected_drivers,shared_devices_with_rejected_drivers
+0,0a3703eb-0587-4929-bdec-0f23de96f70b,Active,Buenos Aires,2023-12-16 01:18:10.000,2023-12-16 05:10:36.000,0.0,A3 B1 B2 D1 D2,Yes,,1.0,,6.0
+1,b66fabcf-bbfd-4de5-844f-29c6881b74b6,Active,San Salvador de Jujuy,,,,A1.4 B1,No,,4.0,0.0,2.0
+2,aec5697b-82ab-4619-9b16-640effd98267,Active,Salta,,,,A1.3 B2 C3 D1 D3,Yes,,3.0,,
+3,b66fabcf-bbfd-4de5-844f-29c6881b74b6,Active,San Salvador de Jujuy,,,,A1.4 B1,No,,4.0,0.0,
+4,5cd98b59-dbad-4e85-930f-240bdee6395f,Waitlisted (Auto-Reactivation),Salta,2023-11-28 00:04:28.000,2023-11-28 14:55:01.000,17.0,,,,,,7.0
+5,73185714-e47b-4708-bd44-5d9166ee4fbc,Active,Buenos Aires,2023-12-14 22:48:24.000,2023-12-16 13:44:04.000,1.0,A3 B1 B2 D1 D2,Yes,,0.0,,6.0
+6,30e5cc99-58a1-4f5f-9b15-ecba0384b080,Waitlisted (Auto-Reactivation),Salta,2023-11-28 00:03:49.000,2023-11-28 14:53:37.000,17.0,,,,,,7.0
+7,dea78bf3-faa5-422d-a321-19a22ab961be,Active,Buenos Aires,2023-11-23 00:05:00.000,2023-11-23 00:05:00.000,22.0,D2,Yes,,3.0,,
+8,a518b74e-4324-423b-8b6c-f6174698de1e,Active,Ciudad de Santa Fe,2023-12-14 02:32:32.000,2023-12-15 18:56:47.000,1.0,B1,No,,2.0,,4.0
+9,c105fc06-57d3-45ce-beef-1859ebe2ba92,Applied,Tucuman,,,,,,,,,20.0
+10,ba444118-17a5-4a81-941e-53b672840837,Waitlisted (Auto-Reactivation),Salta,2023-11-28 01:23:59.000,2023-11-28 16:09:23.000,17.0,,,,1.0,,7.0
+11,5fd345a6-5ebd-4a67-9e90-9044d1dfb670,Applied,Rio Cuarto,,,,,,,,1.0,3.0
+12,fdf11b2a-c8cf-4771-8db7-6ac6a1b7a330,Active,Ciudad de Santa Fe,,,,B2,No,,0.0,,4.0
+13,2c2d35e7-1015-44b6-8981-daab3390a435,Active,Salta,2023-12-15 01:36:39.000,2023-12-15 16:07:03.000,0.0,A1.2 B1,No,,3.0,,
+14,2c2d35e7-1015-44b6-8981-daab3390a435,Active,Salta,2023-12-15 01:36:39.000,2023-12-15 16:07:03.000,0.0,A1.2 B1,No,,3.0,,2.0
+15,e506e4c5-643a-432f-b9e4-9b3b57c4e410,Applied,Tucuman,,,,,,,2.0,,3.0
+16,a23389c8-044d-45b9-b23d-6fe16a9a0e81,Active,Buenos Aires,2023-12-15 11:37:34.000,2023-12-16 12:19:22.000,0.0,B.1 D.1,Yes,,2.0,,6.0
+17,2c2d35e7-1015-44b6-8981-daab3390a435,Active,Salta,2023-12-15 01:36:39.000,2023-12-15 16:07:03.000,0.0,A1.2 B1,No,,3.0,,1.0
+18,998a0b94-f7f8-4ad1-9339-1848f3236bda,Pending Interview,Buenos Aires,,,,,,,9.0,,1.0
+19,998a0b94-f7f8-4ad1-9339-1848f3236bda,Pending Interview,Buenos Aires,,,,,,,9.0,,
+20,f685f38a-5030-45b8-9008-ad2e9409ee1b,Applied,Buenos Aires,,,,,,,,,3.0
+21,25d88ecf-bf4e-4887-8f19-eac4c0ad5b84,Waitlisted (Auto-Reactivation),Salta,2023-11-27 23:29:05.000,2023-11-28 14:16:00.000,18.0,,,,,,7.0
+22,69290795-62e6-4a7b-88c9-2d532691656d,Active,Salta,2023-12-15 00:49:35.000,2023-12-15 15:19:27.000,0.0,A1.2 B1,No,,4.0,,1.0
+23,49a008a3-fd51-42dc-b703-c878ad417423,Waitlisted (Auto-Reactivation),Salta,2023-11-25 03:29:23.000,2023-11-25 18:44:00.000,20.0,,,,3.0,,1.0
+24,49a008a3-fd51-42dc-b703-c878ad417423,Waitlisted (Auto-Reactivation),Salta,2023-11-25 03:29:23.000,2023-11-25 18:44:00.000,20.0,,,,3.0,,0.0
+25,49a008a3-fd51-42dc-b703-c878ad417423,Waitlisted (Auto-Reactivation),Salta,2023-11-25 03:29:23.000,2023-11-25 18:44:00.000,20.0,,,,3.0,,
+26,69290795-62e6-4a7b-88c9-2d532691656d,Active,Salta,2023-12-15 00:49:35.000,2023-12-15 15:19:27.000,0.0,A1.2 B1,No,,4.0,,2.0
+27,7e5c5e78-0f37-4a81-ac42-30d0d32affe9,Waitlisted (Auto-Reactivation),Salta,2023-11-28 00:47:44.000,2023-11-28 15:39:34.000,17.0,,,,0.0,,7.0
+28,69290795-62e6-4a7b-88c9-2d532691656d,Active,Salta,2023-12-15 00:49:35.000,2023-12-15 15:19:27.000,0.0,A1.2 B1,No,,4.0,,
+29,e128a634-4d5e-49c7-8319-f827a47e8577,Waitlisted (Auto-Reactivation),Santiago del Estero,2023-11-12 19:04:32.000,2023-11-12 23:03:02.000,33.0,,,,3.0,0.0,
+30,b176d328-82d1-4244-aa70-b966d8d06a06,Active,Salta,,,,A1.4 B1,No,,3.0,0.0,
+31,c820b543-7547-4870-b2db-01a9ad7429cf,Active,Salta,,,,B1,No,,3.0,,2.0
+32,c820b543-7547-4870-b2db-01a9ad7429cf,Active,Salta,,,,B1,No,,3.0,,
+33,7adeb7b1-3f3b-416e-a3db-7fd2f6bdf27e,Active,Salta,2023-12-15 00:49:00.000,2023-12-15 15:15:33.000,0.0,A1.2 B1,No,,3.0,,1.0
+34,638d0675-1128-45dd-9137-23c6d7da6e30,Waitlisted (Auto-Reactivation),Salta,2023-11-28 00:47:43.000,2023-11-28 15:37:45.000,17.0,,,,1.0,,7.0
+35,b1e0d636-c6f6-474b-a592-accda03af71f,Waitlisted (Auto-Reactivation),Salta,2023-10-28 03:04:16.000,2023-10-28 12:16:05.000,48.0,,,,3.0,,
+36,7adeb7b1-3f3b-416e-a3db-7fd2f6bdf27e,Active,Salta,2023-12-15 00:49:00.000,2023-12-15 15:15:33.000,0.0,A1.2 B1,No,,3.0,,2.0
+37,b1e0d636-c6f6-474b-a592-accda03af71f,Waitlisted (Auto-Reactivation),Salta,2023-10-28 03:04:16.000,2023-10-28 12:16:05.000,48.0,,,,3.0,,0.0
+38,7adeb7b1-3f3b-416e-a3db-7fd2f6bdf27e,Active,Salta,2023-12-15 00:49:00.000,2023-12-15 15:15:33.000,0.0,A1.2 B1,No,,3.0,,
+39,a781142a-21b1-48a5-82ec-499525378c88,Waitlisted (Auto-Reactivation),Rosario,2023-11-18 14:24:21.000,2023-11-21 17:49:29.000,27.0,,,,3.0,1.0,3.0
+40,33b23d51-979f-4bd6-84b9-9db335bf31e4,Active,Tucuman,,,,A1.2 B1,No,,,0.0,20.0
+41,33b23d51-979f-4bd6-84b9-9db335bf31e4,Active,Tucuman,,,,A1.2 B1,No,,,0.0,3.0
+42,b1b46764-1e05-480d-a9ae-9ff19b99f249,Active,Buenos Aires,,,,A3 B1 B2 D1 D2,Yes,,6.0,0.0,1.0
+43,d1bb23af-892d-4421-9600-1b1efa5cbeea,Applied,Buenos Aires,,,,,,,,,3.0
+44,8addb806-e84d-4ca7-a6a9-6355849a70f8,Active,Salta,2023-12-09 22:08:08.000,2023-12-11 01:14:18.000,6.0,B1,No,,4.0,,
+45,13101543-c2eb-4c77-9fb5-ab1a60c08d55,Active,Salta,,,,A1.3 D1 D3 E1,Yes,,7.0,0.0,1.0
+46,8addb806-e84d-4ca7-a6a9-6355849a70f8,Active,Salta,2023-12-09 22:08:08.000,2023-12-11 01:14:18.000,6.0,B1,No,,4.0,,0.0
+47,26f6b311-c9fa-47f1-9d9f-890881409ed4,Applied,Parana,,,,,,,,,3.0
+48,c16abcff-e79f-4f3a-9bbd-f81b7c28c699,Applied,Buenos Aires,,,,,,,,,4.0
+49,800248ae-772e-4ae0-976e-6eaa40bc9b09,Active,Salta,2023-12-15 02:28:30.000,2023-12-15 17:05:08.000,0.0,A1.3 E1,No,,3.0,,
+50,800248ae-772e-4ae0-976e-6eaa40bc9b09,Active,Salta,2023-12-15 02:28:30.000,2023-12-15 17:05:08.000,0.0,A1.3 E1,No,,3.0,,2.0
+51,800248ae-772e-4ae0-976e-6eaa40bc9b09,Active,Salta,2023-12-15 02:28:30.000,2023-12-15 17:05:08.000,0.0,A1.3 E1,No,,3.0,,1.0
+52,dc22b59d-07ca-43af-801f-872d3d8b3cf8,Applied,Posadas,,,,,,,,,4.0

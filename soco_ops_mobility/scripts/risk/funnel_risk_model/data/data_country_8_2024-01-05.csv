@@ -1,0 +1,13 @@
+,driver_uuid,status,city_name,first_completed_trip_timestamp,last_completed_trip_timestamp,days_active,class,pdl,doc_uuid,shared_vins_with_rejected_drivers,same_ids_with_rejected_drivers,shared_devices_with_rejected_drivers
+0,fb72fa1e-f45d-490f-a670-6bf10e2ed368,Applied,Mendoza,,,,,,,,,4.0
+1,6e28eba7-77c9-4bfa-b558-6b777841912a,Applied,Necochea,,,,,,,,,3.0
+2,7760f3f2-42af-4ac0-b9ee-bd3234dc229a,Applied,Bahia Blanca,,,,,,,3.0,,0.0
+3,9571b5a1-8dd4-40f3-9823-6756d990dc58,Applied,Bahia Blanca,,,,,,,,,3.0
+4,dfb9c7b0-34b8-4ac0-b6b6-353c4ddfe586,Pending Interview,Tucuman,,,,,,,3.0,,
+5,84638887-a61c-4cd6-b68e-e84dfabdde0f,Applied,Salta,,,,,,,,,3.0
+6,dfb9c7b0-34b8-4ac0-b6b6-353c4ddfe586,Pending Interview,Tucuman,,,,,,,3.0,,1.0
+7,42a86f04-2b67-4dc0-a40d-a9fb4e820027,Applied,Bahia Blanca,,,,,,,,,3.0
+8,8f935d28-a721-43d4-b20f-fc2b722f8865,Active,Salta,,,,A1.2 B1,No,,3.0,,
+9,8f935d28-a721-43d4-b20f-fc2b722f8865,Active,Salta,,,,A1.2 B1,No,,3.0,,0.0
+10,a8736896-cb0e-45c1-aff0-17edb77af7b4,Applied,Bahia Blanca,,,,,,,16.0,,0.0
+11,24b89aae-b51a-4dee-86aa-6d79b28dace8,Applied,Bahia Blanca,,,,,,,,,3.0

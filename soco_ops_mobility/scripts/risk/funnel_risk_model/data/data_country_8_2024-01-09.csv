@@ -1,0 +1,54 @@
+,driver_uuid,status,city_name,first_completed_trip_timestamp,last_completed_trip_timestamp,days_active,class,pdl,doc_uuid,shared_vins_with_rejected_drivers,same_ids_with_rejected_drivers,shared_devices_with_rejected_drivers
+0,e2243186-8318-4560-abff-720a8004125a,Pending Interview,Costa Atlantica,,,,,,,,0.0,5.0
+1,bc400328-f676-46de-a33b-42478353090a,Applied,Salta,,,,,,,,,19.0
+2,980246fa-7b8e-4f48-92b9-346d651f29c9,Active,Salta,,,,A1.2 B1,No,,,,3.0
+3,32d58a76-1561-446e-93f5-c11b6b20be13,Active,Salta,2023-11-15 17:08:49.000,2023-11-16 11:17:40.000,54.0,A1.4 B2 C3 D1 D3,Yes,,1.0,,4.0
+4,c7137873-d20e-4387-b70c-5c70f57798a8,Waitlisted (Auto-Reactivation),Salta,2023-12-29 12:41:53.000,2023-12-29 23:55:31.000,10.0,,,,0.0,,5.0
+5,21ccfb68-530e-4d77-b2d2-0662fc8b5dd2,Pending Interview,Santiago del Estero,,,,,,,1.0,0.0,5.0
+6,78ec599f-7ad6-4cd0-8471-06d21c36f237,Active,Salta,,,,a1.3 b1,No,,1.0,,3.0
+7,a427be63-2a56-43fd-92b4-efbe49213e13,Active,Salta,2023-10-20 15:11:44.000,2023-10-20 23:32:58.000,80.0,A1.4 B2 C3 D1 D3,Yes,,1.0,,4.0
+8,51b4e02a-cf12-4903-8e05-e20a66ae108a,Active,Salta,2024-01-06 22:31:24.000,2024-01-07 16:38:32.000,2.0,A1.3 E1,No,,1.0,0.0,3.0
+9,498bbe80-57c7-49a9-9ed9-dd7f81da617d,Pending Interview,Salta,,,,,,,0.0,,19.0
+10,9394603e-723b-4d4a-af17-7c8a39185b0c,Active,Salta,,,,A1.2 B1,No,,1.0,,3.0
+11,60ba9486-3d3e-428d-9bc8-0f4167f7141b,Waitlisted (Auto-Reactivation),Salta,2023-11-12 18:12:07.000,2023-11-13 01:56:37.000,57.0,,,,,,4.0
+12,a40cdeca-d701-45ad-a663-b006aaa91e66,Applied,Posadas,,,,,,,,,3.0
+13,5756b65a-ec6b-46cd-a6c9-a73186e005bf,Applied,Buenos Aires,,,,,,,,,3.0
+14,3e3f0adf-99bc-43d6-8d47-226297bc5851,Active,Salta,,,,A1.3 D1 D3 E1,Yes,,,,19.0
+15,e41caa0f-953e-4760-a82c-7a7dad202abb,Applied,Bahia Blanca,,,,,,,33.0,,5.0
+16,9157c86a-2828-441d-9bb8-73752704fbd0,Applied,Buenos Aires,,,,,,,,,3.0
+17,d081960a-69dc-4524-9fdb-abe41be4cd7d,Waitlisted (Auto-Reactivation),Salta,2023-11-06 22:44:15.000,2023-11-07 13:07:00.000,63.0,,,,1.0,,4.0
+18,caa70ee8-0436-4861-8e27-f6b95981fc68,Waitlisted (Auto-Reactivation),Formosa,,,,,,,3.0,,
+19,aa97bf6f-5720-4d1c-93a4-375d662a18f9,Waitlisted (Auto-Reactivation),Salta,2023-10-28 16:01:28.000,2023-10-28 21:56:00.000,72.0,,,,1.0,,4.0
+20,3ee9ca58-03c5-49fe-bab7-4fe1ff77b0f3,Waitlisted (Auto-Reactivation),Salta,2023-10-18 20:52:00.000,2023-10-19 14:02:21.000,82.0,,,,2.0,,4.0
+21,e07384ed-ee47-4205-a7f1-48cae7de3385,Applied,Puerto Iguazu,,,,,,,,,4.0
+22,2878be42-e791-4f4c-b69d-53fcdd198ed6,Waitlisted (Auto-Reactivation),Salta,2024-01-03 18:31:01.000,2024-01-04 03:15:13.000,5.0,,,,0.0,,5.0
+23,4237799c-3abb-4d49-98bb-d9ebe51d4ed8,Pending Interview,Salta,,,,,,,3.0,,0.0
+24,4237799c-3abb-4d49-98bb-d9ebe51d4ed8,Pending Interview,Salta,,,,,,,3.0,,
+25,21cb9bf7-e5e6-4d7d-8e0f-aeb17791e7f8,Waitlisted (Auto-Reactivation),Salta,2023-11-03 12:19:14.000,2023-11-03 18:49:18.000,66.0,,,,2.0,,4.0
+26,3c5e7628-adc0-4d12-9f66-00e37e53b39f,Waitlisted (Auto-Reactivation),Costa Atlantica,,,,,,,1.0,,5.0
+27,2e51df9c-2087-4d1a-b2fa-a2f66bfa7166,Applied,Bahia Blanca,,,,,,,,,4.0
+28,ff042fc2-1b89-45b3-94c1-cc2246b42d5a,Waitlisted (Auto-Reactivation),Salta,2024-01-04 13:37:20.000,2024-01-04 20:28:29.000,4.0,,,,0.0,,5.0
+29,e2233874-00d4-4691-bf32-6ef0d4f8388e,Active,Santiago del Estero,,,,A1.3 B1,No,,3.0,,
+30,eff1fd73-2e81-4518-8280-68c0675d74d4,Waitlisted (Auto-Reactivation),Salta,2023-11-10 10:48:40.000,2023-11-10 19:10:23.000,59.0,,,,1.0,,4.0
+31,825f848d-5f54-4c3a-ab62-03865ab4322a,Waitlisted (Auto-Reactivation),Salta,2023-11-09 19:55:44.000,2023-11-10 03:12:05.000,60.0,,,,2.0,,4.0
+32,bbed2942-aedd-4bba-a5cf-3d51f1b27801,Applied,Salta,,,,,,,,,19.0
+33,787a39c3-9b4d-4600-9a97-d9361fe31759,Waitlisted (Auto-Reactivation),Salta,2023-11-29 20:56:45.000,2023-11-30 13:10:50.000,40.0,,,,1.0,,4.0
+34,76485418-ae18-42cf-b85c-67cdef499f06,Active,San Fernando del Valle de Catamarca,,,,A22 D22,Yes,,31.0,,
+35,76485418-ae18-42cf-b85c-67cdef499f06,Active,San Fernando del Valle de Catamarca,,,,A22 D22,Yes,,31.0,,3.0
+36,cbc7b070-fdd9-4d9a-9c0a-719964f228e3,Active,Salta,2023-11-22 21:59:12.000,2023-11-23 19:17:54.000,47.0,A1.3 D3 E1,Yes,,2.0,,4.0
+37,ac9b3298-00f9-434d-8084-d9d222273080,Waitlisted (Auto-Reactivation),San Fernando del Valle de Catamarca,2024-01-08 00:03:57.000,2024-01-08 08:25:20.000,0.0,,,,31.0,0.0,
+38,ac9b3298-00f9-434d-8084-d9d222273080,Waitlisted (Auto-Reactivation),San Fernando del Valle de Catamarca,2024-01-08 00:03:57.000,2024-01-08 08:25:20.000,0.0,,,,31.0,0.0,2.0
+39,279f1c26-2e2b-4ff8-815f-1d2f06e3983a,Pending Interview,Corrientes,,,,,,,11.0,,2.0
+40,279f1c26-2e2b-4ff8-815f-1d2f06e3983a,Pending Interview,Corrientes,,,,,,,11.0,,1.0
+41,4fb7a2e4-df5e-474f-916e-d97f2a89f26c,Active,Salta,,,,B2 C3 D1 D3,Yes,,,,3.0
+42,569ca384-aab9-4348-9aad-c7ec3a51b218,Pending Interview,Salta,,,,,,,6.0,,0.0
+43,279f1c26-2e2b-4ff8-815f-1d2f06e3983a,Pending Interview,Corrientes,,,,,,,11.0,,
+44,9351936a-6f13-429a-8862-323efcc2176b,Applied,Costa Atlantica,,,,,,,,,5.0
+45,734ae9cd-c4d6-43dc-ba2a-c5091d5c6d22,Active,Salta,,,,A1.2 B1,No,,6.0,0.0,2.0
+46,734ae9cd-c4d6-43dc-ba2a-c5091d5c6d22,Active,Salta,,,,A1.2 B1,No,,6.0,0.0,5.0
+47,734ae9cd-c4d6-43dc-ba2a-c5091d5c6d22,Active,Salta,,,,A1.2 B1,No,,6.0,0.0,
+48,fa9eadd5-d70c-4c49-8407-554d37dab2d3,Applied,Bahia Blanca,,,,,,,,,7.0
+49,dfdd97bc-ec74-415e-a7fb-6b93e0f65887,Applied,Salta,,,,,,,,,19.0
+50,943d9cab-cac0-4910-93fc-7d5652eb5bc1,Active,Salta,2024-01-07 01:49:03.000,2024-01-07 18:14:14.000,1.0,A1.2 B1,No,,,,3.0
+51,f946da22-0f2b-4ff3-bffa-31920125744c,Waitlisted (Auto-Reactivation),Salta,2024-01-01 20:51:05.000,2024-01-02 03:25:47.000,7.0,,,,0.0,,5.0
+52,a26c6d37-115c-41e8-b1c8-efbb927519b7,Active,Salta,,,,A1.2 B1,No,,,,3.0

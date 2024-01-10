@@ -1,0 +1,6 @@
+driver_uuid;city_name;total_life_trips;last_trips;median_distance_km;unique_riders_rate;cash_trip_rate;is_fraudulent
+b31444e7-4537-4e2f-a05e-09e55fabfb08;Tucuman;31;31;1.4;0.83;1.0;1.0
+b94a56e8-73ca-496b-b483-7730bc115d71;Cordoba, AR;1610;43;0.0;0.98;0.84;1.0
+cb5bca69-825b-4c6a-b408-c4e2192cd2c8;Tucuman;53;53;1.0;0.39;1.0;1.0
+cd108fa0-acda-4474-ac7f-68cb6c25c31e;Tucuman;49;49;1.1;0.43;1.0;1.0
+e5abba11-ae2c-4ed0-83b6-6da0bbe6d45b;Corrientes;61;61;1.3;0.56;1.0;1.0

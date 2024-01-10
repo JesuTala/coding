@@ -1,0 +1,3 @@
+,driver_uuid,status,driver_flow,last_status_update_timestamp,signup_timestamp,diftime_h,diftime_d,country_name
+0,7ad21205-60f9-4286-bbbe-e9b0fd58b066,Pending Interview,P2P,2023-10-23 09:17:22.000,2023-10-14 12:42:59.000,672,28,Uruguay
+1,e8a2b09c-3e86-4a0b-8944-5b1919618608,Pending Interview,P2P,2023-10-27 00:34:56.000,2023-10-25 22:40:48.000,585,24,Uruguay

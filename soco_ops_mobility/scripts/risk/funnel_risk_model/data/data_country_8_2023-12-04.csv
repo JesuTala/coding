@@ -1,0 +1,18 @@
+,driver_uuid,status,city_name,first_completed_trip_timestamp,last_completed_trip_timestamp,days_active,class,pdl,doc_uuid,shared_vins_with_rejected_drivers,same_ids_with_rejected_drivers,shared_devices_with_rejected_drivers
+0,b790b6ff-2e26-4d00-84e2-f50c33dd31f8,Applied,Buenos Aires,,,,,,,,,3.0
+1,ae03b01f-0b79-4139-83d4-54b6630ff0fa,Applied,Buenos Aires,,,,,,,,,3.0
+2,ecbc68d1-2cba-4757-b452-cb1869f3bcfc,Applied,Buenos Aires,,,,,,,,,3.0
+3,4e0347bc-0b75-4f2b-b6d5-11c9c348863d,Applied,Posadas,,,,,,,2.0,,3.0
+4,9d0ee1af-865d-4335-98ed-0275cfd8b6ff,Applied,Posadas,,,,,,,,,4.0
+5,36deece6-85b8-4530-9c6e-f52370fe7d8b,Applied,Buenos Aires,,,,,,,3.0,,
+6,a65440f4-ef47-4a53-9211-0763d4c42830,Applied,Posadas,,,,,,,,,5.0
+7,74cf4d93-0c5a-4b5c-89b1-f3dff12976b2,Applied,Resistencia,,,,,,,,,5.0
+8,901b294a-cec5-4046-869b-03906d4a07f4,Active,Ciudad de Santa Fe,,,,A2.1 B2,No,,4.0,,
+9,84bcd9c5-d0fa-429c-821d-7f466531319a,Applied,Buenos Aires,,,,,,,,,7.0
+10,9d5f4ccc-3e15-499e-b50d-baa102e1376a,Applied,Resistencia,,,,,,,,,5.0
+11,1bf09208-8159-4b60-b18e-ae11dd710d0b,Pending Interview,Buenos Aires,,,,,,,,,3.0
+12,2761101a-af4f-42d9-b028-2bb08e3d53a6,Applied,Buenos Aires,,,,,,,,,17.0
+13,3868b10e-20a1-4432-bf61-825c5721f49d,Applied,Posadas,,,,,,,,0.0,5.0
+14,f5ad290e-a64b-44e6-a32f-96d165cad655,Applied,Buenos Aires,,,,,,,,,3.0
+15,18ea1524-a1a0-475a-b258-50c1c90b1a00,Applied,Buenos Aires,,,,,,,,,3.0
+16,60c4612c-03b9-44cb-a20b-5db95b94b173,Applied,Buenos Aires,,,,,,,,,3.0

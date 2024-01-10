@@ -1,0 +1,9 @@
+driver_uuid;city_name;total_life_trips;last_trips;median_distance_km;unique_riders_rate;cash_trip_rate;is_fraudulent
+0c5a4011-726b-42c8-b9a0-478a76f80bfa;Salta;500;71;1.2;0.0;1.0;1.0
+55cf080f-8636-4cbb-9f17-6ceced814f08;Ciudad de Santa Fe;39;39;0.7;0.62;1.0;1.0
+7e677618-fe98-4ae6-8c97-ed6444d4affd;Ciudad de Santa Fe;49;49;1.2;0.65;1.0;1.0
+8b5516f9-3940-45a3-bad4-b72d0bc961d8;Tucuman;187;187;0.0;0.0;1.0;1.0
+a2a9a419-92fa-415e-9a17-3054aaa24a7b;Salta;37;37;0.8;0.5;1.0;1.0
+b14f1469-99f7-41aa-abf3-d77c3d6e3c4a;Ciudad de Santa Fe;48;48;1.1;0.3;1.0;1.0
+dbf42f4b-138e-4c35-bdcf-420801c03f2c;Ciudad de Santa Fe;51;51;1.0;0.55;1.0;1.0
+efcaeae5-394f-42b4-b343-189a305e6201;Salta;37;37;0.9;0.47;1.0;1.0

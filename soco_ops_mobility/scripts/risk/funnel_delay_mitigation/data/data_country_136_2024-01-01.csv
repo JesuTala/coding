@@ -1,0 +1,6 @@
+,driver_uuid,status,driver_flow,last_status_update_timestamp,signup_timestamp,city_name,diftime_h,diftime_d,country_name
+0,649a97b6-a772-4430-9cae-7a2a5b3192c3,Pending Interview,P2P,2023-12-30 10:27:06.000,2023-12-28 14:16:07.000,Encarnacion,47,1,Paraguay
+1,2eaf0ec7-9bca-41d3-94c8-1a6bc233c431,Pending Interview,P2P,2023-12-30 15:38:54.000,2023-12-23 14:24:32.000,Asuncion,42,1,Paraguay
+2,acd0a4e3-1297-4091-b298-09e6afd5e764,Pending Interview,P2P,2023-12-30 21:02:04.000,2023-12-15 14:22:25.000,Asuncion,36,1,Paraguay
+3,db390bab-3e45-4cdd-bed9-748d4b717405,Pending Interview,P2P,2023-12-28 14:03:14.000,2023-12-25 22:15:27.000,Asuncion,91,3,Paraguay
+4,96d87c26-be02-48e9-b55a-4e26f6bc89cb,Pending Interview,P2P,2023-12-30 21:02:22.000,2023-12-15 13:12:29.000,Asuncion,36,1,Paraguay

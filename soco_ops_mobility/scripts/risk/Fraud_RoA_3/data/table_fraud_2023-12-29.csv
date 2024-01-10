@@ -1,0 +1,3 @@
+driver_uuid,city_name,days_in_app,total_incentives,total_life_trips,last_trips,median_distance_km,num_riders_fraud_flag,num_legit_riders,unique_riders_rate,cash_trip_rate,biggest_price_repetition,max_trips_per_hour,fraud_rate_same_riders,fraud_median_distance,fraud_amount_trips_per_hour,fraud_cash_method,fraud_biggest_price_repetition,fraud_points
+ba0314f0-be95-49f1-ab6c-55ddfbcf2d5a,Buenos Aires,212,6700.0,539,155,0.74,1,153,0.99,0.65,2,2,0.0,12.0,0.0,0.0,0.0,12.0
+fe86c3ae-be29-4c8e-b1c6-892805805684,Ciudad de Santa Fe,89,205500.0,533,415,2.56,71,213,0.75,0.65,2,5,12.0,0.0,0.0,0.0,0.0,12.0

@@ -1,0 +1,4 @@
+driver_uuid;city_name;total_life_trips;last_trips;median_distance_km;unique_riders_rate;cash_trip_rate;is_fraudulent
+2380da03-6740-442f-9bee-6a9c24663a71;Comodoro Rivadavia;1939;422;0.3;0.98;0.95;1.0
+5d184d44-695f-411b-b722-fb630e1d7f41;Tucuman;90;90;0.0;1.0;1.0;1.0
+877c2357-0937-498c-9d2a-f08e5cedc782;Tucuman;31;31;0.0;1.0;1.0;1.0

@@ -1,0 +1,9 @@
+driver_uuid;city_name;total_life_trips;last_trips;median_distance_km;unique_riders_rate;cash_trip_rate;fraud_rate_same_riders;fraud_median_distance;fraud_cash_method;is_fraudulent
+0acd2af8-1b18-41d1-b9fd-28a125b0e16d;Bariloche;31;31;0.6;0.1;1.0;1.0;1.0;1.0;1.0
+0bf25e99-b788-49eb-ae01-6b10d14536b2;San Salvador de Jujuy;38;38;1.1;0.45;1.0;1.0;1.0;1.0;1.0
+2c68dd64-c811-4613-ac9c-3793e6b8135d;Tucuman;133;133;0.0;0.8;1.0;1.0;1.0;1.0;1.0
+2cddc005-78f5-47e5-a081-b95ec4ffde2f;Corrientes;32;32;1.5;0.64;1.0;1.0;1.0;1.0;1.0
+5062a06e-44d4-4707-8ba5-48aa61f7bf9c;Tucuman;43;43;0.0;0.81;1.0;1.0;1.0;1.0;1.0
+6c6743a6-443c-4640-b672-48f963e59c02;San Salvador de Jujuy;41;41;1.0;0.38;1.0;1.0;1.0;1.0;1.0
+9c5912ba-f595-46aa-b2a5-e8bb5bfca968;Tucuman;138;138;0.0;0.87;1.0;1.0;1.0;1.0;1.0
+ebf02b5a-1e5e-492a-b430-14ea8202aa70;San Salvador de Jujuy;36;36;1.2;0.48;1.0;1.0;1.0;1.0;1.0

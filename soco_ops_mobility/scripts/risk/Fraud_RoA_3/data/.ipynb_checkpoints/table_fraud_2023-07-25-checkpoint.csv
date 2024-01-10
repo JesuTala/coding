@@ -1,0 +1,4 @@
+driver_uuid;city_name;total_life_trips;last_trips;median_distance_km;unique_riders_rate;cash_trip_rate;is_fraudulent
+40eb3378-af20-4a31-8dab-0168edd97c89;Tucuman;31;31;0.0;0.93;1.0;1.0
+663e5679-4aa6-4dee-8555-cffe25f549fd;Posadas;32;32;0.6;0.64;1.0;1.0
+f5f58ece-6b99-4121-a862-271b29c48349;Tucuman;75;75;0.0;0.93;1.0;1.0

@@ -1,0 +1,11 @@
+driver_uuid,city_name,days_in_app,total_incentives,total_life_trips,last_trips,median_distance_km,num_riders_fraud_flag,num_legit_riders,unique_riders_rate,cash_trip_rate,biggest_price_repetition,max_trips_per_hour,fraud_rate_same_riders,fraud_median_distance,fraud_amount_trips_per_hour,fraud_cash_method,fraud_biggest_price_repetition,fraud_points
+059c1287-7530-4712-b4bc-7900e0270db2,Tucuman,10,7000.0,25,25,1.06,4,15,0.79,0.88,4,4,12.0,0.0,0.0,0.0,0.0,12.0
+182c0427-91fb-47ed-8532-735c18333018,Buenos Aires,10,,41,41,0.08,0,41,1.0,0.0,1,8,0.0,12.0,0.0,0.0,0.0,12.0
+413589aa-df18-4671-877b-7b865e136c4f,Buenos Aires,10,,30,30,0.34,1,28,0.97,0.0,1,11,0.0,12.0,0.0,0.0,0.0,12.0
+433839f9-3a3f-4d9b-8ad8-5ac67fe30c89,Tucuman,116,7000.0,28,28,0.37,2,13,0.87,0.96,2,9,0.0,12.0,0.0,0.0,0.0,12.0
+4e8c469d-acc8-4ec3-a0cb-59baede63c9e,Tucuman,72,49200.0,166,166,2.01,32,100,0.76,1.0,2,12,12.0,0.0,0.0,0.0,0.0,12.0
+7fe28395-e6c8-44f7-94f7-612294d65298,Ciudad de Santa Fe,522,416828.0,1077,558,2.96,103,335,0.76,0.79,2,8,12.0,0.0,0.0,0.0,0.0,12.0
+97b59b2d-26f1-4c30-abdc-2bcff37a18ee,Buenos Aires,10,,34,34,0.55,1,32,0.97,0.0,1,9,0.0,12.0,0.0,0.0,0.0,12.0
+a8a7fce5-fd09-4679-bfb7-745da663af00,Buenos Aires,9,,39,39,0.0,1,37,0.97,0.03,2,10,0.0,12.0,0.0,0.0,0.0,12.0
+b76ae36d-dd38-4598-9df4-fe63863f51df,Rosario,58,114600.0,544,507,3.59,10,470,0.98,0.74,6,6,0.0,0.0,0.0,0.0,12.0,12.0
+bb5ec0a1-f2f5-4406-8569-7fd5cacc70a1,Buenos Aires,10,,31,31,0.4,0,31,1.0,0.0,1,8,0.0,12.0,0.0,0.0,0.0,12.0

@@ -1,0 +1,4 @@
+driver_uuid;city_name;days_in_app;total_life_trips;last_trips;median_distance_km;unique_riders_rate;cash_trip_rate;rejected_date;is_fraudulent
+186f86df-9cea-42e6-a79e-a5f354ec1aeb;Tucuman;15;57;57;0.0;0.08;1.0;2023-11-19 03:00:17.855;1.0
+506a29a3-5814-431e-9130-bba3ce7eed45;Comodoro Rivadavia;160;1068;163;0.1;1.0;0.87;2023-11-19 03:00:17.855;1.0
+c06dad38-ec94-4d34-ab90-51c9cf9e3815;Corrientes;9;60;60;1.5;0.36;1.0;2023-11-19 03:00:17.855;1.0

@@ -1,0 +1,8 @@
+driver_uuid,city_name,days_in_app,total_incentives,total_life_trips,last_trips,median_distance_km,num_riders_fraud_flag,num_legit_riders,unique_riders_rate,cash_trip_rate,biggest_price_repetition,max_trips_per_hour,fraud_rate_same_riders,fraud_median_distance,fraud_amount_trips_per_hour,fraud_cash_method,fraud_biggest_price_repetition,fraud_points
+1200cd2e-d094-43b7-b8b6-f2fb41b8cec8,Tucuman,87,144200.0,738,473,2.51,135,80,0.37,1.0,2,6,12.0,0.0,0.0,0.0,0.0,12.0
+1e873c46-2752-488e-8b50-d963f413103e,Formosa,107,141700.0,441,343,2.66,38,228,0.86,0.8,6,5,0.0,0.0,0.0,0.0,12.0,12.0
+2e8f5628-4a55-43d1-b047-346faac1c139,Ciudad de Santa Fe,183,98797.0,1249,197,0.84,6,86,0.93,0.89,8,12,0.0,0.0,0.0,0.0,12.0,12.0
+4e0abe38-449b-4284-a02b-6dce8e8abd26,Santiago del Estero,21,170960.0,160,160,1.93,30,94,0.76,1.0,3,12,12.0,0.0,0.0,0.0,0.0,12.0
+56d2139c-b807-4c8c-854b-8c5b3165eb97,Santiago del Estero,22,50000.0,45,45,1.96,0,45,1.0,1.0,3,15,0.0,0.0,12.0,0.0,0.0,12.0
+56d8420c-a53d-4499-afac-1f38516a33bd,Formosa,62,191000.0,246,245,3.04,18,178,0.91,0.84,7,6,0.0,0.0,0.0,0.0,12.0,12.0
+97badde4-d463-41d0-bf05-2d187f704f20,Ushuaia,170,,22,22,0.37,0,22,1.0,0.59,1,2,0.0,12.0,0.0,0.0,0.0,12.0

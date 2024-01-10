@@ -1,0 +1,4 @@
+,driver_uuid,status,city_name,first_completed_trip_timestamp,last_completed_trip_timestamp,days_active,class,pdl,doc_uuid,shared_vins_with_rejected_drivers,same_ids_with_rejected_drivers,shared_devices_with_rejected_drivers
+0,9ccf4266-79d0-443b-90ac-0ae97769b4c9,Applied,Tucuman,,,,,,,,,4
+1,5f35423b-b7a9-45ad-98fe-3f8ad88a54a6,Pending Interview,Tucuman,,,,,,,9.0,2.0,1
+2,23d225d1-ae13-48cc-8520-5bd873482501,Applied,"Cordoba, AR",,,,,,,3.0,,3

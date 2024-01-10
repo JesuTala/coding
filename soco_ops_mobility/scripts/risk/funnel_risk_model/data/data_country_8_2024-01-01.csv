@@ -1,0 +1,17 @@
+,driver_uuid,status,city_name,first_completed_trip_timestamp,last_completed_trip_timestamp,days_active,class,pdl,doc_uuid,shared_vins_with_rejected_drivers,same_ids_with_rejected_drivers,shared_devices_with_rejected_drivers
+0,56d2139c-b807-4c8c-854b-8c5b3165eb97,Waitlisted (Auto-Reactivation),Santiago del Estero,2023-12-10 13:52:53.000,2023-12-10 17:09:25.000,21.0,,,,3.0,1.0,
+1,ec2d529c-468c-4d85-9e8c-b528d4ae3364,Active,Salta,2023-12-27 15:01:23.000,2023-12-27 22:15:01.000,4.0,A1.3 B2 C3 D1 D3,Yes,,1.0,,4.0
+2,f1aaa95b-f347-431d-8cea-bcc587a3743d,Active,Salta,2023-12-17 10:10:37.000,2023-12-30 23:55:33.000,14.0,A1.4 D1 D3 E1,Yes,,1.0,0.0,3.0
+3,33b23d51-979f-4bd6-84b9-9db335bf31e4,Waitlisted (Auto-Reactivation),Tucuman,,,,,,,,,25.0
+4,f1aaa95b-f347-431d-8cea-bcc587a3743d,Active,Salta,2023-12-17 10:10:37.000,2023-12-30 23:55:33.000,14.0,A1.4 D1 D3 E1,Yes,,2.0,0.0,3.0
+5,8d5cb139-a653-41bf-a4b0-4b1f48443f0d,Pending Interview,Salta,,,,,,,,,6.0
+6,03a1e94b-de4b-4bd6-b57f-a9fb3153e25e,Active,Buenos Aires,,,,B.1,No,,2.0,,25.0
+7,03a1e94b-de4b-4bd6-b57f-a9fb3153e25e,Active,Buenos Aires,,,,B.1,No,,2.0,,109.0
+8,56d2139c-b807-4c8c-854b-8c5b3165eb97,Waitlisted (Auto-Reactivation),Santiago del Estero,2023-12-10 13:52:53.000,2023-12-10 17:09:25.000,21.0,,,,3.0,1.0,3.0
+9,56d2139c-b807-4c8c-854b-8c5b3165eb97,Waitlisted (Auto-Reactivation),Santiago del Estero,2023-12-10 13:52:53.000,2023-12-10 17:09:25.000,21.0,,,,1.0,1.0,3.0
+10,56d2139c-b807-4c8c-854b-8c5b3165eb97,Waitlisted (Auto-Reactivation),Santiago del Estero,2023-12-10 13:52:53.000,2023-12-10 17:09:25.000,21.0,,,,3.0,1.0,2.0
+11,3b564536-a4b1-4e25-b19c-ff9f1956147a,Active,Salta,2023-12-28 14:10:01.000,2023-12-29 12:13:58.000,3.0,B1,No,,,,4.0
+12,c7dc674b-f9e7-4ca5-81f0-bcbe7ccd21e4,Active,Buenos Aires,,,,A1.4 D1 D3 E1,Yes,,2.0,0.0,3.0
+13,0da76dad-49a9-4bc1-a5ce-79cc2e4baf96,Active,Salta,2023-12-26 13:32:19.000,2023-12-26 21:56:01.000,5.0,A1.2 B2 C3 D1 D3,Yes,,0.0,,4.0
+14,01073c5f-784e-46a8-88f1-de9292cc44bd,Applied,Buenos Aires,,,,,,,,,3.0
+15,5b737aa6-fba1-4357-83de-f7f22eaf2b77,Active,Buenos Aires,,,,A3 B1 B2 D1 D2,Yes,,,,7.0

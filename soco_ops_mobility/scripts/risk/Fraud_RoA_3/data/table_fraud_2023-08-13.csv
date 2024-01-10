@@ -1,0 +1,2 @@
+driver_uuid;city_name;total_life_trips;last_trips;median_distance_km;unique_riders_rate;cash_trip_rate;is_fraudulent
+85196a70-5cfc-417d-a06e-a98c069b9df1;Tucuman;160;160;0.3;0.83;0.98;1.0

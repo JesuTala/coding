@@ -1,0 +1,7 @@
+driver_uuid,driver_flow,city_name,days_in_app,total_incentives,total_life_trips,last_trips,median_distance_km,num_riders_fraud_flag,num_legit_riders,unique_riders_rate,cash_trip_rate,biggest_price_repetition,max_trips_per_hour,fraud_rate_same_riders,fraud_median_distance,fraud_amount_trips_per_hour,fraud_cash_method,fraud_biggest_price_repetition,fraud_points
+14f3c132-b87a-46b4-bafb-b83558e7418b,SUV,Tucuman,157,90000.0,1144,242,2.32,14,159,0.92,0.89,11,10,0.0,0.0,0.0,0.0,12.0,12.0
+2ab9382a-f545-4cb8-b561-68a1d1332513,SUV,San Juan,21,10000.0,22,22,4.73,5,12,0.71,0.86,1,4,12.0,0.0,0.0,0.0,0.0,12.0
+6b27ce98-7b45-4dcf-aa21-298a8d206f4c,P2P,Corrientes,56,36900.0,236,107,1.24,7,86,0.92,0.95,11,6,0.0,0.0,0.0,0.0,12.0,12.0
+afa4ee17-aed2-4ba4-aaf0-454675351c85,P2P,Rosario,264,88400.0,1054,437,4.57,5,423,0.99,0.7,7,6,0.0,0.0,0.0,0.0,12.0,12.0
+ba0314f0-be95-49f1-ab6c-55ddfbcf2d5a,P2P,Buenos Aires,218,3700.0,556,88,0.06,0,88,1.0,0.64,2,2,0.0,12.0,0.0,0.0,0.0,12.0
+d968dbd8-c367-4ee6-97a3-386cc2e8aa6d,SUV,Posadas,16,18000.0,68,68,3.6,3,61,0.95,0.9,6,6,0.0,0.0,0.0,0.0,12.0,12.0

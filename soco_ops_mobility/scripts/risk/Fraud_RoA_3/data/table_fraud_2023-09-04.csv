@@ -1,0 +1,5 @@
+driver_uuid;city_name;total_life_trips;last_trips;median_distance_km;unique_riders_rate;cash_trip_rate;is_fraudulent
+31ebbcaf-d94d-4458-b1d7-af4c028b3ec7;Salta;930;32;0.4;0.0;1.0;1.0
+6472f7e6-0855-4b3c-93ab-210d49c957fb;Tucuman;89;89;0.0;0.05;1.0;1.0
+70268621-f65e-485f-8c73-9bfb1312da87;Tucuman;109;96;0.0;0.68;0.96;1.0
+8fa2fbaf-146d-4c60-b672-df9a58a632fb;San Salvador de Jujuy;46;46;0.5;0.24;1.0;1.0

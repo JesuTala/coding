@@ -1,0 +1,10 @@
+,driver_uuid,status,city_name,first_completed_trip_timestamp,last_completed_trip_timestamp,days_active,class,pdl,doc_uuid,shared_vins_with_rejected_drivers,same_ids_with_rejected_drivers,shared_devices_with_rejected_drivers
+0,e2145c6e-bbe0-4a78-ba48-11a7886c8fdd,Applied,Buenos Aires,,,,,,,,,4.0
+1,8efc8487-174f-4c8a-9973-56418e7dba63,Applied,Bahia Blanca,,,,,,,9.0,,5.0
+2,09d7836e-fba0-411e-85dc-6b057970043e,Active,Buenos Aires,,,,A.3 B.1 D.1,Yes,,4.0,,
+3,2b4dbe91-a41d-46bb-8777-10efd0e9f0db,Active,Resistencia,,,,A1.2,No,,3.0,,
+4,ad4c2a7e-aa84-49f1-85e4-dbbf1c96052f,Pending Interview,Tucuman,,,,,,,,,6.0
+5,1644bff3-3da5-497f-8e3b-65a35cf2c687,Active,"Cordoba, AR",,,,A.1.2 B.1 C.3 D.1 D.3,Yes,,1.0,,72.0
+6,1d94ff6e-fb22-4298-b091-0557fb5279e8,Applied,Tucuman,,,,,,,,,3.0
+7,f129a620-0ca0-49c1-b9f2-726db2f423b1,Active,Buenos Aires,,,,D.1.2,Yes,,,,72.0
+8,4b50edd6-021b-432f-8372-e3fe708112f5,Pending Interview,Buenos Aires,,,,,,,4.0,,

@@ -1,0 +1,6 @@
+,driver_uuid,status,driver_flow,last_status_update_timestamp,signup_timestamp,city_name,diftime_h,diftime_d,country_name
+0,8ab4355f-0bf5-438c-85cc-625c2dd81e29,Pending Interview,P2P,2023-12-04 17:51:53.000,2023-11-15 23:26:16.000,Talca,194,8,Chile
+1,fe656478-b47d-457b-91b9-cc929241e54f,Pending Interview,P2P,2023-11-23 23:21:06.000,2023-11-19 03:19:47.000,Valparaiso,453,18,Chile
+2,e8e590fa-a700-44d4-9dc6-4e66ff3bd3e5,Pending Interview,P2P,2023-11-23 23:20:43.000,2023-11-19 14:02:46.000,Coyhaique,453,18,Chile
+3,644c441a-2f64-4977-9404-86e88d62652b,Pending Interview,P2P,2023-11-23 23:21:25.000,2023-11-19 17:31:34.000,Calama,453,18,Chile
+4,6c2df58e-b84d-4ffc-a0a6-f61b144ec4df,Pending Interview,P2P,2023-11-26 16:54:35.000,2023-11-23 17:53:32.000,Santiago,387,16,Chile

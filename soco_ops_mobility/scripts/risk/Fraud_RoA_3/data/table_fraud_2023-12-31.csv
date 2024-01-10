@@ -1,0 +1,5 @@
+driver_uuid,city_name,days_in_app,total_incentives,total_life_trips,last_trips,median_distance_km,num_riders_fraud_flag,num_legit_riders,unique_riders_rate,cash_trip_rate,biggest_price_repetition,max_trips_per_hour,fraud_rate_same_riders,fraud_median_distance,fraud_amount_trips_per_hour,fraud_cash_method,fraud_biggest_price_repetition,fraud_points
+158c21c8-98a5-4084-82b7-9a02512e8567,Buenos Aires,524,144550.0,3575,440,4.17,2,435,1.0,0.79,11,6,0.0,0.0,0.0,0.0,12.0,12.0
+ba0314f0-be95-49f1-ab6c-55ddfbcf2d5a,Buenos Aires,214,6700.0,548,164,0.68,1,162,0.99,0.66,2,2,0.0,12.0,0.0,0.0,0.0,12.0
+e5f627ab-e7e6-43fc-9f69-0fd0b0baceba,Comodoro Rivadavia,359,99400.0,2073,468,2.86,76,271,0.78,0.9,3,5,12.0,0.0,0.0,0.0,0.0,12.0
+fe86c3ae-be29-4c8e-b1c6-892805805684,Ciudad de Santa Fe,91,218000.0,548,430,2.57,76,216,0.74,0.65,2,5,12.0,0.0,0.0,0.0,0.0,12.0

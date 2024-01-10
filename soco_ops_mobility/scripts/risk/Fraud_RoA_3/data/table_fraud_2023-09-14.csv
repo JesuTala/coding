@@ -1,0 +1,6 @@
+driver_uuid;city_name;days_in_app;total_life_trips;last_trips;median_distance_km;unique_riders_rate;cash_trip_rate;rejected_date;is_fraudulent
+12e54cc4-f45e-44fa-8f23-e485f6e04695;San Salvador de Jujuy;6;48;48;0.6;0.88;1.0;2023-09-14 11:00:40.820;1.0
+5153d430-0a36-43ab-ae0d-55606a2a086c;Tucuman;20;160;160;0.7;0.69;1.0;2023-09-14 11:00:40.820;1.0
+742560b5-b0c4-47eb-ab19-a51d8029fa45;Tucuman;29;75;75;1.3;0.64;1.0;2023-09-14 11:00:40.820;1.0
+ab055426-1c55-4593-80a8-9d162596a64d;San Salvador de Jujuy;6;48;48;0.7;0.86;1.0;2023-09-14 11:00:40.820;1.0
+e4b1814a-dca2-462c-bcb4-75a81e5d12e4;San Salvador de Jujuy;6;46;46;0.7;0.85;1.0;2023-09-14 11:00:40.820;1.0

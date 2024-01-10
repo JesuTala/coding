@@ -1,0 +1,4 @@
+driver_uuid,city_name,days_in_app,total_incentives,total_life_trips,last_trips,median_distance_km,num_riders_fraud_flag,num_legit_riders,unique_riders_rate,cash_trip_rate,biggest_price_repetition,max_trips_per_hour,fraud_rate_same_riders,fraud_median_distance,fraud_amount_trips_per_hour,fraud_cash_method,fraud_biggest_price_repetition,fraud_points
+55921e6f-ce70-4e5e-b6b6-e0362c5b9d6f,Formosa,97,6300.0,24,24,2.22,1,2,0.67,1.0,3,2,12.0,0.0,0.0,0.0,0.0,12.0
+8d53623d-0eec-4fab-8980-ae2e30d353b0,Corrientes,7,17700.0,62,62,1.61,10,2,0.17,1.0,2,10,12.0,0.0,0.0,0.0,0.0,12.0
+9d23771c-b8fb-4130-a763-b89e28651a66,Tucuman,30,,30,30,2.48,5,18,0.78,0.9,2,4,12.0,0.0,0.0,0.0,0.0,12.0

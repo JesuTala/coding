@@ -1,0 +1,4 @@
+cash_trip_rate,city_name,days_in_app,driver_uuid,is_fraudulent,last_trips,median_distance_km,rejected_date,total_life_trips,unique_riders_rate
+1.0,Tucuman,33,614d20a1-1005-4971-8b15-33535f421fc6,1.0,120,0.0,2023-09-12 11:05:59.279,120,0.48
+1.0,Tucuman,42,b5a9ae66-6c38-43d8-a3a1-a4cbc3607d79,1.0,160,0.0,2023-09-12 11:05:59.279,160,0.69
+1.0,Tucuman,38,d231fa7e-c5dd-47c1-9959-4e6471e26e03,1.0,192,0.0,2023-09-12 11:05:59.279,192,0.4

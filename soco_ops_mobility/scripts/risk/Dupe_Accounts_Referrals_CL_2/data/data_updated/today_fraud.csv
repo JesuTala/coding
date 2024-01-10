@@ -1,0 +1,109 @@
+driver_uuid,status,disable,domain,reason,date_tag_added
+02feee17-64b9-4e84-8d89-8d3b8ddb8d11,Applied,0,live,inviter with tag & invitee without,2024-01-10
+08082fd9-e4c1-48cc-b9ff-437eef9660df,Applied,0,gmail,inviter with tag & invitee without,2024-01-10
+09cbba63-54bb-4b09-892d-820d3e4b1abf,Rejected,0,outlook,inviter with tag & invitee without,2024-01-10
+0a6bea2f-837f-41c1-906c-7859dda241ba,Active,0,gmail,too many tagged relations,2024-01-10
+0c3cafa6-5883-4fb5-8eb6-723c7bd8a3fd,Rejected,0,outlook,inviter with tag & invitee without,2024-01-10
+0c506043-e5d5-4bb4-9f27-687cf496caf7,Active,0,outlook,inviter with tag & invitee without,2024-01-10
+13914967-26a3-4616-872d-89685334d8f1,Pending Interview,0,yopmail,inviter with tag & invitee without,2024-01-10
+16da52c7-25f1-4297-8283-0ea019f2f87d,Active,0,gmail,too many tagged relations,2024-01-10
+1765b525-fd9b-49d1-800b-f1236993b0d0,Applied,0,gmail,inviter with tag & invitee without,2024-01-10
+194f4ba0-1dad-4062-a504-884774b2df8d,Active,0,yopmail,too many tagged relations,2024-01-10
+1a0ad832-42aa-44ee-aba6-a6785f51ab71,Rejected,0,gmail,too many tagged relations,2024-01-10
+1af37214-968b-4434-93de-43bc41e4cdd6,Waitlisted (Auto-Reactivation),0,gmail,too many tagged relations,2024-01-10
+1c715a73-f672-47c0-b0e7-2be78288623d,Rejected,0,yopmail,inviter with tag & invitee without,2024-01-10
+1d91d05d-7bf2-4cca-b4a4-63ea0d40f3d6,Active,0,outlook,inviter with tag & invitee without,2024-01-10
+1f203586-b262-415f-af05-9ee35de47314,Rejected,0,gmail,too many tagged relations,2024-01-10
+1fa4a783-9892-480c-bfca-da6cfe4ac449,Applied,0,gmail,too many tagged relations,2024-01-10
+2175a356-1843-477c-9283-fac7661769bd,Active,0,gmail,too many tagged relations,2024-01-10
+21b4f05c-eb5e-4adc-844d-ee668589c95c,Rejected,0,gmail,too many tagged relations,2024-01-10
+22aab6f7-54bf-4b7a-b355-e27af8180809,Applied,0,hotmail,too many tagged relations,2024-01-10
+239e58e4-1a13-4667-b096-cba119e61493,Rejected,0,gmail,too many tagged relations,2024-01-10
+263f7bab-58a3-4a51-811d-c4dc61afafd2,Active,0,hotmail,too many tagged relations,2024-01-10
+26788929-f374-403f-a219-ee06675eed3b,Pending Interview,0,gmail,too many tagged relations,2024-01-10
+2684046f-f30f-4c4e-b500-b750fef6f380,Pending Interview,0,gmail,inviter with tag & invitee without,2024-01-10
+26a8eef2-01c4-4cbf-9fdb-75d2ed1ab383,Applied,0,live,inviter with tag & invitee without,2024-01-10
+29538f11-4b83-481d-806f-3814787879d4,Applied,0,hotmail,inviter with tag & invitee without,2024-01-10
+29c4610d-4bf0-4f9b-ae8c-3e72614a6435,Rejected,0,gmail,too many tagged relations,2024-01-10
+32c0b6a0-067c-4071-b74a-791d103e2964,Rejected,0,gmail,too many tagged relations,2024-01-10
+35a9dc87-bab2-4996-ab8e-1640fb0bc776,Active,0,outlook,inviter with tag & invitee without,2024-01-10
+3fd91d62-8996-4ed4-b3aa-dd13cc9e2fc1,Active,0,yopmail,fake domain,2024-01-10
+47d3ca42-6952-4b36-b084-15ab5a35d1ce,Active,0,gmail,too many tagged relations,2024-01-10
+47dcf280-2fd2-4372-a023-7387fca25850,Pending Interview,0,yopmail,too many tagged relations,2024-01-10
+4962fcdc-50f0-4aa6-a2d5-ebff008b4fe0,Active,0,gmail,too many tagged relations,2024-01-10
+496ff1f4-49a7-432e-902b-aed620dff65e,Active,0,gmail,too many tagged relations,2024-01-10
+49be4a74-8819-4f30-8443-0f899ebc0455,Rejected,0,yopmail,too many tagged relations,2024-01-10
+4ff74d4b-06df-4d70-b855-291b124c87e1,Rejected,0,outlook,inviter with tag & invitee without,2024-01-10
+515a3eec-78d7-4803-8999-e1ac68d3df64,Rejected,0,gmail,too many tagged relations,2024-01-10
+53756d8e-156a-4e23-a9cd-bd6233372bd9,Active,0,gmail,inviter with tag & invitee without,2024-01-10
+55b8b466-5f1a-4354-8f57-8c277652d9ec,Rejected,0,outlook,inviter with tag & invitee without,2024-01-10
+56ee1d19-8550-401c-8e5a-28d4aa9c6d0e,Rejected,0,outlook,inviter with tag & invitee without,2024-01-10
+57e8ae8f-d35d-4f16-b7fa-1dfb3dd8f238,Pending Interview,0,gmail,too many tagged relations,2024-01-10
+5c4149dd-27a8-4d68-a118-6bef713ff7d5,Applied,0,gmail,inviter with tag & invitee without,2024-01-10
+5ce20c29-69a4-432f-82ce-4882f93c02c3,Applied,0,gmail,inviter with tag & invitee without,2024-01-10
+65abaab4-a5d5-4b35-bd42-440e2cc36f67,Applied,0,gmail,inviter with tag & invitee without,2024-01-10
+67c63780-5b35-467d-8da6-45847f2d104e,Applied,0,gmail,inviter with tag & invitee without,2024-01-10
+6ae0918c-ab00-4991-8087-62aa8a410caf,Applied,0,gmail,inviter with tag & invitee without,2024-01-10
+6c9d14d1-922d-4cd5-938d-d9500f757eb3,Active,0,gmail,too many tagged relations,2024-01-10
+7089e111-a746-4569-9143-ddfb82780da4,Active,0,traza,too many tagged relations,2024-01-10
+70f37eda-c849-4a75-be75-490ab66c8fd7,Active,0,gmail,too many tagged relations,2024-01-10
+726c703b-d447-4be8-b0f4-02d1abc3bb19,Applied,0,gmail,too many tagged relations,2024-01-10
+73d0d95d-cd5d-457f-9123-822558cade21,Applied,0,gmail,inviter with tag & invitee without,2024-01-10
+75fdeb8e-f752-4994-8913-7795a6f4282f,Active,0,gmail,too many tagged relations,2024-01-10
+78bdc506-67ac-4e25-8faf-eaab8d41a06a,Pending Interview,0,gmail,too many tagged relations,2024-01-10
+7b6456ef-3b0f-43a8-bb63-7d81790fbc69,Rejected,0,gmail,too many tagged relations,2024-01-10
+7c8308b6-a8ed-4382-bfc9-2982ac9b1690,Active,0,hotmail,too many tagged relations,2024-01-10
+7cbdb04c-7c47-4d12-86f7-bdbcf9e4403c,Applied,0,gmail,too many tagged relations,2024-01-10
+7d23a502-e36f-4c42-806a-dce18a10c66f,Rejected,0,gmail,inviter with tag & invitee without,2024-01-10
+817f2df9-e008-40ec-bb32-61784179e48d,Active,0,yopmail,too many tagged relations,2024-01-10
+874e1e5b-accc-44f1-b12a-801011624b48,Active,0,gmail,too many tagged relations,2024-01-10
+8b7263a8-8ff9-4f71-ac5a-4b084b1c92f3,Rejected,0,gmail,too many tagged relations,2024-01-10
+8cb21753-b8c1-4626-8770-55d87ee50741,Rejected,0,gmail,too many tagged relations,2024-01-10
+8d4c253c-5997-4df8-867c-622c858b1529,Wait Listed,0,yahoo,inviter with tag & invitee without,2024-01-10
+91c0b0ca-d004-44e9-a50b-9399ab9c3603,Active,0,yopmail,too many tagged relations,2024-01-10
+92861830-e3bd-4093-b67a-f15dd0ecee4f,Rejected,0,gmail,too many tagged relations,2024-01-10
+92d7c6a8-6590-43fd-8bce-db951abd1386,Active,0,gmail,too many tagged relations,2024-01-10
+938bf3d3-42ac-4ccd-8340-bbe86070e695,Pending Interview,0,gmail,too many tagged relations,2024-01-10
+93f2c649-e1e9-44da-a827-30ce0b024fc1,Waitlisted (Auto-Reactivation),0,gmail,too many tagged relations,2024-01-10
+97cd1473-b8e3-43a4-99e5-10d39ad6414e,Rejected,0,gmail,too many tagged relations,2024-01-10
+97d64182-fd0f-403c-b825-c795d356db9a,Applied,0,gmail,inviter with tag & invitee without,2024-01-10
+9937e456-10b6-4950-8e80-87d65866d7ce,Active,0,gmail,too many tagged relations,2024-01-10
+99bf72ec-7ffb-4478-8a1d-b42d00eff029,Applied,0,gmail,too many tagged relations,2024-01-10
+9eb6dbe8-b26a-4871-ac0b-b8126d5c270e,Pending Interview,0,gmail,too many tagged relations,2024-01-10
+a305eac1-a79f-49d9-b1d7-fe1899e33d6d,Applied,0,yopmail,too many tagged relations,2024-01-10
+a4580213-69ec-49fe-bdad-6d6c0c06517d,Applied,0,hotmail,too many tagged relations,2024-01-10
+a5851200-c1d2-489d-a32c-b53e7caf96bc,Active,0,gmail,too many tagged relations,2024-01-10
+a62c07f3-2927-4dd6-ab2c-f8b90b169055,Rejected,0,outlook,inviter with tag & invitee without,2024-01-10
+a9841be3-63a3-4c0a-b17b-4b5f011d3d1e,Active,0,gmail,too many tagged relations,2024-01-10
+aa912fdb-772c-49c7-96ac-b572230446b4,Rejected,0,outlook,inviter with tag & invitee without,2024-01-10
+aaa9cb0f-50d9-4c77-83d2-a2c01ffa0b7d,Pending Interview,0,yopmail,too many tagged relations,2024-01-10
+ae601409-a57e-491f-8c90-6f719cef0330,Pending Interview,0,gmail,inviter with tag & invitee without,2024-01-10
+b0007661-eae4-48f9-a926-41340f32d832,Rejected,0,outlook,inviter with tag & invitee without,2024-01-10
+b22a4b24-cbd9-4f16-af1e-5f1b97b3a4f8,Rejected,0,outlook,inviter with tag & invitee without,2024-01-10
+b91cd16d-633e-4803-83c5-8f0973458a6a,Rejected,0,gmail,too many tagged relations,2024-01-10
+b9954e1c-5d86-4241-8191-d0f40be6df59,Pending Interview,0,yopmail,inviter with tag & invitee without,2024-01-10
+bcba1817-580b-4957-8617-299b8e280b9a,Active,0,gmail,too many tagged relations,2024-01-10
+bd7000e8-299e-47c5-9ac3-d685312b4947,Rejected,0,gmail,inviter with tag & invitee without,2024-01-10
+c55b9a08-074f-4ea8-ad97-894dac2d9797,Pending Interview,0,yopmail,fake domain,2024-01-10
+c683e096-6fbb-4461-a95e-acb8bcfacd37,Applied,0,gmail,inviter with tag & invitee without,2024-01-10
+cb5398ef-2913-4b74-8da6-69d9b7844c02,Applied,0,hotmail,too many tagged relations,2024-01-10
+cd8364de-3519-4ecc-962d-53cc8d46c723,Rejected,0,outlook,inviter with tag & invitee without,2024-01-10
+ce71c734-1072-4508-8532-5710e1e13ec6,Applied,0,hotmail,too many tagged relations,2024-01-10
+cff18228-b4b3-4f47-ab6b-c823179e68e1,Pending Interview,0,gmail,too many tagged relations,2024-01-10
+d21cffee-b033-45c8-9a5d-634f4216a98e,Active,0,yopmail,fake domain,2024-01-10
+d283f25f-70a8-4553-a9c4-1e476d867879,Pending Interview,0,yopmail,fake domain,2024-01-10
+e8a45d9a-dc9e-444e-9f0e-d7396b77c664,Active,0,outlook,inviter with tag & invitee without,2024-01-10
+e9e25e73-fcac-45eb-9f20-472e55fe3007,Applied,0,gmail,too many tagged relations,2024-01-10
+ec8942ab-2919-493b-a4e9-8e68f55fbe22,Applied,0,gmail,too many tagged relations,2024-01-10
+edc2307e-230a-4f5c-8714-f3603a149bc3,Applied,0,gmail,too many tagged relations,2024-01-10
+f53fd332-a0e8-4615-94a5-ef6d176ef4c9,Pending Interview,0,yopmail,inviter with tag & invitee without,2024-01-10
+f79273e4-6d9a-40ce-82d9-1e07e396d895,Pending Interview,0,gmail,too many tagged relations,2024-01-10
+f86655dc-4cd8-4a6a-9ff3-f4e703cacbdf,Rejected,0,gmail,too many tagged relations,2024-01-10
+f906ea3a-a70b-4c1c-86d3-daaeffa0974c,Pending Interview,0,gmail,inviter with tag & invitee without,2024-01-10
+f9e71022-de77-4b9c-99e8-437f1764adf9,Active,0,yopmail,too many tagged relations,2024-01-10
+fa2e6d37-0db7-44d0-8d6f-778381f0c551,Active,0,gmail,too many tagged relations,2024-01-10
+fb45ddbd-6bda-41c9-b1ac-e19bda8270e0,Waitlisted (Auto-Reactivation),0,gmail,too many tagged relations,2024-01-10
+fb645e5d-de80-4685-b306-48cc72ed80f9,Waitlisted (Auto-Reactivation),0,gmail,inviter with tag & invitee without,2024-01-10
+fc188712-3d7b-4b19-b1c1-8b37191727f9,Rejected,0,yopmail,fake domain,2024-01-10
+feb8f69e-66e7-4aea-aaf2-b502a86206b0,Active,0,gmail,too many tagged relations,2024-01-10
+fed7facd-fadf-4757-8f3f-5031c153b5ba,Applied,0,gmail,too many tagged relations,2024-01-10

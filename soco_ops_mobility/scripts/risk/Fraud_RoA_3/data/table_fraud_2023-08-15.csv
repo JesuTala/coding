@@ -1,0 +1,3 @@
+driver_uuid;city_name;total_life_trips;last_trips;median_distance_km;unique_riders_rate;cash_trip_rate;is_fraudulent
+d201ce45-d917-4bf8-bc87-2803630ca5d7;Ciudad de Santa Fe;41;41;0.6;0.42;1.0;1.0
+d59cee41-2522-4d40-b68a-a0cffb5f2100;Posadas;34;34;0.5;0.6;1.0;1.0

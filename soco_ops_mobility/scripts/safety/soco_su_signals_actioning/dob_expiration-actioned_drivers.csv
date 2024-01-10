@@ -1,0 +1,2 @@
+driver_uuid,country_name,driver_status,days_from_su,dob,expiration_date,count_drivers_dob_expiration,count_rejected_wl_drivers_dob_expiration,rejected_total_drivers_ratio_dob_expiration
+589185e0-57f3-4e65-b01d-f7eeb86c1893,Argentina,Pending Interview,2,699235199,1707955199,18,16,0.8888888888888888

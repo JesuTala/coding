@@ -1,0 +1,30 @@
+,driver_uuid,status,city_name,first_completed_trip_timestamp,last_completed_trip_timestamp,days_active,class,pdl,doc_uuid,shared_vins_with_rejected_drivers,same_ids_with_rejected_drivers,shared_devices_with_rejected_drivers
+0,dc675bea-4671-4f73-8084-95e0d805c321,Applied,Buenos Aires,,,,,,,,,5.0
+1,5463724d-1bd3-4663-a463-54adb197c562,Active,Ciudad de Santa Fe,,,,A2.1 E1,No,,2.0,,3.0
+2,5eb1571f-d4fd-47bb-ac25-07663a4bee95,Active,Santiago del Estero,,,,A1.3 B1,No,,,,3.0
+3,378d5d70-1a2a-4749-8fd8-e97981a79352,Active,Buenos Aires,,,,B.1,No,,1.0,0.0,5.0
+4,378d5d70-1a2a-4749-8fd8-e97981a79352,Active,Buenos Aires,,,,B.1,No,,,0.0,5.0
+5,977dde7f-9b34-495c-8882-f0a06ca497cc,Pending Interview,Salta,,,,,,,6.0,,4.0
+6,90456749-b480-4cf0-baee-1e4619b5a066,Waitlisted (Auto-Reactivation),Salta,2023-11-04 03:13:22.000,2023-11-04 04:18:34.000,39.0,,,,3.0,,
+7,ccef83c6-9a8b-4723-b677-0aaaf567e723,Applied,Buenos Aires,,,,,,,,,7.0
+8,fc1f4cd5-f364-4e60-a91b-09d45f31fc84,Pending Interview,Buenos Aires,,,,,,,22.0,,0.0
+9,84b5b8e4-9bb8-4f31-80ac-1f10bedc4b5f,Applied,Salta,,,,,,,,,13.0
+10,977dde7f-9b34-495c-8882-f0a06ca497cc,Pending Interview,Salta,,,,,,,6.0,,0.0
+11,4a7afb7c-e2b6-4a0f-b7aa-76ded18dffaa,Applied,Bahia Blanca,,,,,,,,,8.0
+12,e065f69e-9c5c-4606-a7e5-bcab89e76ae1,Applied,Tucuman,,,,,,,,,4.0
+13,dcb3f019-a518-4640-b610-5ddc4a6f6484,Active,Salta,2023-12-02 01:29:32.000,2023-12-03 21:48:42.000,11.0,B1,No,,0.0,,3.0
+14,84b5b8e4-9bb8-4f31-80ac-1f10bedc4b5f,Applied,Salta,,,,,,,,,4.0
+15,699b4ac4-d11a-47a8-8770-dfaff8a051d6,Active,San Fernando del Valle de Catamarca,,,,A22 D22,Yes,,13.0,,
+16,725017cb-a7c2-4994-a9bd-1770d7669eab,Active,Santiago del Estero,2023-12-09 14:21:24.000,2023-12-13 21:51:20.000,4.0,A1.2,No,,2.0,,3.0
+17,4ffa4892-6253-41aa-b804-43f7e6fd9c87,Applied,Bahia Blanca,,,,,,,22.0,,8.0
+18,699b4ac4-d11a-47a8-8770-dfaff8a051d6,Active,San Fernando del Valle de Catamarca,,,,A22 D22,Yes,,13.0,,16.0
+19,699b4ac4-d11a-47a8-8770-dfaff8a051d6,Active,San Fernando del Valle de Catamarca,,,,A22 D22,Yes,,13.0,,1.0
+20,0aa60ee0-2afa-482d-94d6-0718d2ac5d6d,Active,Salta,2023-11-29 22:51:54.000,2023-12-01 08:21:11.000,14.0,B1,No,,0.0,,3.0
+21,0cb52a1f-5c28-4a44-9460-0642302ec209,Active,San Fernando del Valle de Catamarca,,,,A22 D22,Yes,,13.0,,16.0
+22,ca3dac0f-bb95-4ffd-8d57-69f655a27601,Pending Interview,Tucuman,,,,,,,2.0,1.0,16.0
+23,01953fdc-b4c2-435f-b109-5551acdf428c,Pending Interview,Salta,,,,,,,2.0,,13.0
+24,0cb52a1f-5c28-4a44-9460-0642302ec209,Active,San Fernando del Valle de Catamarca,,,,A22 D22,Yes,,13.0,,0.0
+25,01953fdc-b4c2-435f-b109-5551acdf428c,Pending Interview,Salta,,,,,,,2.0,,4.0
+26,70eb3af1-9e15-4b29-a5c4-c573c3b711aa,Waitlisted (Auto-Reactivation),Salta,2023-10-28 02:05:29.000,2023-10-28 14:30:00.000,46.0,,,,3.0,,
+27,70eb3af1-9e15-4b29-a5c4-c573c3b711aa,Waitlisted (Auto-Reactivation),Salta,2023-10-28 02:05:29.000,2023-10-28 14:30:00.000,46.0,,,,3.0,,0.0
+28,a0a4a937-344d-42cf-9966-ae6510f51ca9,Applied,Tucuman,,,,,,,,,16.0

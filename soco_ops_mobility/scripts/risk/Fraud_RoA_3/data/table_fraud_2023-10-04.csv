@@ -1,0 +1,5 @@
+driver_uuid;city_name;days_in_app;total_life_trips;last_trips;median_distance_km;unique_riders_rate;cash_trip_rate;rejected_date;is_fraudulent
+35df9653-ea33-42da-8a03-2772fd6c2305;Corrientes;5;80;80;1.6;0.47;0.99;2023-10-04 11:00:35.521;1.0
+6571934c-c12c-4f07-9659-8c12355fe0e1;San Salvador de Jujuy;77;661;259;2.1;0.56;0.88;2023-10-04 11:00:35.521;1.0
+97a53fd9-f610-4074-a7a2-5ce253e3c363;Corrientes;6;80;80;1.6;0.47;0.99;2023-10-04 11:00:35.521;1.0
+c3c826ed-e146-4eac-a072-f51f4363c4d6;Tucuman;28;195;195;2.0;0.75;1.0;2023-10-04 11:00:35.521;1.0

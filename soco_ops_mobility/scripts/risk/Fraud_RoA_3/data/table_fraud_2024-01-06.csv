@@ -1,0 +1,11 @@
+driver_uuid,driver_flow,city_name,days_in_app,total_incentives,total_life_trips,last_trips,median_distance_km,num_riders_fraud_flag,num_legit_riders,unique_riders_rate,cash_trip_rate,biggest_price_repetition,max_trips_per_hour,fraud_rate_same_riders,fraud_median_distance,fraud_amount_trips_per_hour,fraud_cash_method,fraud_biggest_price_repetition,fraud_points
+2c5ca87d-1e1c-4cdb-a3d0-6ddcf04cb265,SUV,La Rioja,17,8100.0,25,25,0.31,2,9,0.36,0.92,4,4,12.0,12.0,0.0,0.0,0.0,24.0
+45b1b2fb-99aa-48c7-a829-b76c4b7255b3,P2P,Salta,37,200000.0,30,30,2.85,4,15,0.5,1.0,2,5,12.0,0.0,0.0,0.0,0.0,12.0
+8794d64a-0b46-4a1a-9318-368854a44a57,P2P,Salta,13,35839.0,35,35,0.71,9,17,0.49,1.0,1,5,12.0,0.0,0.0,0.0,0.0,12.0
+a3aca1d7-4d40-48eb-9fc8-4668cf6be963,SUV,Santiago del Estero,18,14200.0,26,26,2.22,3,14,0.54,0.77,10,5,0.0,0.0,0.0,0.0,12.0,12.0
+b14e9692-ccc2-4d31-92a4-7879b2759be1,SUV,Posadas,13,,21,21,0.87,2,3,0.14,1.0,4,2,12.0,0.0,0.0,0.0,0.0,12.0
+ba0314f0-be95-49f1-ab6c-55ddfbcf2d5a,P2P,Buenos Aires,220,6700.0,560,92,0.0,0,92,1.0,0.64,1,2,0.0,12.0,0.0,0.0,0.0,12.0
+d126ac46-1fe1-4e18-b992-38a5a659b059,P2P,Salta,13,35839.0,39,39,0.69,8,20,0.51,1.0,4,5,12.0,0.0,0.0,0.0,0.0,12.0
+db99f1f0-6edf-4197-8e6b-6a07bf4bf126,P2P,Tucuman,260,74500.0,4363,421,3.28,7,407,0.97,0.9,11,11,0.0,0.0,0.0,0.0,12.0,12.0
+f641616b-b820-4104-a861-4621b59d8874,SUV,Tucuman,99,,251,23,2.8,3,11,0.48,0.83,3,3,12.0,0.0,0.0,0.0,0.0,12.0
+fa7eaa94-0df6-4dcd-8c7a-888ffffe4399,P2P,Buenos Aires,458,142900.0,2971,426,3.75,3,399,0.94,0.68,14,10,0.0,0.0,0.0,0.0,12.0,12.0

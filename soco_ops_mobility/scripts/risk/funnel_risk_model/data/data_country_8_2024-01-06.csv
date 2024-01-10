@@ -1,0 +1,41 @@
+,driver_uuid,status,city_name,first_completed_trip_timestamp,last_completed_trip_timestamp,days_active,class,pdl,doc_uuid,shared_vins_with_rejected_drivers,same_ids_with_rejected_drivers,shared_devices_with_rejected_drivers
+0,3c7720f6-6539-4e82-88f3-9da7a9c58235,Applied,Buenos Aires,,,,,,,,,3.0
+1,84638887-a61c-4cd6-b68e-e84dfabdde0f,Applied,Salta,,,,,,,,,3.0
+2,24b89aae-b51a-4dee-86aa-6d79b28dace8,Applied,Bahia Blanca,,,,,,,,,4.0
+3,f2c7810c-3a68-4391-9338-caddaebbb6b1,Applied,Buenos Aires,,,,,,,,,3.0
+4,8f935d28-a721-43d4-b20f-fc2b722f8865,Waitlisted (Auto-Reactivation),Salta,,,,,,,3.0,,0.0
+5,8f935d28-a721-43d4-b20f-fc2b722f8865,Waitlisted (Auto-Reactivation),Salta,,,,,,,3.0,,
+6,228a1c53-21a1-4c0d-bbd0-c7326c87c990,Active,Salta,,,,A1.2 B1,No,,4.0,,0.0
+7,a49ca887-10b2-426b-9401-d11dc9b29fba,Applied,Buenos Aires,,,,,,,,,3.0
+8,ddfa3dfd-5b12-4c2e-bd1c-a77e1c9075d6,Active,Salta,,,,A1.3 D3,Yes,,,,3.0
+9,466dc796-156b-48e9-97ea-b513a03a7d0d,Active,Costa Atlantica,,,,"A1,2 B1",No,,3.0,,0.0
+10,7760f3f2-42af-4ac0-b9ee-bd3234dc229a,Applied,Bahia Blanca,,,,,,,4.0,,0.0
+11,9571b5a1-8dd4-40f3-9823-6756d990dc58,Applied,Bahia Blanca,,,,,,,,,4.0
+12,9984ffbf-8dc0-4c8a-b60e-d9720f424f31,Applied,Bahia Blanca,,,,,,,20.0,,2.0
+13,a8736896-cb0e-45c1-aff0-17edb77af7b4,Applied,Bahia Blanca,,,,,,,20.0,,0.0
+14,7b0b923d-b7b8-4386-8c63-a8ab2a862357,Active,Salta,,,,A1.2 B1,No,,1.0,,3.0
+15,0000d4d5-d4a2-4424-8493-7a12926edb56,Applied,Bahia Blanca,,,,,,,4.0,,2.0
+16,3db94ab9-f8b4-4591-bf98-0ffa86e6bb5e,Applied,Buenos Aires,,,,,,,,,4.0
+17,b9b9aa32-bb25-498d-bc9a-5158b29d52cb,Active,Buenos Aires,2023-12-17 23:45:17.000,2023-12-22 21:31:41.000,19.0,A1.2 B1,No,,3.0,,
+18,f13cf34b-289d-43f5-bcf3-b6d1953ec2d1,Active,Salta,2024-01-04 02:22:01.000,2024-01-06 02:27:42.000,1.0,A1.4 D1 D3 D4 E1 E2 G1 G2,Yes,,2.0,,5.0
+19,42a86f04-2b67-4dc0-a40d-a9fb4e820027,Applied,Bahia Blanca,,,,,,,,,4.0
+20,fbef9de2-3bde-4649-a50d-52277f9d1252,Applied,Bahia Blanca,,,,,,,4.0,,7.0
+21,fa4893e8-4338-46ab-adfc-bf348dbf9ff1,Applied,Buenos Aires,,,,,,,,,3.0
+22,6e28eba7-77c9-4bfa-b558-6b777841912a,Applied,Necochea,,,,,,,,1.0,4.0
+23,0c088b16-c0a3-4ba7-8e85-6656f2a3edb4,Active,Salta,,,,A1.2 B1,No,,1.0,,3.0
+24,6e2e3557-2d4c-4f6b-b7f8-2dc21319569e,Active,Bahia Blanca,,,,B1,No,,20.0,1.0,2.0
+25,6e2e3557-2d4c-4f6b-b7f8-2dc21319569e,Active,Bahia Blanca,,,,B1,No,,20.0,1.0,42.0
+26,ad259334-8c6f-4f9d-b4a7-ac2ece4fb056,Active,Bahia Blanca,,,,B1,No,,20.0,,2.0
+27,1ca3fe7f-cb37-49fb-8620-3543575e94a5,Active,Salta,,,,B1,No,,4.0,,
+28,fb72fa1e-f45d-490f-a670-6bf10e2ed368,Applied,Mendoza,,,,,,,,,4.0
+29,ad259334-8c6f-4f9d-b4a7-ac2ece4fb056,Active,Bahia Blanca,,,,B1,No,,20.0,,42.0
+30,58aa2e4f-22ef-4e2a-b6f1-2e336ec45286,Active,Salta,,,,D1,Yes,,6.0,1.0,2.0
+31,58aa2e4f-22ef-4e2a-b6f1-2e336ec45286,Active,Salta,,,,D1,Yes,,6.0,1.0,8.0
+32,58aa2e4f-22ef-4e2a-b6f1-2e336ec45286,Active,Salta,,,,D1,Yes,,,1.0,3.0
+33,8ee41429-151d-40a5-91ed-a0abe8b01041,Applied,"Cordoba, AR",,,,,,,,,4.0
+34,58aa2e4f-22ef-4e2a-b6f1-2e336ec45286,Active,Salta,,,,D1,Yes,,6.0,1.0,3.0
+35,58aa2e4f-22ef-4e2a-b6f1-2e336ec45286,Active,Salta,,,,D1,Yes,,,1.0,8.0
+36,fdc64fd5-6b8b-4306-bf60-080b56eccd99,Active,Salta,,,,B1,No,,,,3.0
+37,3826e839-0901-4949-a093-05bccca85969,Active,Salta,,,,A1.2 B1,No,,3.0,,
+38,3826e839-0901-4949-a093-05bccca85969,Active,Salta,,,,A1.2 B1,No,,3.0,,0.0
+39,fc99d7da-0894-4cbb-b0f0-4ab1cc81eae3,Active,Salta,,,,A1.2 B1,No,,0.0,,3.0

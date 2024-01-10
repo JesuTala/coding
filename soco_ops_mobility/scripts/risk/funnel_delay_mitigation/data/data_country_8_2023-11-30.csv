@@ -1,0 +1,42 @@
+,driver_uuid,status,driver_flow,last_status_update_timestamp,signup_timestamp,city_name,diftime_h,diftime_d,country_name
+0,8952f60d-91a1-403c-9e5c-72d22641ce98,Pending Interview,P2P,2023-10-11 18:16:06.000,2023-09-25 18:15:22.000,Buenos Aires,1191,49,Argentina
+1,3a12c9c6-98d2-46a0-a7e5-c488432d99eb,Pending Interview,P2P,2023-11-27 18:26:29.000,2023-09-26 15:09:19.000,Buenos Aires,63,2,Argentina
+2,0dbe3e82-4009-4907-a569-b34713dc016d,Pending Interview,Taxi,2023-10-11 18:17:28.000,2023-09-26 22:04:54.000,Buenos Aires,1191,49,Argentina
+3,777183b9-887c-4b04-bccb-a6d10195cfcb,Pending Interview,SUV,2023-11-27 03:12:49.000,2023-11-01 22:59:04.000,Posadas,78,3,Argentina
+4,06f4ea35-8631-428b-9899-152465b89cd7,Pending Interview,P2P,2023-10-11 18:15:59.000,2023-09-06 18:29:01.000,Buenos Aires,1191,49,Argentina
+5,c1abec26-baa1-49a8-918c-5b56d3e52966,Pending Interview,P2P,2023-11-28 12:14:30.000,2023-11-13 19:20:11.000,Posadas,45,1,Argentina
+6,cebd3356-d448-4f19-b57e-7e43e722518d,Pending Interview,P2P,2023-11-29 01:33:48.000,2023-11-15 22:58:22.000,Posadas,32,1,Argentina
+7,bef10679-84d9-4192-bcbc-7b9cca3eadd5,Pending Interview,P2P,2023-11-29 00:32:48.000,2023-11-17 12:52:22.000,Buenos Aires,33,1,Argentina
+8,b9fe20b2-e347-4312-aaa3-179447679d6a,Pending Interview,P2P,2023-11-27 13:35:28.000,2023-10-22 17:33:13.000,Buenos Aires,68,2,Argentina
+9,3cbb2779-7e26-49cf-8b49-73c586ac5048,Pending Interview,P2P,2023-11-26 16:19:11.000,2023-11-21 13:05:33.000,Buenos Aires,89,3,Argentina
+10,fb3db49e-836c-4cf2-86a2-59e29ac3ac6e,Pending Interview,P2P,2023-11-28 00:44:24.000,2023-11-21 15:48:23.000,Ushuaia,57,2,Argentina
+11,11dd6a82-480f-49db-9275-fb25f5cb7c10,Pending Interview,P2P,2023-11-26 14:48:23.000,2023-11-23 04:09:46.000,Buenos Aires,91,3,Argentina
+12,2db21899-4f4d-4da7-be8c-b0fd93d83228,Pending Interview,P2P,2023-11-26 11:02:44.000,2023-11-23 11:01:54.000,Buenos Aires,94,3,Argentina
+13,a5e1c611-e824-4a33-96b7-d87c3c7c7dfe,Pending Interview,P2P,2023-11-26 03:08:12.000,2023-11-23 17:48:38.000,Resistencia,102,4,Argentina
+14,a67e6bfd-9888-4c07-974f-b1fe2b6c6e6d,Pending Interview,P2P,2023-11-26 17:31:26.000,2023-11-23 18:17:06.000,Buenos Aires,88,3,Argentina
+15,34dcf477-6d66-48ec-9c1d-1648b9bf4059,Pending Interview,P2P,2023-11-26 17:01:00.000,2023-11-24 01:31:37.000,Rosario,88,3,Argentina
+16,9d7bb172-8575-43ba-85b3-3adf6f3dec7a,Pending Interview,P2P,2023-11-26 16:19:06.000,2023-11-24 17:14:14.000,Posadas,89,3,Argentina
+17,85481d41-7e1c-4ed2-95cd-248440dfe696,Pending Interview,P2P,2023-11-28 11:59:44.000,2023-11-25 12:29:39.000,Ushuaia,46,1,Argentina
+18,550ad5e9-14a1-4793-abd5-37e41a6b48c2,Pending Interview,SUV,2023-11-27 03:32:54.000,2023-11-25 11:35:58.000,Posadas,78,3,Argentina
+19,ab6f676a-77f0-4e51-819b-156aabcfd8c5,Pending Interview,P2P,2023-11-27 03:23:19.000,2023-11-25 11:23:33.000,Tucuman,78,3,Argentina
+20,9fab8483-c346-4a32-994f-2643ba27817b,Pending Interview,P2P,2023-11-28 19:14:19.000,2023-11-25 16:47:55.000,Rosario,38,1,Argentina
+21,7dfcc713-9708-4d1a-b37e-b00b042ac0cd,Pending Interview,P2P,2023-11-26 17:18:06.000,2023-11-25 17:08:30.000,Tucuman,88,3,Argentina
+22,eedc40dd-f930-4c13-aac9-a51922ae9979,Pending Interview,SUV,2023-11-27 17:46:05.000,2023-11-25 21:30:36.000,Tucuman,64,2,Argentina
+23,eff07e3c-f07d-4a21-abcb-f03e77ad66cd,Pending Interview,P2P,2023-11-28 22:39:46.000,2023-11-25 23:02:16.000,Buenos Aires,35,1,Argentina
+24,d204ea6d-0e6e-49a2-a2a5-d79179d4b34f,Pending Interview,P2P,2023-11-28 18:38:53.000,2023-11-25 23:45:15.000,Corrientes,39,1,Argentina
+25,42c617de-bf3d-4f6c-a9f6-fd97134f7a26,Pending Interview,P2P,2023-11-28 10:53:52.000,2023-11-27 00:00:39.000,Ushuaia,47,1,Argentina
+26,b56be98a-52d8-476b-a046-bd800d641659,Pending Interview,P2P,2023-11-28 20:07:51.000,2023-11-26 23:30:15.000,Buenos Aires,37,1,Argentina
+27,0a9fb1fe-befc-4b4d-bb29-3ddfaa57d742,Pending Interview,SUV,2023-11-28 18:03:08.000,2023-11-27 04:54:30.000,Tucuman,39,1,Argentina
+28,7cb26a7f-0220-47fa-a8ce-f4dd853ad3d7,Pending Interview,P2P,2023-11-28 17:54:27.000,2023-11-27 22:38:04.000,Salta,40,1,Argentina
+29,7788a7f2-5ff1-4369-9016-9a8f313da3f4,Pending Interview,P2P,2023-11-28 17:56:57.000,2023-11-27 22:40:37.000,Buenos Aires,40,1,Argentina
+30,4a7f2d27-5fa3-41c2-83ae-32df07179e7a,Pending Interview,P2P,2023-11-28 21:56:10.000,2023-11-28 04:13:31.000,Salta,36,1,Argentina
+31,0084f0f8-079e-4443-bf56-dc92332bc8ad,Pending Interview,SUV,2023-11-29 01:51:15.000,2023-11-28 12:04:30.000,Tucuman,32,1,Argentina
+32,3bb8682e-d919-4a6b-93ff-bbebdd51e642,Pending Interview,Fleet,2023-11-29 01:40:28.000,2023-11-28 11:54:29.000,Buenos Aires,32,1,Argentina
+33,e9d068c2-d854-43ff-af26-e4fdca45d306,Pending Interview,P2P,2023-10-11 18:16:16.000,2023-10-03 12:07:42.000,Buenos Aires,1191,49,Argentina
+34,9990095f-429d-4e7d-8ce0-1b001d4246af,Pending Interview,P2P,2023-10-11 18:15:57.000,2023-10-03 14:39:05.000,Buenos Aires,1191,49,Argentina
+35,4894cf88-5f07-43a4-8de3-994086698d8d,Pending Interview,P2P,2023-10-11 18:15:42.000,2023-09-29 01:39:55.000,Buenos Aires,1191,49,Argentina
+36,4eee2a24-29cb-4067-af4b-c9d397beb301,Pending Interview,P2P,2023-10-15 00:25:38.000,2023-10-14 21:39:05.000,Buenos Aires,1113,46,Argentina
+37,09c5a5f9-8941-40f9-9081-7c8495d31baf,Pending Interview,P2P,2023-10-14 23:52:35.000,2023-10-14 21:03:53.000,Buenos Aires,1114,46,Argentina
+38,1c588ff8-c3ff-49f7-b37b-6edc6eef30a1,Pending Interview,SUV,2023-11-28 18:39:11.000,2023-10-18 15:35:24.000,Tucuman,39,1,Argentina
+39,6e4f7536-a111-4b8a-8e85-d93bdbe6478b,Pending Interview,P2P,2023-10-11 14:18:24.000,2023-10-11 14:05:53.000,Buenos Aires,1195,49,Argentina
+40,7d8c1bae-fe68-49ed-8050-41fb40c8b13c,Pending Interview,P2P,2023-10-11 15:11:39.000,2023-10-11 14:59:53.000,Buenos Aires,1194,49,Argentina

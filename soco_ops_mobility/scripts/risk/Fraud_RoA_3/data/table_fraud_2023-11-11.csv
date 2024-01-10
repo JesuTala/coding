@@ -1,0 +1,3 @@
+driver_uuid;city_name;days_in_app;total_life_trips;last_trips;median_distance_km;unique_riders_rate;cash_trip_rate;rejected_date;is_fraudulent
+506a29a3-5814-431e-9130-bba3ce7eed45;Comodoro Rivadavia;152;1023;118;0.1;1.0;0.84;2023-11-11 03:00:23.178;1.0
+bb8f2c42-02ea-488e-a913-edcb8d3476b0;Cordoba, AR;86;622;321;0.3;0.94;0.81;2023-11-11 03:00:23.178;1.0

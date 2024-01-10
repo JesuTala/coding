@@ -1,0 +1,25 @@
+,driver_uuid,status,driver_flow,last_status_update_timestamp,signup_timestamp,city_name,diftime_h,diftime_d,country_name
+0,e4c49a7f-b12c-4a63-bbf2-40a8697dfde8,Pending Interview,P2P,2023-11-23 18:24:28.000,2023-10-14 00:23:57.000,Encarnacion,87,3,Paraguay
+1,e4c49a7f-b12c-4a63-bbf2-40a8697dfde8,Pending Interview,P2P,2023-11-23 18:24:28.000,2023-10-14 00:23:57.000,Asuncion,87,3,Paraguay
+2,e4c49a7f-b12c-4a63-bbf2-40a8697dfde8,Pending Interview,P2P,2023-11-23 18:24:28.000,2023-10-14 00:23:57.000,Ciudad del Este,87,3,Paraguay
+3,e4c49a7f-b12c-4a63-bbf2-40a8697dfde8,Pending Interview,P2P,2023-11-23 18:24:28.000,2023-10-14 00:23:57.000,Caaguazu,87,3,Paraguay
+4,cede64ec-6f02-494f-b94f-d89c53ad8e55,Pending Interview,P2P,2023-11-22 05:39:02.000,2023-11-21 01:38:29.000,Encarnacion,124,5,Paraguay
+5,cede64ec-6f02-494f-b94f-d89c53ad8e55,Pending Interview,P2P,2023-11-22 05:39:02.000,2023-11-21 01:38:29.000,Asuncion,124,5,Paraguay
+6,cede64ec-6f02-494f-b94f-d89c53ad8e55,Pending Interview,P2P,2023-11-22 05:39:02.000,2023-11-21 01:38:29.000,Ciudad del Este,124,5,Paraguay
+7,cede64ec-6f02-494f-b94f-d89c53ad8e55,Pending Interview,P2P,2023-11-22 05:39:02.000,2023-11-21 01:38:29.000,Caaguazu,124,5,Paraguay
+8,06cd6c08-e21f-4df2-840f-50026a49e3e0,Pending Interview,P2P,2023-11-24 21:49:09.000,2023-11-08 15:10:48.000,Encarnacion,60,2,Paraguay
+9,06cd6c08-e21f-4df2-840f-50026a49e3e0,Pending Interview,P2P,2023-11-24 21:49:09.000,2023-11-08 15:10:48.000,Asuncion,60,2,Paraguay
+10,06cd6c08-e21f-4df2-840f-50026a49e3e0,Pending Interview,P2P,2023-11-24 21:49:09.000,2023-11-08 15:10:48.000,Ciudad del Este,60,2,Paraguay
+11,06cd6c08-e21f-4df2-840f-50026a49e3e0,Pending Interview,P2P,2023-11-24 21:49:09.000,2023-11-08 15:10:48.000,Caaguazu,60,2,Paraguay
+12,279def44-2268-4ac8-8dca-d7d55b5b1fc2,Pending Interview,P2P,2023-11-24 21:15:54.000,2023-11-21 10:42:26.000,Encarnacion,60,2,Paraguay
+13,279def44-2268-4ac8-8dca-d7d55b5b1fc2,Pending Interview,P2P,2023-11-24 21:15:54.000,2023-11-21 10:42:26.000,Asuncion,60,2,Paraguay
+14,279def44-2268-4ac8-8dca-d7d55b5b1fc2,Pending Interview,P2P,2023-11-24 21:15:54.000,2023-11-21 10:42:26.000,Ciudad del Este,60,2,Paraguay
+15,279def44-2268-4ac8-8dca-d7d55b5b1fc2,Pending Interview,P2P,2023-11-24 21:15:54.000,2023-11-21 10:42:26.000,Caaguazu,60,2,Paraguay
+16,7cb53805-a534-4309-8bfd-1cd305a729e1,Pending Interview,P2P,2023-11-23 18:54:01.000,2023-11-22 21:52:22.000,Encarnacion,87,3,Paraguay
+17,7cb53805-a534-4309-8bfd-1cd305a729e1,Pending Interview,P2P,2023-11-23 18:54:01.000,2023-11-22 21:52:22.000,Asuncion,87,3,Paraguay
+18,7cb53805-a534-4309-8bfd-1cd305a729e1,Pending Interview,P2P,2023-11-23 18:54:01.000,2023-11-22 21:52:22.000,Ciudad del Este,87,3,Paraguay
+19,7cb53805-a534-4309-8bfd-1cd305a729e1,Pending Interview,P2P,2023-11-23 18:54:01.000,2023-11-22 21:52:22.000,Caaguazu,87,3,Paraguay
+20,4a7b5f4f-f757-43a4-8f30-71491d5fc149,Pending Interview,P2P,2023-11-24 19:59:45.000,2023-09-29 03:16:37.000,Encarnacion,62,2,Paraguay
+21,4a7b5f4f-f757-43a4-8f30-71491d5fc149,Pending Interview,P2P,2023-11-24 19:59:45.000,2023-09-29 03:16:37.000,Asuncion,62,2,Paraguay
+22,4a7b5f4f-f757-43a4-8f30-71491d5fc149,Pending Interview,P2P,2023-11-24 19:59:45.000,2023-09-29 03:16:37.000,Ciudad del Este,62,2,Paraguay
+23,4a7b5f4f-f757-43a4-8f30-71491d5fc149,Pending Interview,P2P,2023-11-24 19:59:45.000,2023-09-29 03:16:37.000,Caaguazu,62,2,Paraguay

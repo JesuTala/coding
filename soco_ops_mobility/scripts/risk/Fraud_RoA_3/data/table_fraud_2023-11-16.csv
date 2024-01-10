@@ -1,0 +1,4 @@
+driver_uuid;city_name;days_in_app;total_life_trips;last_trips;median_distance_km;unique_riders_rate;cash_trip_rate;rejected_date;is_fraudulent
+506a29a3-5814-431e-9130-bba3ce7eed45;Comodoro Rivadavia;157;1060;155;0.1;1.0;0.86;2023-11-16 03:00:27.014;1.0
+92b7f897-e5aa-4935-8b99-872a6fed13a0;Corrientes;8;80;80;1.6;0.4;1.0;2023-11-16 03:00:27.014;1.0
+a87b17dd-0721-4fa3-a13a-915361c89137;Corrientes;8;82;82;1.6;0.36;1.0;2023-11-16 03:00:27.014;1.0

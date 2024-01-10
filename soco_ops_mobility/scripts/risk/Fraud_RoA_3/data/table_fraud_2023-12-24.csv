@@ -1,0 +1,10 @@
+driver_uuid,city_name,days_in_app,total_incentives,total_life_trips,last_trips,median_distance_km,num_riders_fraud_flag,num_legit_riders,unique_riders_rate,cash_trip_rate,biggest_price_repetition,max_trips_per_hour,fraud_rate_same_riders,fraud_median_distance,fraud_amount_trips_per_hour,fraud_cash_method,fraud_biggest_price_repetition,fraud_points
+06e25ac4-f073-401b-8fb6-7710b3381505,Ciudad de Santa Fe,9,31145.0,30,30,0.84,4,2,0.33,1.0,2,12,12.0,0.0,0.0,0.0,0.0,12.0
+1e7203af-15fb-454a-b46e-738343a9f5fc,Salta,2,,27,27,1.66,11,4,0.27,0.96,2,8,12.0,0.0,0.0,0.0,0.0,12.0
+3c39b6bd-107b-4e95-80e9-a5872596d45c,Buenos Aires,9,,31,31,0.0,0,31,1.0,0.74,2,2,0.0,12.0,0.0,0.0,0.0,12.0
+4a970dd5-54a3-40cf-bc44-5e014ace21d4,Tucuman,318,41525.0,666,177,4.51,4,165,0.98,0.91,11,7,0.0,0.0,0.0,0.0,12.0,12.0
+994b2875-209a-4208-ba19-690f8e64689c,Santiago del Estero,18,103470.0,142,142,1.9,27,84,0.76,1.0,2,14,12.0,0.0,0.0,0.0,0.0,12.0
+b406429d-e004-47fb-93d0-752dceb6cee0,Tucuman,28,,22,22,0.0,5,3,0.38,0.95,2,5,12.0,12.0,0.0,0.0,0.0,24.0
+e7c26c75-d994-40e5-baa4-13a690e34453,"Cordoba, AR",262,247000.0,4244,1143,2.27,183,708,0.79,0.8,3,6,12.0,0.0,0.0,0.0,0.0,12.0
+e8e0c03e-5649-4732-a878-af5476b5501c,Resistencia,32,,21,21,0.6,5,3,0.38,1.0,2,6,12.0,0.0,0.0,0.0,0.0,12.0
+faaec48b-55f6-4058-b346-f5fad96d3ba8,Tucuman,45,38800.0,296,296,4.96,17,248,0.94,0.91,12,8,0.0,0.0,0.0,0.0,12.0,12.0

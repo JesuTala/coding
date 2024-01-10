@@ -1,0 +1,6 @@
+driver_uuid;city_name;days_in_app;total_life_trips;last_trips;median_distance_km;unique_riders_rate;cash_trip_rate;rejected_date;is_fraudulent
+33a58584-1cc3-4d8f-91c3-7c6d843f988a;Salta;12;80;80;0.3;0.4;1.0;2023-10-17 11:01:09.578;1.0
+7d9af55e-0c84-4d66-90eb-46a96f2de861;Tucuman;95;40;40;0.3;0.36;1.0;2023-10-17 11:01:09.578;1.0
+8e8fa54a-218e-4521-a45b-30d0a72fe7c7;Salta;12;40;40;0.2;0.79;0.98;2023-10-17 11:01:09.578;1.0
+d2a08300-755b-4241-ab45-bc0c153ce1f2;Tucuman;32;165;165;0.0;0.46;0.99;2023-10-17 11:01:09.578;1.0
+ff302d05-a25b-4060-9779-4845fed4addd;Salta;12;40;40;0.0;0.74;0.98;2023-10-17 11:01:09.578;1.0

@@ -1,0 +1,7 @@
+driver_uuid,city_name,days_in_app,total_incentives,total_life_trips,last_trips,median_distance_km,num_riders_fraud_flag,num_legit_riders,unique_riders_rate,cash_trip_rate,biggest_price_repetition,max_trips_per_hour,fraud_rate_same_riders,fraud_median_distance,fraud_amount_trips_per_hour,fraud_cash_method,fraud_biggest_price_repetition,fraud_points
+17e88006-56c3-41d6-8729-3a818c5c2f77,Resistencia,50,154800.0,424,417,2.75,34,333,0.91,0.73,6,7,0.0,0.0,0.0,0.0,12.0,12.0
+58ca5b6c-e8bf-4d6f-8ed9-639ca3a06c27,Ciudad de Santa Fe,14,9400.0,30,30,0.53,4,1,0.2,0.97,5,12,12.0,0.0,0.0,0.0,0.0,12.0
+613258f7-5043-444a-b880-146010f2bfc7,Posadas,77,123900.0,569,382,3.36,11,324,0.97,0.86,11,5,0.0,0.0,0.0,0.0,12.0,12.0
+98cb57ca-c34e-4e07-a0d8-342854388d4d,Resistencia,300,258700.0,2647,611,2.19,29,530,0.95,0.68,7,9,0.0,0.0,0.0,0.0,12.0,12.0
+cb00a89f-e940-4758-9c42-538d9c528146,Tucuman,26,38600.0,136,136,2.7,23,88,0.79,1.0,2,6,12.0,0.0,0.0,0.0,0.0,12.0
+eba03090-091c-4d10-a0f1-3a0e50cc8042,Resistencia,140,65200.0,929,282,2.24,20,191,0.91,0.7,6,6,0.0,0.0,0.0,0.0,12.0,12.0

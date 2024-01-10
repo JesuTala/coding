@@ -1,0 +1,5 @@
+driver_uuid;city_name;total_life_trips;last_trips;median_distance_km;unique_riders_rate;cash_trip_rate;is_fraudulent
+1652b6ac-ac3e-41d0-bc16-d25debd09eea;Corrientes;54;54;1.7;0.4;1.0;1.0
+5529db81-7bd0-46a5-a4ca-6f4ec371a2cc;San Salvador de Jujuy;49;49;0.8;0.67;1.0;1.0
+81b18c97-4334-42fa-b2f1-f7ac2b3207af;San Salvador de Jujuy;54;54;0.8;0.73;1.0;1.0
+ab696eaf-a0ad-4cb2-80cb-f962216649a6;Corrientes;41;41;1.4;0.6;1.0;1.0

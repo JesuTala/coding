@@ -1,0 +1,11 @@
+,driver_uuid,status,city_name,first_completed_trip_timestamp,last_completed_trip_timestamp,days_active,class,pdl,doc_uuid,shared_vins_with_rejected_drivers,same_ids_with_rejected_drivers,shared_devices_with_rejected_drivers
+0,cd594d22-c82c-4f1b-ad14-48ef003e86a5,Pending Interview,Rosario,,,,,,,3.0,,
+1,bbf83f7f-14c9-4948-9e54-3c26ab62a657,Active,Bahia Blanca,2024-01-03 02:02:38.000,2024-01-03 02:40:09.000,0.0,B.1,No,,2.0,0.0,36.0
+2,b816ec42-adb0-4d92-b93c-c9eb86a81d5e,Active,Salta,,,,A1.2 B1,No,,1.0,,3.0
+3,ac193f5b-e447-4454-8d2e-6d323fe2f1a5,Active,Santiago del Estero,,,,A1.2 B1,No,,3.0,1.0,
+4,ec346c3b-17d1-4abf-bba8-5e58591af9b7,Active,Salta,,,,A1.2 B1,No,,1.0,,3.0
+5,30af9270-a1d1-4ed5-9256-f45b425c7cc3,Active,Salta,,,,A1.2 B1,No,,,,3.0
+6,06d3cfa0-2668-4df0-bed3-757b98fc4aeb,Pending Interview,Mar del Plata,,,,,,,6.0,3.0,2.0
+7,01b0b610-dd78-431f-bfe3-a210a5e31bc3,Applied,Merlo,,,,,,,,,50.0
+8,90be7eb3-1344-490b-8f02-44d72a4eaf37,Applied,Buenos Aires,,,,,,,,,3.0
+9,162bc9b3-c985-4dc1-a52f-a775e95cae65,Active,Salta,,,,A1.2 B1,No,,1.0,,3.0

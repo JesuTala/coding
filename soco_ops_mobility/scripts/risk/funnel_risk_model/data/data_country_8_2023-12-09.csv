@@ -1,0 +1,74 @@
+,driver_uuid,status,city_name,first_completed_trip_timestamp,last_completed_trip_timestamp,days_active,class,pdl,doc_uuid,shared_vins_with_rejected_drivers,same_ids_with_rejected_drivers,shared_devices_with_rejected_drivers
+0,322d2502-e2a1-4b9b-87e2-a73c1e6e7c33,Applied,Buenos Aires,,,,,,,,,4.0
+1,bb987f82-a631-4dbe-82a0-585b04133267,Applied,Buenos Aires,,,,,,,,,4.0
+2,402e1187-6b64-42f8-a044-87dd0535a106,Waitlisted (Auto-Reactivation),Ciudad de Santa Fe,2023-10-05 15:21:43.000,2023-10-08 13:50:32.000,64.0,,,,2.0,,3.0
+3,218d7ff9-7cf1-4990-8861-1d29b9a45af9,Pending Interview,Buenos Aires,,,,,,,,,9.0
+4,6d185ca0-a2df-48f3-85b9-ceca34a9a1a4,Waitlisted (Auto-Reactivation),Corrientes,,,,,,,3.0,,5.0
+5,9c14f3d6-1799-408d-86a1-f509f36f779f,Waitlisted (Auto-Reactivation),Ciudad de Santa Fe,2023-12-08 12:16:20.000,2023-12-08 17:11:17.000,0.0,,,,1.0,,3.0
+6,80fe3bbc-90d1-42c4-af68-2e2fecd0256f,Active,Buenos Aires,,,,A.1.2 B.1,No,,32.0,,3.0
+7,047aeb41-60c1-4136-8238-6a1bff625dfc,Pending Interview,Buenos Aires,,,,,,,,,4.0
+8,c333371a-61f0-44a9-a752-1d6d8dbf5de6,Active,Buenos Aires,,,,B1 B2 D1,Yes,,4.0,,
+9,e26e0fe1-0f82-4693-9b49-ad5cb0c80408,Waitlisted (Auto-Reactivation),Buenos Aires,2023-12-02 10:20:00.000,2023-12-05 05:55:03.000,6.0,,,,,,3.0
+10,6d185ca0-a2df-48f3-85b9-ceca34a9a1a4,Waitlisted (Auto-Reactivation),Corrientes,,,,,,,3.0,,4.0
+11,80fe3bbc-90d1-42c4-af68-2e2fecd0256f,Active,Buenos Aires,,,,A.1.2 B.1,No,,32.0,,0.0
+12,7e6865f2-0f93-46be-9c6a-7da99825a55a,Pending Interview,Buenos Aires,,,,,,,,,7.0
+13,89e36488-a046-4b3e-b5fa-7710c099a343,Waitlisted (Auto-Reactivation),Salta,2023-11-10 23:21:05.000,2023-11-11 05:18:07.000,28.0,,,,3.0,,
+14,89e36488-a046-4b3e-b5fa-7710c099a343,Waitlisted (Auto-Reactivation),Salta,2023-11-10 23:21:05.000,2023-11-11 05:18:07.000,28.0,,,,3.0,,0.0
+15,22790910-9609-460b-a33f-dcaaeb7a3714,Pending Interview,Tucuman,,,,,,,3.0,1.0,
+16,94681805-02bd-49d6-8c07-4995f342c3b7,Waitlisted (Auto-Reactivation),Ciudad de Santa Fe,2023-11-27 20:28:51.000,2023-11-30 00:31:42.000,11.0,,,,2.0,,3.0
+17,b96485ee-1cfc-41ff-a041-652b32345f3c,Pending Interview,Tucuman,,,,,,,2.0,,3.0
+18,b83d9031-1286-4bf7-8979-c302b6ffde13,Waitlisted (Auto-Reactivation),San Fernando del Valle de Catamarca,2023-12-07 18:56:03.000,2023-12-08 01:47:32.000,1.0,,,,8.0,,1.0
+19,01df398e-e8fb-489d-a682-e730a7aca802,Active,Corrientes,,,,A1.4 B1,No,,5.0,,2.0
+20,b83d9031-1286-4bf7-8979-c302b6ffde13,Waitlisted (Auto-Reactivation),San Fernando del Valle de Catamarca,2023-12-07 18:56:03.000,2023-12-08 01:47:32.000,1.0,,,,1.0,,13.0
+21,01df398e-e8fb-489d-a682-e730a7aca802,Active,Corrientes,,,,A1.4 B1,No,,5.0,,24.0
+22,b83d9031-1286-4bf7-8979-c302b6ffde13,Waitlisted (Auto-Reactivation),San Fernando del Valle de Catamarca,2023-12-07 18:56:03.000,2023-12-08 01:47:32.000,1.0,,,,8.0,,13.0
+23,01df398e-e8fb-489d-a682-e730a7aca802,Active,Corrientes,,,,A1.4 B1,No,,5.0,,0.0
+24,26faa1f4-2572-4aa8-84b8-5009412416ee,Waitlisted (Auto-Reactivation),Ciudad de Santa Fe,2023-10-09 20:07:14.000,2023-10-10 20:59:31.000,60.0,,,,2.0,,3.0
+25,01df398e-e8fb-489d-a682-e730a7aca802,Active,Corrientes,,,,A1.4 B1,No,,5.0,,1.0
+26,01df398e-e8fb-489d-a682-e730a7aca802,Active,Corrientes,,,,A1.4 B1,No,,5.0,,12.0
+27,03d6cea4-6993-4625-b15d-b1d0df93c8a6,Pending Interview,Buenos Aires,,,,,,,5.0,,7.0
+28,4bca5e76-6306-4d77-b4cd-7b5cb560c4e1,Applied,Corrientes,,,,,,,5.0,,2.0
+29,4bca5e76-6306-4d77-b4cd-7b5cb560c4e1,Applied,Corrientes,,,,,,,5.0,,16.0
+30,4bca5e76-6306-4d77-b4cd-7b5cb560c4e1,Applied,Corrientes,,,,,,,5.0,,1.0
+31,03d6cea4-6993-4625-b15d-b1d0df93c8a6,Pending Interview,Buenos Aires,,,,,,,5.0,,0.0
+32,487ddc76-3ae2-4d0f-a68f-b1cb0990b2a5,Waitlisted (Auto-Reactivation),Ciudad de Santa Fe,2023-10-18 22:12:01.000,2023-10-20 01:14:06.000,51.0,,,,2.0,,3.0
+33,a062e5d8-fb75-4f54-809c-0616857bc098,Pending Interview,Puerto Iguazu,,,,,,,19.0,2.0,6.0
+34,9ed75f05-a012-400c-9feb-94ad01be9cfc,Active,Buenos Aires,,,,A.1.2 B.1 D.1 D.3 D.4,Yes,,0.0,,79.0
+35,9ed75f05-a012-400c-9feb-94ad01be9cfc,Active,Buenos Aires,,,,A.1.2 B.1 D.1 D.3 D.4,Yes,,,,79.0
+36,41ed7339-4f9d-4bf9-a441-8bf2e800cbe0,Waitlisted (Auto-Reactivation),Salta,2023-11-16 22:33:12.000,2023-11-17 14:50:01.000,22.0,,,,3.0,,
+37,41ed7339-4f9d-4bf9-a441-8bf2e800cbe0,Waitlisted (Auto-Reactivation),Salta,2023-11-16 22:33:12.000,2023-11-17 14:50:01.000,22.0,,,,3.0,,0.0
+38,ab25bf77-2984-480f-a56e-75b08a8a8368,Applied,Corrientes,,,,,,,3.0,,3.0
+39,ab25bf77-2984-480f-a56e-75b08a8a8368,Applied,Corrientes,,,,,,,3.0,,
+40,ab25bf77-2984-480f-a56e-75b08a8a8368,Applied,Corrientes,,,,,,,3.0,,2.0
+41,3820493a-3f83-46b3-b336-5801dc932d91,Waitlisted (Auto-Reactivation),Ciudad de Santa Fe,2023-11-30 21:53:57.000,2023-12-01 17:54:25.000,8.0,,,,2.0,,3.0
+42,a2ca2390-21d1-4e07-8321-18312dd44802,Pending Interview,Tucuman,,,,,,,,,3.0
+43,fb472b3b-f88a-479e-9eb6-77122dd60e2e,Waitlisted (Auto-Reactivation),Ciudad de Santa Fe,2023-12-06 10:16:04.000,2023-12-07 12:05:50.000,2.0,,,,2.0,,3.0
+44,97cce0d2-0c70-469b-9267-b8302196ebd1,Applied,Corrientes,,,,,,,5.0,,1.0
+45,97cce0d2-0c70-469b-9267-b8302196ebd1,Applied,Corrientes,,,,,,,5.0,,0.0
+46,97cce0d2-0c70-469b-9267-b8302196ebd1,Applied,Corrientes,,,,,,,5.0,,2.0
+47,97cce0d2-0c70-469b-9267-b8302196ebd1,Applied,Corrientes,,,,,,,5.0,,16.0
+48,720dcfa2-002a-4267-9f4f-de1cdae091b1,Applied,San Fernando del Valle de Catamarca,,,,,,,4.0,,
+49,6964e384-3118-4197-99a3-9805f5fc164b,Applied,Tucuman,,,,,,,,,3.0
+50,f3256ea5-bbaa-498f-bceb-8566b1bf05f8,Applied,Buenos Aires,,,,,,,,,3.0
+51,13f17be7-6d53-47a1-bf38-6f1de8d7daf4,Waitlisted (Auto-Reactivation),Salta,2023-10-19 21:54:48.000,2023-10-19 23:45:13.000,50.0,,,,3.0,,
+52,af13427e-d71f-4fee-ae9f-d25446ce6b8e,Applied,Ciudad de Santa Fe,,,,,,,,,3.0
+53,4dc0bbe9-ad26-45c4-ac1b-9ef9137df91d,Waitlisted (Auto-Reactivation),Salta,2023-11-16 23:45:03.000,2023-11-17 16:10:37.000,22.0,,,,3.0,,1.0
+54,4dc0bbe9-ad26-45c4-ac1b-9ef9137df91d,Waitlisted (Auto-Reactivation),Salta,2023-11-16 23:45:03.000,2023-11-17 16:10:37.000,22.0,,,,3.0,,
+55,4dc0bbe9-ad26-45c4-ac1b-9ef9137df91d,Waitlisted (Auto-Reactivation),Salta,2023-11-16 23:45:03.000,2023-11-17 16:10:37.000,22.0,,,,3.0,,0.0
+56,d9739615-fc59-4779-b439-8004a2d1ec6d,Applied,Tucuman,,,,,,,,,3.0
+57,67ea5b9e-c872-4860-9318-59ed22916e73,Applied,Buenos Aires,,,,,,,4.0,,
+58,67ea5b9e-c872-4860-9318-59ed22916e73,Applied,Buenos Aires,,,,,,,4.0,,0.0
+59,7a238343-fd03-4b1f-8e99-2fb53bdc88c2,Waitlisted (Auto-Reactivation),Corrientes,,,,,,,3.0,,
+60,7a238343-fd03-4b1f-8e99-2fb53bdc88c2,Waitlisted (Auto-Reactivation),Corrientes,,,,,,,3.0,,0.0
+61,7a238343-fd03-4b1f-8e99-2fb53bdc88c2,Waitlisted (Auto-Reactivation),Corrientes,,,,,,,3.0,,3.0
+62,7a238343-fd03-4b1f-8e99-2fb53bdc88c2,Waitlisted (Auto-Reactivation),Corrientes,,,,,,,6.0,,3.0
+63,7a238343-fd03-4b1f-8e99-2fb53bdc88c2,Waitlisted (Auto-Reactivation),Corrientes,,,,,,,6.0,,
+64,7a238343-fd03-4b1f-8e99-2fb53bdc88c2,Waitlisted (Auto-Reactivation),Corrientes,,,,,,,6.0,,0.0
+65,7a238343-fd03-4b1f-8e99-2fb53bdc88c2,Waitlisted (Auto-Reactivation),Corrientes,,,,,,,6.0,,1.0
+66,7a238343-fd03-4b1f-8e99-2fb53bdc88c2,Waitlisted (Auto-Reactivation),Corrientes,,,,,,,3.0,,1.0
+67,67ea5b9e-c872-4860-9318-59ed22916e73,Applied,Buenos Aires,,,,,,,4.0,,4.0
+68,45e38bfb-0e0a-4c6c-8145-10f23ead5839,Applied,Buenos Aires,,,,,,,4.0,,
+69,025dab9b-90d1-47a2-ab28-dc70f3e6027a,Active,Tucuman,,,,A1.2 B1,No,,,,15.0
+70,ee9af00b-071e-4392-8d6a-645b0db8ce3d,Waitlisted (Auto-Reactivation),Buenos Aires,,,,,,,,,5.0
+71,33cddf35-df45-45c6-9560-3c90997f4978,Applied,Buenos Aires,,,,,,,,,6.0
+72,45e38bfb-0e0a-4c6c-8145-10f23ead5839,Applied,Buenos Aires,,,,,,,4.0,,20.0

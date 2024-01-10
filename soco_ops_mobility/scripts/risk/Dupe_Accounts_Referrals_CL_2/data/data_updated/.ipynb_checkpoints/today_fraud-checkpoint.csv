@@ -1,0 +1,67 @@
+driver_uuid,status,disable,domain,reason
+d64b7c9d-98af-4495-842b-d19588b93d26,Active,0,yopmail,yopmail domain
+02387f3b-7d0f-4451-b53b-1b46bc482dc8,Active,0,yopmail,yopmail domain
+34a297b0-a040-415a-a5a8-398a32e1510f,Active,0,yopmail,yopmail domain
+31d7ac81-400c-49a7-a9b7-2c824c3ada22,Pending Interview,0,yopmail,yopmail domain
+c17a1dd7-ae4d-4091-b988-c1330a2777c7,Pending Interview,0,yopmail,yopmail domain
+02387f3b-7d0f-4451-b53b-1b46bc482dc8,Active,0,yopmail,too many tagged relations
+16da52c7-25f1-4297-8283-0ea019f2f87d,Active,0,gmail,too many tagged relations
+1a8bc9f7-a131-4111-9a32-316648a5eb7b,Active,0,gmail,too many tagged relations
+1cd0dd95-1cc9-4578-8d7e-ef22ba64bb95,Active,0,gmail,too many tagged relations
+1ea98a3e-b601-4ed3-9164-6459ec11cfb2,Active,0,gmail,too many tagged relations
+2068629a-1d54-41d7-bad1-4bcf6e42dc9f,Wait Listed,0,gmail,too many tagged relations
+34a297b0-a040-415a-a5a8-398a32e1510f,Active,0,yopmail,too many tagged relations
+51db7987-468f-45bc-9153-c0eda64309b7,Active,0,gmail,too many tagged relations
+52ab0b28-d03a-4d4a-9cab-677aed2c8672,Active,0,gmail,too many tagged relations
+63be8b8c-77e2-4be5-9296-072fd79b9ed5,Active,0,gmail,too many tagged relations
+6931dcc1-cf0c-41fc-9f2f-a9ad1eaddb68,Active,0,gmail,too many tagged relations
+a7e1e683-8223-4b8b-9ebe-04f13148f18d,Waitlisted (Auto-Reactivation),0,gmail,too many tagged relations
+bd9de000-2c6f-4870-b35a-35677d6576f8,Waitlisted (Auto-Reactivation),0,icloud,too many tagged relations
+be2c37da-8705-406a-833e-b4666f424829,Active,0,gmail,too many tagged relations
+d64b7c9d-98af-4495-842b-d19588b93d26,Active,0,yopmail,too many tagged relations
+f0b876b2-eda3-434c-8ad2-01af2aaf2eb2,Active,0,gmail,too many tagged relations
+be7231f0-6fff-48ce-af1a-09350e724a5c,Pending Interview,0,gmail,too many tagged relations
+724b84c6-52fa-4a06-bdc2-75e8edf8ad3f,Applied,0,gmail,too many tagged relations
+247d72cd-f1c3-4720-839c-b4104d9a9276,Active,0,gmail,too many tagged relations
+ef50f72c-5b6e-4c17-89b0-fdca40078341,Active,0,gmail,too many tagged relations
+026b1787-7d42-48fb-af5d-d2a8483e5214,Active,0,gmail,too many tagged relations
+75dab19d-d606-478b-84eb-06dc8f398db6,Active,0,gmail,too many tagged relations
+31d7ac81-400c-49a7-a9b7-2c824c3ada22,Pending Interview,0,yopmail,too many tagged relations
+c17a1dd7-ae4d-4091-b988-c1330a2777c7,Pending Interview,0,yopmail,too many tagged relations
+62fe2a07-8d2d-4765-a326-fa5958b7796a,Wait Listed,0,gmail,too many tagged relations
+a70dae70-a936-4593-8f8a-cecbb64ed5e2,Waitlisted (Auto-Reactivation),0,gmail,invitee with tag & inviter without
+a89fb302-6b79-4373-8cb9-bc0bc73e54a5,Active,0,gmail,invitee with tag & inviter without
+e4fad19b-e1fe-4631-af77-03beb8542f11,Active,0,gmail,invitee with tag & inviter without
+ff6d95f8-0532-4a93-8c24-e3cedd6f6ac5,Active,0,gmail,invitee with tag & inviter without
+be2c37da-8705-406a-833e-b4666f424829,Active,0,gmail,invitee with tag & inviter without
+7d4737c8-4122-4417-8305-f308cf749a4f,Active,0,gmail,invitee with tag & inviter without
+17e9d0a9-66ee-4473-85bc-5b676df61142,Active,0,tucar,invitee with tag & inviter without
+16da52c7-25f1-4297-8283-0ea019f2f87d,Active,0,gmail,invitee with tag & inviter without
+51db7987-468f-45bc-9153-c0eda64309b7,Active,0,gmail,invitee with tag & inviter without
+1a8bc9f7-a131-4111-9a32-316648a5eb7b,Active,0,gmail,invitee with tag & inviter without
+e09f69d7-1465-4c26-a3da-79dd98762473,Active,0,gmail,invitee with tag & inviter without
+d64b7c9d-98af-4495-842b-d19588b93d26,Active,0,yopmail,invitee with tag & inviter without
+52ab0b28-d03a-4d4a-9cab-677aed2c8672,Active,0,gmail,invitee with tag & inviter without
+1ea98a3e-b601-4ed3-9164-6459ec11cfb2,Active,0,gmail,invitee with tag & inviter without
+ee81e273-0928-4d6f-b34c-386729459427,Active,0,gmail,invitee with tag & inviter without
+6931dcc1-cf0c-41fc-9f2f-a9ad1eaddb68,Active,0,gmail,invitee with tag & inviter without
+828439b6-1169-4272-88b7-15857038261a,Active,0,gmail,invitee with tag & inviter without
+02387f3b-7d0f-4451-b53b-1b46bc482dc8,Active,0,yopmail,invitee with tag & inviter without
+ec8b6ef9-aa26-4845-a720-8c85989309cb,Active,0,gmail,invitee with tag & inviter without
+6c5579de-bfdd-4233-9301-7d458d39371b,Active,0,yahoo,invitee with tag & inviter without
+2068629a-1d54-41d7-bad1-4bcf6e42dc9f,Wait Listed,0,gmail,invitee with tag & inviter without
+5bbab363-2983-4e15-82bc-0bb4b2e6b7eb,Active,0,gmail,invitee with tag & inviter without
+b2079e35-cb1b-4f74-ba02-87e38b1ef60d,Active,0,gmail,invitee with tag & inviter without
+34a297b0-a040-415a-a5a8-398a32e1510f,Active,0,yopmail,invitee with tag & inviter without
+63be8b8c-77e2-4be5-9296-072fd79b9ed5,Active,0,gmail,invitee with tag & inviter without
+f0b876b2-eda3-434c-8ad2-01af2aaf2eb2,Active,0,gmail,invitee with tag & inviter without
+a7e1e683-8223-4b8b-9ebe-04f13148f18d,Waitlisted (Auto-Reactivation),0,gmail,invitee with tag & inviter without
+bd9de000-2c6f-4870-b35a-35677d6576f8,Waitlisted (Auto-Reactivation),0,icloud,invitee with tag & inviter without
+98489bfa-19b2-47db-8b7c-5c37b8adf760,Active,0,gmail,invitee with tag & inviter without
+04c6eeb0-e52c-4b02-8303-2b7905f20d9c,Active,0,gmail,invitee with tag & inviter without
+1cd0dd95-1cc9-4578-8d7e-ef22ba64bb95,Active,0,gmail,invitee with tag & inviter without
+62a2a370-2363-40af-aaa2-7343d0d244d8,Active,0,montesrojo,invitee with tag & inviter without
+d13660c0-a3b7-44c5-97e5-db38efafc449,Active,0,gmail,invitee with tag & inviter without
+9ac4bf21-6e3e-4640-b9e3-e602ae2becf5,Active,0,gmail,invitee with tag & inviter without
+98a2710d-c583-4eca-ab12-0e089f59e0b8,Active,0,gmail,invitee with tag & inviter without
+b3e7cd3a-4c1a-4813-8141-143cc6641416,Active,0,gmail,invitee with tag & inviter without

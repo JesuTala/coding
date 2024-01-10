@@ -1,0 +1,11 @@
+driver_uuid;city_name;days_in_app;total_life_trips;last_trips;median_distance_km;unique_riders_rate;cash_trip_rate;rejected_date;is_fraudulent
+02115f6b-f3b1-44fd-8135-4f80bae5082c;San Salvador de Jujuy;7;31;31;0.6;0.85;1.0;2023-09-15 11:00:53.013;1.0
+0ce44451-17db-4d2e-a499-84dbe9313ea3;San Salvador de Jujuy;7;48;48;0.5;0.88;1.0;2023-09-15 11:00:53.013;1.0
+1264d9fc-3fab-4aca-8bd6-284d711664aa;San Salvador de Jujuy;7;31;31;0.6;0.93;1.0;2023-09-15 11:00:53.013;1.0
+5153d430-0a36-43ab-ae0d-55606a2a086c;Tucuman;21;160;160;0.7;0.69;1.0;2023-09-15 11:00:53.013;1.0
+742560b5-b0c4-47eb-ab19-a51d8029fa45;Tucuman;30;75;75;1.3;0.64;1.0;2023-09-15 11:00:53.013;1.0
+abb1cd3f-2183-46e2-9b55-77b96b2cd827;San Salvador de Jujuy;8;31;31;0.8;0.89;1.0;2023-09-15 11:00:53.013;1.0
+cab599ab-a21e-466c-a2c2-7ff66b059bcd;San Salvador de Jujuy;8;31;31;0.6;0.89;1.0;2023-09-15 11:00:53.013;1.0
+d78de08c-3941-4a56-8fa4-2c0be40ca2fb;Tucuman;37;164;164;0.7;0.5;1.0;2023-09-15 11:00:53.013;1.0
+d903e7bf-32e2-4e95-a60f-2ae4ad92d54f;Salta;24;35;35;1.1;0.5;1.0;2023-09-15 11:00:53.013;1.0
+f8907753-53be-415f-a0e8-2066b4863328;Tucuman;36;163;163;0.6;0.51;1.0;2023-09-15 11:00:53.013;1.0

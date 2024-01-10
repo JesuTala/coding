@@ -1,0 +1,26 @@
+,driver_uuid,status,city_name,first_completed_trip_timestamp,last_completed_trip_timestamp,days_active,class,pdl,doc_uuid,shared_vins_with_rejected_drivers,same_ids_with_rejected_drivers,shared_devices_with_rejected_drivers
+0,02791153-08e1-4918-8126-f94bade496f9,Active,San Fernando del Valle de Catamarca,2023-12-09 23:34:08.000,2023-12-10 03:28:30.000,0.0,A22 D22,Yes,,9.0,,3.0
+1,01df398e-e8fb-489d-a682-e730a7aca802,Waitlisted (Auto-Reactivation),Corrientes,,,,,,,6.0,,2.0
+2,01df398e-e8fb-489d-a682-e730a7aca802,Waitlisted (Auto-Reactivation),Corrientes,,,,,,,6.0,,25.0
+3,01df398e-e8fb-489d-a682-e730a7aca802,Waitlisted (Auto-Reactivation),Corrientes,,,,,,,6.0,,1.0
+4,80fe3bbc-90d1-42c4-af68-2e2fecd0256f,Waitlisted (Auto-Reactivation),Buenos Aires,,,,,,,31.0,,0.0
+5,02791153-08e1-4918-8126-f94bade496f9,Active,San Fernando del Valle de Catamarca,2023-12-09 23:34:08.000,2023-12-10 03:28:30.000,0.0,A22 D22,Yes,,9.0,,
+6,01df398e-e8fb-489d-a682-e730a7aca802,Waitlisted (Auto-Reactivation),Corrientes,,,,,,,6.0,,3.0
+7,01df398e-e8fb-489d-a682-e730a7aca802,Waitlisted (Auto-Reactivation),Corrientes,,,,,,,6.0,,12.0
+8,80fe3bbc-90d1-42c4-af68-2e2fecd0256f,Waitlisted (Auto-Reactivation),Buenos Aires,,,,,,,31.0,,3.0
+9,f3256ea5-bbaa-498f-bceb-8566b1bf05f8,Applied,Buenos Aires,,,,,,,,,3.0
+10,b96485ee-1cfc-41ff-a041-652b32345f3c,Pending Interview,Tucuman,,,,,,,2.0,,3.0
+11,33cddf35-df45-45c6-9560-3c90997f4978,Applied,Buenos Aires,,,,,,,,,6.0
+12,ee9af00b-071e-4392-8d6a-645b0db8ce3d,Waitlisted (Auto-Reactivation),Buenos Aires,,,,,,,1.0,,5.0
+13,ab25bf77-2984-480f-a56e-75b08a8a8368,Applied,Corrientes,,,,,,,3.0,,3.0
+14,ab25bf77-2984-480f-a56e-75b08a8a8368,Applied,Corrientes,,,,,,,3.0,,
+15,ab25bf77-2984-480f-a56e-75b08a8a8368,Applied,Corrientes,,,,,,,3.0,,2.0
+16,ab10263a-7830-4d0b-b918-365319dba144,Applied,Merlo,,,,,,,,,23.0
+17,218d7ff9-7cf1-4990-8861-1d29b9a45af9,Waitlisted (Auto-Reactivation),Buenos Aires,,,,,,,,,9.0
+18,6cd46720-bff4-4a36-93a6-f675a0c57e05,Active,Posadas,,,,a1.3 b1,No,,,,3.0
+19,c333371a-61f0-44a9-a752-1d6d8dbf5de6,Waitlisted (Auto-Reactivation),Buenos Aires,,,,,,,4.0,,
+20,0f21b242-f2f7-41b5-b5f1-573e7478671d,Active,Buenos Aires,,,,D.1,Yes,,3.0,,
+21,5c1be284-9d98-437c-95b5-2fc8c35f2a2c,Active,Buenos Aires,,,,A.1.2 B.2,No,,4.0,,
+22,bb987f82-a631-4dbe-82a0-585b04133267,Pending Interview,Buenos Aires,,,,,,,4.0,,4.0
+23,5c1be284-9d98-437c-95b5-2fc8c35f2a2c,Active,Buenos Aires,,,,A.1.2 B.2,No,,4.0,,1.0
+24,bb987f82-a631-4dbe-82a0-585b04133267,Pending Interview,Buenos Aires,,,,,,,4.0,,

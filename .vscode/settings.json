@@ -1,0 +1,5 @@
+{
+    "python.analysis.extraPaths": [
+        "./soco_ops_mobility/scripts/risk/funnel_delay/notebooks"
+    ]
+}

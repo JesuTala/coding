@@ -1,0 +1,28 @@
+,driver_uuid,status,city_name,first_completed_trip_timestamp,last_completed_trip_timestamp,days_active,class,pdl,doc_uuid,shared_vins_with_rejected_drivers,same_ids_with_rejected_drivers,shared_devices_with_rejected_drivers
+0,3c5e7628-adc0-4d12-9f66-00e37e53b39f,Active,Costa Atlantica,,,,D1,Yes,,1.0,,3.0
+1,bbed2942-aedd-4bba-a5cf-3d51f1b27801,Applied,Salta,,,,,,,,,19.0
+2,c7137873-d20e-4387-b70c-5c70f57798a8,Active,Salta,2023-12-29 12:41:53.000,2023-12-29 23:55:31.000,9.0,A1.2 B1,No,,0.0,,5.0
+3,2878be42-e791-4f4c-b69d-53fcdd198ed6,Active,Salta,2024-01-03 18:31:01.000,2024-01-04 03:15:13.000,4.0,A1.3 D1 D3 E1 E2 G1,Yes,,0.0,,5.0
+4,279f1c26-2e2b-4ff8-815f-1d2f06e3983a,Pending Interview,Corrientes,,,,,,,11.0,,
+5,279f1c26-2e2b-4ff8-815f-1d2f06e3983a,Pending Interview,Corrientes,,,,,,,11.0,,2.0
+6,a0b9df78-dd21-4eed-9935-03c7a409f163,Pending Interview,Salta,,,,,,,,,19.0
+7,f946da22-0f2b-4ff3-bffa-31920125744c,Active,Salta,2024-01-01 20:51:05.000,2024-01-02 03:25:47.000,6.0,B1,No,,0.0,,5.0
+8,4237799c-3abb-4d49-98bb-d9ebe51d4ed8,Pending Interview,Salta,,,,,,,3.0,,0.0
+9,4237799c-3abb-4d49-98bb-d9ebe51d4ed8,Pending Interview,Salta,,,,,,,3.0,,
+10,e2243186-8318-4560-abff-720a8004125a,Pending Onboarding,Costa Atlantica,,,,,,,,0.0,3.0
+11,fa9eadd5-d70c-4c49-8407-554d37dab2d3,Applied,Bahia Blanca,,,,,,,,,5.0
+12,734ae9cd-c4d6-43dc-ba2a-c5091d5c6d22,Active,Salta,,,,A1.2 B1,No,,6.0,0.0,
+13,734ae9cd-c4d6-43dc-ba2a-c5091d5c6d22,Active,Salta,,,,A1.2 B1,No,,6.0,0.0,5.0
+14,734ae9cd-c4d6-43dc-ba2a-c5091d5c6d22,Active,Salta,,,,A1.2 B1,No,,6.0,0.0,2.0
+15,9157c86a-2828-441d-9bb8-73752704fbd0,Applied,Buenos Aires,,,,,,,,,3.0
+16,5756b65a-ec6b-46cd-a6c9-a73186e005bf,Applied,Buenos Aires,,,,,,,,,3.0
+17,caa70ee8-0436-4861-8e27-f6b95981fc68,Active,Formosa,,,,A1.3 B2,No,,3.0,,
+18,bc400328-f676-46de-a33b-42478353090a,Applied,Salta,,,,,,,,,19.0
+19,e41caa0f-953e-4760-a82c-7a7dad202abb,Applied,Bahia Blanca,,,,,,,26.0,,4.0
+20,5eae761b-0e8d-49f4-9024-08d88a7247d0,Applied,Bahia Blanca,,,,,,,,,4.0
+21,21ccfb68-530e-4d77-b2d2-0662fc8b5dd2,Active,Santiago del Estero,,,,A1.2 B1,No,,1.0,0.0,7.0
+22,498bbe80-57c7-49a9-9ed9-dd7f81da617d,Pending Interview,Salta,,,,,,,0.0,,19.0
+23,ac9b3298-00f9-434d-8084-d9d222273080,Active,San Fernando del Valle de Catamarca,2024-01-08 00:03:57.000,2024-01-08 08:25:20.000,0.0,A22 D22,Yes,,31.0,,
+24,ac9b3298-00f9-434d-8084-d9d222273080,Active,San Fernando del Valle de Catamarca,2024-01-08 00:03:57.000,2024-01-08 08:25:20.000,0.0,A22 D22,Yes,,31.0,,2.0
+25,ff042fc2-1b89-45b3-94c1-cc2246b42d5a,Active,Salta,2024-01-04 13:37:20.000,2024-01-04 20:28:29.000,3.0,A1.3 D1 D3 E1,Yes,,0.0,,5.0
+26,1931f590-5e69-4d32-8cc3-a0418226571d,Applied,Bahia Blanca,,,,,,,26.0,,0.0

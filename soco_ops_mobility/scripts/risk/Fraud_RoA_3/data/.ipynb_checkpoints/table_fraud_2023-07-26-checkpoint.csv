@@ -1,0 +1,18 @@
+driver_uuid;city_name;total_life_trips;last_trips;median_distance_km;unique_riders_rate;cash_trip_rate;is_fraudulent
+09276548-e46b-435a-92f0-01a97eaf46e6;Tucuman;1498;202;0.0;1.0;0.93;1.0
+1987c890-77fc-4718-88dc-ace91a69c674;Tucuman;62;62;0.0;1.0;1.0;1.0
+21ede225-dc7e-4607-8f2e-da0a80a955a1;Tucuman;41;41;0.0;1.0;1.0;1.0
+5c286f7f-36b7-417a-96bb-38c102c5a9d8;Tucuman;42;42;0.0;1.0;1.0;1.0
+6015a16a-5cfd-4659-a7fb-d4c341ed35c5;Tucuman;150;150;0.0;1.0;1.0;1.0
+a5d2512d-8d29-426f-a493-7335006882f6;Tucuman;155;155;0.0;0.91;0.98;1.0
+a834ed3e-067f-4f15-9b30-16786d567ab5;Tucuman;332;332;0.1;0.27;0.99;1.0
+a92b6445-ee3a-4257-ac07-fb078557ddeb;Tucuman;160;160;0.0;0.57;0.99;1.0
+b114c5cb-c9d5-4b7e-b17c-a6efb0ef84be;Tucuman;57;57;0.0;1.0;1.0;1.0
+b94a56e8-73ca-496b-b483-7730bc115d71;Cordoba, AR;1610;43;0.0;0.98;0.84;1.0
+c23ad44d-9faa-4b78-a82a-a6be4cc761a8;Tucuman;952;196;0.0;0.99;0.94;1.0
+cec0b714-c177-49a0-b632-16d068718424;Tucuman;45;45;0.0;1.0;1.0;1.0
+d9f567bf-7730-4a14-a1f1-baf778506115;Tucuman;55;55;0.0;1.0;1.0;1.0
+df98f842-78a4-41ff-87ff-e0b8a3a27125;Tucuman;37;37;0.0;1.0;1.0;1.0
+e5dcc751-184c-450c-b70c-12c847a84677;Tucuman;615;342;0.0;0.68;0.99;1.0
+e7ced1fe-59fa-429f-9644-74b46fc61ee5;Tucuman;63;63;0.0;0.97;1.0;1.0
+f56a851d-a375-4a16-af8b-72d6fb891bc5;Tucuman;44;44;0.0;1.0;1.0;1.0

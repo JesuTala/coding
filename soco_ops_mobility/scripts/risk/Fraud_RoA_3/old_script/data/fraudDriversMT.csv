@@ -1,0 +1,290 @@
+driver_uuid;city;fraudulent;incentives_usd;tag_firstWarning;firstWarning;tag_secondWarning;secondWarning;Warning
+019d31ce-fbe6-4639-8ab6-6d6069f47f5f;Tucuman;1;436.51454039417797;0;0.0;driver_second_time_offender_roa_fraud;1.0;Rejected
+01de32d6-4fff-46d3-8dbc-2a0f7be8d85f;Tucuman;1;74.45586311551516;0;0.0;driver_second_time_offender_roa_fraud;1.0;Rejected
+02cfa622-0732-47a6-97db-2ae97c982eeb;Tucuman;1;166.43190172284582;0;0.0;driver_second_time_offender_roa_fraud;1.0;Rejected
+038f9ca6-f387-4e62-aef2-8875cb7e5fbf;Tucuman;1;173.22384927205087;0;0.0;0;0.0;First Warning
+05dae49b-0715-4bef-af55-b4ebbcefb70b;Resistencia;1;132.35430259923479;0;0.0;0;0.0;First Warning
+05dae49b-0715-4bef-af55-b4ebbcefb70b;Resistencia;1;132.35430259923479;0;0.0;0;0.0;First Warning
+07d5a9d3-bbde-4dae-b9a7-33c4ba66a6ff;Salta;1;92.13591042345887;0;0.0;driver_second_time_offender_roa_fraud;1.0;Rejected
+07fdfb00-029d-4aa6-a2c9-4921a3c75e24;Salta;1;95.59351287005836;0;0.0;driver_second_time_offender_roa_fraud;1.0;Rejected
+084ac7b3-4544-4d41-8395-5f54442c3a76;Rosario;1;130.42945647417704;0;0.0;0;0.0;First Warning
+0bb6cee8-ee29-4864-8384-41831bdb4f44;Tucuman;1;55.05509219342366;driver_first_time_offender_roa_fraud;1.0;0;0.0;Second Warning
+0beffc62-45d1-43d5-8f34-4f4d1a11c5c1;Salta;1;87.19481813652229;0;0.0;0;0.0;First Warning
+0c5a032e-2aaa-4208-becb-24e03d936d66;Corrientes;1;73.405686234509;0;0.0;0;0.0;First Warning
+0d068504-03ac-4d9f-b981-2449afb122db;Resistencia;1;802.0940674712913;driver_first_time_offender_roa_fraud;1.0;0;0.0;Second Warning
+0fa08caa-49ae-43ad-9301-fb6c22fbc68c;Tucuman;1;529.5645375565874;driver_first_time_offender_roa_fraud;1.0;0;0.0;Second Warning
+0ffe5bda-9903-4dba-9697-eebc5f1b9d03;Salta;1;93.66270323811013;0;0.0;driver_second_time_offender_roa_fraud;1.0;Rejected
+109db9e3-ab49-4710-a5c6-77434c1cbbd2;Tucuman;1;221.8899481513603;0;0.0;driver_second_time_offender_roa_fraud;1.0;Rejected
+10b963ea-d050-4eaf-b9fc-6049b32782c9;Corrientes;1;81.17300113068391;driver_first_time_offender_roa_fraud;1.0;0;0.0;Second Warning
+126042b8-1fb4-48bb-bc82-c7c9c476a465;Corrientes;1;68.78061243635163;0;0.0;0;0.0;First Warning
+12d2f26c-f683-4496-ab24-86f8bc025de5;Tucuman;1;312.07434052118197;0;0.0;0;0.0;First Warning
+14526898-8677-466b-ae0a-aa8297eb76c8;Tucuman;1;12.650569035682024;0;0.0;0;0.0;First Warning
+159f150c-2377-441e-b19c-4494b2b0f2bb;Tucuman;1;185.66914917588048;0;0.0;0;0.0;First Warning
+15ed6580-04e7-4e05-a16f-65f7aab82f4d;Tucuman;1;74.4320044697728;0;0.0;0;0.0;First Warning
+16a6d4d5-a864-479d-ae12-a1a3402e9104;Corrientes;1;13.086795554153815;driver_first_time_offender_roa_fraud;1.0;0;0.0;Second Warning
+175e9866-0e9d-4b42-8454-34720cbe24be;Tucuman;1;365.51988193563153;0;0.0;0;0.0;First Warning
+181a21a3-6438-48c0-8af2-7e9957ba5418;Tucuman;1;76.8778575973977;0;0.0;driver_second_time_offender_roa_fraud;1.0;Rejected
+1825fb95-82a7-43a4-a3a8-d61f815360b5;Tucuman;1;289.28733124431466;0;0.0;driver_second_time_offender_roa_fraud;1.0;Rejected
+1a788c1d-226c-4338-b39a-d165a088915d;Tucuman;1;395.7447642887246;0;0.0;0;0.0;First Warning
+1a9c7c23-dc18-4c3e-8a92-2d7b58042124;Tucuman;1;492.5136181772342;0;0.0;driver_second_time_offender_roa_fraud;1.0;Rejected
+1c9c8414-488e-43ad-a5e4-87b4dc451cda;Corrientes;1;74.03411970632702;driver_first_time_offender_roa_fraud;1.0;0;0.0;Second Warning
+1d015c9e-5a5d-413a-9de2-e6de8493f768;Corrientes;1;70.03509489538486;driver_first_time_offender_roa_fraud;1.0;0;0.0;Second Warning
+1d8bead9-3509-4f2f-ba64-e0ba80527a47;Tucuman;1;247.05744307539376;0;0.0;driver_second_time_offender_roa_fraud;1.0;Rejected
+1ec2c4e9-0dd5-4ca8-846c-bc713d62e998;Tucuman;1;568.1632742768919;0;0.0;0;0.0;First Warning
+1f33735f-4f21-4df9-8a55-95376d0154fd;Corrientes;1;122.7610510896516;driver_first_time_offender_roa_fraud;1.0;0;0.0;Second Warning
+1ffd5aba-391f-409f-8864-9ac5d41847b5;Tucuman;1;13.959248591097406;0;0.0;0;0.0;First Warning
+2112cdb8-e712-42fa-a1b8-0eb7f7d1cb33;Corrientes;1;75.02876947304888;driver_first_time_offender_roa_fraud;1.0;0;0.0;Second Warning
+21dbd9fd-4f66-4e62-a15e-85a4199cef11;Corrientes;1;57.484683423236476;driver_first_time_offender_roa_fraud;1.0;0;0.0;Second Warning
+21dbeb80-14e6-4873-98ad-b132fe881e09;Posadas;1;85.95529541746787;0;0.0;0;0.0;First Warning
+22da617d-ea88-4c96-9e1f-db1fa93d87b1;Salta;1;326.51188814035;driver_first_time_offender_roa_fraud;1.0;0;0.0;Second Warning
+22e2a4e9-d6aa-474c-b861-d84722121948;Tucuman;1;344.6862397945113;0;0.0;driver_second_time_offender_roa_fraud;1.0;Rejected
+254cde0c-e06f-41ea-8571-9306f36e5de9;Tucuman;1;528.8163491247458;0;0.0;driver_second_time_offender_roa_fraud;1.0;Rejected
+255b5b87-18f5-4938-9636-3f390119ef0c;Tucuman;1;365.35848815578146;0;0.0;driver_second_time_offender_roa_fraud;1.0;Rejected
+25955c4c-7c65-46d8-ae5a-86d7f7820166;Comodoro Rivadavia;1;475.616049017569;0;0.0;0;0.0;First Warning
+259ca7e0-59a1-4244-9a59-5a903f9a8d40;Mar del Plata;1;296.96430165848335;0;0.0;0;0.0;First Warning
+25cd0db2-d59c-42a7-9cc7-1f391b8c3c13;Salta;1;87.19481813652229;0;0.0;0;0.0;First Warning
+25ec40d7-1da2-4d06-9313-4b82a0893457;Tucuman;1;142.48337003346742;0;0.0;0;0.0;First Warning
+2610979b-5696-4914-b94c-44cda8855ff4;Tucuman;1;199.64552788864893;driver_first_time_offender_roa_fraud;1.0;0;0.0;Second Warning
+2768ab6b-924e-47ef-8b65-02109f0d90bc;Tucuman;1;6.979624295548702;0;0.0;0;0.0;First Warning
+297c495e-e08c-4454-b6cd-1cf475a3212d;Tucuman;1;97.24004613072674;driver_first_time_offender_roa_fraud;1.0;0;0.0;Second Warning
+29b804e3-ebf6-4dd7-840e-38252e4bf892;Tucuman;1;193.4816865923741;0;0.0;0;0.0;First Warning
+2a58d1a2-5db6-4d8e-9427-d1c44bd04ef5;Corrientes;1;78.05308458154639;driver_first_time_offender_roa_fraud;1.0;0;0.0;Second Warning
+2a9c74cb-df3a-4aae-8265-c0e576f2d2f8;Tucuman;1;178.8431850215494;0;0.0;0;0.0;First Warning
+2b47a421-b0a0-476e-819d-c88b50386a1d;Tucuman;1;66.14259465808381;0;0.0;driver_second_time_offender_roa_fraud;1.0;Rejected
+2ba6f51b-9331-4319-81b6-47ea4d828c0f;Corrientes;1;73.95862139554004;driver_first_time_offender_roa_fraud;1.0;0;0.0;Second Warning
+30bb54b7-9f83-4a26-b6bc-878058d5d53c;Corrientes;1;69.30042639888117;driver_first_time_offender_roa_fraud;1.0;0;0.0;Second Warning
+31bd3f33-f34a-44df-8111-03ec7a1f25f2;Corrientes;1;98.01375034960392;driver_first_time_offender_roa_fraud;1.0;0;0.0;Second Warning
+32c56fb0-ef8d-4607-b0b7-77fb07372cd3;Tucuman;1;218.59077911075133;0;0.0;0;0.0;First Warning
+33a5a1b1-7870-40fa-a7ba-988dca403a8d;Rosario;1;697.1477921202015;0;0.0;0;0.0;First Warning
+3403ab3a-1bf5-479f-89fe-6aac02cd7350;Corrientes;1;64.9028366357424;driver_first_time_offender_roa_fraud;1.0;0;0.0;Second Warning
+34795084-6592-42f0-a762-dde24a7ae6a3;Posadas;1;141.7632020034805;driver_first_time_offender_roa_fraud;1.0;0;0.0;Second Warning
+3601d4c1-7de5-4e3c-8090-98d31f4ece4b;Corrientes;1;50.89499626050905;0;0.0;0;0.0;First Warning
+3628b827-3c24-4c1f-a966-907a46cf3959;Corrientes;1;73.95681783924887;0;0.0;0;0.0;First Warning
+377989f0-7d79-4f1b-bf33-eb7d1bbdd793;Ciudad de Santa Fe;1;350.88000745977575;0;0.0;0;0.0;First Warning
+3a8e7400-feb4-4fc0-aa14-bbef5510cde9;Salta;1;127.30904771935722;0;0.0;driver_second_time_offender_roa_fraud;1.0;Rejected
+3a8e7400-feb4-4fc0-aa14-bbef5510cde9;Salta;1;127.30904771935722;0;0.0;driver_second_time_offender_roa_fraud;1.0;Rejected
+3aaa9872-39f3-4abb-b286-9366d3671a59;Corrientes;1;13.086795554153815;0;0.0;driver_second_time_offender_roa_fraud;1.0;Rejected
+3ab2bad5-d289-4421-a8d9-aa3b9792fcd5;Salta;1;87.19481813652229;0;0.0;0;0.0;First Warning
+3ba09833-4070-41b3-8735-38c9951de1b6;Corrientes;1;60.9039077147814;0;0.0;0;0.0;First Warning
+3dd6bc03-71aa-4a58-b310-327a52076ff4;Tucuman;1;198.61899896650078;0;0.0;0;0.0;First Warning
+3e18ee2d-8b33-452b-9135-ddf4224b7b05;Tucuman;1;102.07700532239984;0;0.0;0;0.0;First Warning
+3e602e4c-c733-4893-a57e-169c69f6e7f6;Tucuman;1;180.43538063744265;0;0.0;0;0.0;First Warning
+3eae5e50-26e9-43cf-950e-1853a131f3cf;Tucuman;1;303.03460347380377;0;0.0;driver_second_time_offender_roa_fraud;1.0;Rejected
+3fb12fba-baeb-4fe2-92f6-edaa08a6fd86;Corrientes;1;71.34273462028527;0;0.0;0;0.0;First Warning
+3ffa1b26-ee43-4226-945c-439b1211355c;Salta;1;93.66270323811015;0;0.0;driver_second_time_offender_roa_fraud;1.0;Rejected
+40e80164-3f22-443d-8967-89608c14f6ca;Corrientes;1;68.94860380153739;0;0.0;0;0.0;First Warning
+42af0c17-8e7d-4a85-bd9c-48f042be1b0b;Tucuman;1;362.89452218037763;0;0.0;0;0.0;First Warning
+459d88f1-7466-4982-bf24-5986147b333d;Tucuman;1;338.6719772563459;0;0.0;driver_second_time_offender_roa_fraud;1.0;Rejected
+45d6a826-4297-4dfd-8e86-bc6685606d19;Corrientes;1;51.47472917967166;0;0.0;driver_second_time_offender_roa_fraud;1.0;Rejected
+4723bd2a-ad54-4c88-9232-98ea4e2654e4;Corrientes;1;72.48355079263135;0;0.0;0;0.0;First Warning
+47f69724-e7cb-4500-9cd1-79ff01af4458;Corrientes;1;64.18178416533293;driver_first_time_offender_roa_fraud;1.0;0;0.0;Second Warning
+48f43916-a852-4188-a8c8-4d76bdbb7c3b;Tucuman;1;351.1074139698682;0;0.0;driver_second_time_offender_roa_fraud;1.0;Rejected
+49e8fca2-38de-43c8-b0db-2830f4285224;Tucuman;1;188.36407766057934;0;0.0;driver_second_time_offender_roa_fraud;1.0;Rejected
+4aa573b2-2f8b-4516-87ec-c742a27b4a31;Salta;1;150.15403738020743;driver_first_time_offender_roa_fraud;1.0;0;0.0;Second Warning
+4af02854-5984-4870-8918-07933b1fdbae;Tucuman;1;772.3570310019987;driver_first_time_offender_roa_fraud;1.0;0;0.0;Second Warning
+4bce78b8-0468-41b6-a0eb-886228ab446c;Tucuman;1;209.62210702572398;0;0.0;driver_second_time_offender_roa_fraud;1.0;Rejected
+4d3bf64a-d743-41db-b0b1-e40b3187516f;Tucuman;1;346.45484539827186;driver_first_time_offender_roa_fraud;1.0;0;0.0;Second Warning
+4d9f2b87-f2f8-4da2-ac36-8f2e1aa5993a;Corrientes;1;73.6088483757105;driver_first_time_offender_roa_fraud;1.0;0;0.0;Second Warning
+4e3973f5-1a05-4109-8d33-c871677269b2;Salta;1;165.85819204519188;0;0.0;driver_second_time_offender_roa_fraud;1.0;Rejected
+5000ed81-fa0e-462f-a6b3-8abf260134ec;Corrientes;1;65.49859279981368;0;0.0;0;0.0;First Warning
+51d53499-9806-4cf5-a567-32ab8e5ac7d4;Tucuman;1;369.2738549324083;0;0.0;0;0.0;First Warning
+52788db2-4cf4-40f4-bcdc-2a9fd0521330;Posadas;1;5.090418559666069;0;0.0;0;0.0;First Warning
+52813a95-9f71-47de-9e81-6f0927b4bd46;Corrientes;1;104.7114143783568;driver_first_time_offender_roa_fraud;1.0;0;0.0;Second Warning
+52db0970-7fb3-4d93-9bea-1fe68ee3ad0a;Ciudad de Santa Fe;1;330.5925490091061;driver_first_time_offender_roa_fraud;1.0;0;0.0;Second Warning
+52ea89e9-bdaf-4819-8219-e9a44147c8ab;Corrientes;1;131.4961731036388;driver_first_time_offender_roa_fraud;1.0;0;0.0;Second Warning
+56422912-8c4a-494d-9230-52252daaa667;Corrientes;1;53.71095185344209;driver_first_time_offender_roa_fraud;1.0;0;0.0;Second Warning
+592c1ece-ec4d-421f-bf7b-0f11076e44f7;Corrientes;1;56.27322088286138;0;0.0;driver_second_time_offender_roa_fraud;1.0;Rejected
+5be979f5-f941-4466-9116-b728a4dd62bd;Corrientes;1;196.9476607002495;driver_first_time_offender_roa_fraud;1.0;0;0.0;Second Warning
+5c007b25-943e-4012-8892-3a04318f62ce;Tucuman;1;648.2225177031722;0;0.0;driver_second_time_offender_roa_fraud;1.0;Rejected
+5c748ab6-ac01-4d8d-86ac-fe826ec514bb;Tucuman;1;379.8145655947683;0;0.0;0;0.0;First Warning
+5cc1e76f-af68-4e42-b49e-c110ae871323;Corrientes;1;69.30042639888117;driver_first_time_offender_roa_fraud;1.0;0;0.0;Second Warning
+5d3e0639-7e0c-481f-b855-ee8c67b9986a;Tucuman;1;567.506047357069;0;0.0;driver_second_time_offender_roa_fraud;1.0;Rejected
+5d9c70d8-aa3c-4292-afd1-194e92f8e142;Corrientes;1;62.28487890129801;0;0.0;0;0.0;First Warning
+5e5b8060-ad02-459c-a4ba-f2dd80a7583f;Tucuman;1;475.7408791770308;0;0.0;driver_second_time_offender_roa_fraud;1.0;Rejected
+61d0eb9f-3fa3-4cdc-971f-9086d4c96b1b;Tucuman;1;401.894700493389;driver_first_time_offender_roa_fraud;1.0;0;0.0;Second Warning
+62e2b239-45f8-4ff4-96bb-29aabde49e95;Salta;1;87.19481813652229;0;0.0;0;0.0;First Warning
+63ac37ac-924a-407a-9357-49a11b696650;Salta;1;88.68693939868973;0;0.0;0;0.0;First Warning
+6413e8d5-9e22-441f-97a6-d2eb20d9fbac;Tucuman;1;79.66150058484126;driver_first_time_offender_roa_fraud;1.0;0;0.0;Second Warning
+644587f9-38ed-445f-a7d5-fd669224940c;Corrientes;1;32.64076566936125;0;0.0;0;0.0;First Warning
+650154af-7016-424a-9a43-26703ea9a622;Tucuman;1;161.65768556812034;0;0.0;0;0.0;First Warning
+65d61a07-001e-45f0-bac4-7880c1e5d8e6;Ciudad de Santa Fe;1;179.2724326572304;driver_first_time_offender_roa_fraud;1.0;0;0.0;Second Warning
+66d8b82b-02d2-4af3-b3c8-05f7ab4f169d;Tucuman;1;577.1404752368687;0;0.0;driver_second_time_offender_roa_fraud;1.0;Rejected
+69d548df-4c11-4e20-873a-85cc41e6ea9d;Salta;1;266.58055433717954;0;0.0;0;0.0;First Warning
+6ac3dd16-1828-4cd5-8a2b-d296264004b9;Corrientes;1;71.53347899319608;0;0.0;0;0.0;First Warning
+6c2d3ac5-180c-4764-bef2-14d46688c0af;Corrientes;1;28.652883159403103;0;0.0;0;0.0;First Warning
+6c4b9e58-2765-4e6f-9c24-50bedf92638c;Corrientes;1;289.41668749754206;0;0.0;0;0.0;First Warning
+6cab5d62-afa8-489f-83b1-12f42d04305e;Corrientes;1;65.28206554596201;0;0.0;0;0.0;First Warning
+6ddf12e8-cbce-40d4-8d64-f8b1d495d39d;Tucuman;1;495.7299169273498;0;0.0;driver_second_time_offender_roa_fraud;1.0;Rejected
+6e265dd4-9f4e-419e-8b18-4ec9f0f501c3;Tucuman;1;45.51413090278886;0;0.0;0;0.0;First Warning
+6fc736b4-9255-45cc-9b56-d8b378b17e74;Corrientes;1;139.52726778247177;driver_first_time_offender_roa_fraud;1.0;0;0.0;Second Warning
+7014233b-5c9f-404e-8e2d-bc5f9803b2a1;Salta;1;95.12678612471488;0;0.0;0;0.0;First Warning
+72321254-cebd-4db5-96cb-82b01414d843;Tucuman;1;179.1378704739717;0;0.0;0;0.0;First Warning
+7391809f-3ad3-4f58-b8aa-348597003e0b;Tucuman;1;302.49404461975917;0;0.0;driver_second_time_offender_roa_fraud;1.0;Rejected
+754d2656-ca91-4f66-b227-135f064de774;Corrientes;1;73.38686756851915;driver_first_time_offender_roa_fraud;1.0;0;0.0;Second Warning
+76ae0d00-d6d9-4858-917f-32f6a20d1f8e;Tucuman;1;534.0579116391364;driver_first_time_offender_roa_fraud;1.0;0;0.0;Second Warning
+777cf47a-a9f1-45d5-a655-82c53d5329c1;Tucuman;1;297.7289038637543;0;0.0;driver_second_time_offender_roa_fraud;1.0;Rejected
+78959b94-523c-4cbb-b9c6-dd3a28f5da95;Parana;1;389.3933944782572;0;0.0;0;0.0;First Warning
+79f32139-3ba4-4afe-b762-b17c5ec82e5f;Cordoba, AR;1;11.778115998738434;0;0.0;0;0.0;First Warning
+79ffb253-9cf5-4bc7-ae75-659ae2b1696f;Tucuman;1;547.1319582767443;0;0.0;0;0.0;First Warning
+7a327e80-9f7b-44e0-8e91-9e1b8c769c37;Tucuman;1;299.63523502061514;0;0.0;driver_second_time_offender_roa_fraud;1.0;Rejected
+7ada742a-cd6e-4c66-b90b-8ed4e8281aae;Ciudad de Santa Fe;1;265.0140038248105;0;0.0;0;0.0;First Warning
+7bb6cc8d-0fd8-4b98-9611-cd217827d4f4;Corrientes;1;74.61543193225108;0;0.0;0;0.0;First Warning
+7d4476f8-07cb-4e66-8844-608423b601b0;Tucuman;1;158.8928044435122;0;0.0;driver_second_time_offender_roa_fraud;1.0;Rejected
+7e0f61d7-cb92-4652-bd24-b12440337291;Tucuman;1;395.35145494242914;0;0.0;0;0.0;First Warning
+7e6f2391-cb09-4639-a754-171c6cbaf00e;Corrientes;1;184.57877877560983;driver_first_time_offender_roa_fraud;1.0;0;0.0;Second Warning
+7f7ad832-4855-40cb-9432-791f9b0b3429;Corrientes;1;243.0265246682366;0;0.0;0;0.0;First Warning
+80596cd7-8fa3-4ae2-8781-34b9feb0e00a;Tucuman;1;63.660539080311835;0;0.0;driver_second_time_offender_roa_fraud;1.0;Rejected
+8113db6b-97a0-451c-a42a-8f6f54cd78f8;Salta;1;172.91785109906965;driver_first_time_offender_roa_fraud;1.0;0;0.0;Second Warning
+81360c46-8ca4-4132-9371-d874468296f7;Tucuman;1;154.48582431806236;driver_first_time_offender_roa_fraud;1.0;0;0.0;Second Warning
+821d7272-49c0-4d6b-8ed8-79832ee6a247;Tucuman;1;142.08913047126703;0;0.0;driver_second_time_offender_roa_fraud;1.0;Rejected
+82a3463c-dc26-4020-a44c-e7481b52a150;Salta;1;87.19481813652229;0;0.0;0;0.0;First Warning
+83442bda-44f3-455b-9e9b-8174021bbf04;Corrientes;1;78.13237487004979;driver_first_time_offender_roa_fraud;1.0;0;0.0;Second Warning
+8363028a-3767-47f3-b762-6e0d1714fa44;Tucuman;1;152.39196464491093;0;0.0;driver_second_time_offender_roa_fraud;1.0;Rejected
+83afdd8d-1157-4dc7-9a9f-03024e256ac0;Tucuman;1;203.29734339157451;0;0.0;0;0.0;First Warning
+83db7597-dcea-4267-b4d4-9496696373cb;Tucuman;1;536.296202577247;0;0.0;driver_second_time_offender_roa_fraud;1.0;Rejected
+85d0bc75-6afe-460f-9593-74ef708c09ad;Corrientes;1;70.84165828868613;driver_first_time_offender_roa_fraud;1.0;0;0.0;Second Warning
+88a8a335-4c0e-43d3-b79e-7bb3e7bc2952;Tucuman;1;440.61185705659875;0;0.0;driver_second_time_offender_roa_fraud;1.0;Rejected
+88c8865c-3e4b-4267-ab7a-96f847e7d4b9;Corrientes;1;76.33431982855406;0;0.0;0;0.0;First Warning
+89d5e541-889b-4d69-aea1-ea4ef444173f;Tucuman;1;169.3043089973708;0;0.0;0;0.0;First Warning
+8a352d57-fea7-4183-abc3-5c9e7b435865;Tucuman;1;212.12728959816022;0;0.0;0;0.0;First Warning
+8a81998d-737b-4c5d-9def-b48e538915e4;Corrientes;1;51.96668119729519;driver_first_time_offender_roa_fraud;1.0;0;0.0;Second Warning
+8ac01158-48fc-42f4-a6b7-8836c4365cfa;Salta;1;85.72303296254721;0;0.0;0;0.0;First Warning
+8d4c623c-a27b-40f5-a6c4-cb901f5e28b4;Tucuman;1;488.82511903305976;0;0.0;driver_second_time_offender_roa_fraud;1.0;Rejected
+8e4a7e0b-8424-4518-92ad-02cec57cb51c;Tucuman;1;390.9431449715665;0;0.0;0;0.0;First Warning
+8f4268cc-ca7d-457b-aa8a-f109d13d09db;Tucuman;1;202.20237017041075;0;0.0;driver_second_time_offender_roa_fraud;1.0;Rejected
+8fad7973-a713-482c-a51f-414775d430bf;Tucuman;1;305.9632537081597;0;0.0;driver_second_time_offender_roa_fraud;1.0;Rejected
+8fc4233d-a88a-45fd-ba91-0e207b2a827d;Tucuman;1;265.215236025541;0;0.0;driver_second_time_offender_roa_fraud;1.0;Rejected
+901bb9b3-e01f-41e8-8b30-51e677594f23;Corrientes;1;86.0878764359443;driver_first_time_offender_roa_fraud;1.0;0;0.0;Second Warning
+910d5dc6-345a-4e8b-ba62-a8aa8e2f5371;Salta;1;92.13591042345887;0;0.0;driver_second_time_offender_roa_fraud;1.0;Rejected
+913a8b0c-c7d2-4695-90d8-8b9cf85280be;Corrientes;1;73.38686756851914;driver_first_time_offender_roa_fraud;1.0;0;0.0;Second Warning
+94297ea0-56b8-4257-9b59-6d3e46fd315c;Tucuman;1;190.0384977884879;0;0.0;driver_second_time_offender_roa_fraud;1.0;Rejected
+94d52996-4701-422f-ae99-3a83cbd3bc2f;Corrientes;1;69.03215224315902;driver_first_time_offender_roa_fraud;1.0;0;0.0;Second Warning
+966eb926-042d-40f8-a61b-9894ff37f5eb;San Salvador de Jujuy;1;173.1592773676685;0;0.0;0;0.0;First Warning
+96761475-9d4d-4658-8fcf-705ed380ce4f;Salta;1;89.08232479415629;0;0.0;driver_second_time_offender_roa_fraud;1.0;Rejected
+96933f94-e4ed-44da-a5ba-1e6670feedd6;Corrientes;1;18.32151377581534;0;0.0;0;0.0;First Warning
+96ab1dfd-98c4-44ba-b78a-f4429db47b41;Tucuman;1;364.18009155967167;0;0.0;0;0.0;First Warning
+971f0756-91e1-44a0-a74b-74b3d9d66363;Tucuman;1;68.48756340007165;0;0.0;0;0.0;First Warning
+9730caf8-c229-453e-bbe7-6ed9e61af9d8;Tucuman;1;521.5206188526756;0;0.0;driver_second_time_offender_roa_fraud;1.0;Rejected
+97920de4-f908-4442-a9c2-ae70aced3dd7;Corrientes;1;74.91345636977253;driver_first_time_offender_roa_fraud;1.0;0;0.0;Second Warning
+989614f7-e6c8-4790-b438-46d877a0bebc;Tucuman;1;223.76887335152327;0;0.0;0;0.0;First Warning
+996d6d87-50f1-42ac-a624-ab15ef03de05;Corrientes;1;78.4772861281852;driver_first_time_offender_roa_fraud;1.0;0;0.0;Second Warning
+99cbe046-9a88-4ec7-80e5-879185442978;Tucuman;1;266.3501711862808;0;0.0;driver_second_time_offender_roa_fraud;1.0;Rejected
+9a007d94-0972-4d0d-aaab-0a177764133b;Corrientes;1;162.22340385596948;0;0.0;driver_second_time_offender_roa_fraud;1.0;Rejected
+9b24dc0e-08a3-4086-9e97-98bf71d674b4;Tucuman;1;207.8990152727357;0;0.0;0;0.0;First Warning
+9b6a0c68-5f5a-460e-9bc8-7b85f5f7e00a;Corrientes;1;163.12479248807276;driver_first_time_offender_roa_fraud;1.0;0;0.0;Second Warning
+9ba2e74b-f0af-40c8-9d73-9775efcd0f47;Salta;1;262.0001758932258;0;0.0;0;0.0;First Warning
+9bceaf9e-ec87-4ed3-9a22-dfa094a1d21f;Tucuman;1;230.0710839141444;driver_first_time_offender_roa_fraud;1.0;0;0.0;Second Warning
+9d6a23ee-46e8-4d23-bb03-c4bee4eba727;Corrientes;1;36.60077628474218;0;0.0;0;0.0;First Warning
+9dea632e-7c9c-4fd1-bdcc-fa0edf9d99d6;Corrientes;1;85.07895354735665;0;0.0;0;0.0;First Warning
+9e99f3ae-6655-4377-a68d-3ef125d91525;Corrientes;1;99.51410665700188;driver_first_time_offender_roa_fraud;1.0;0;0.0;Second Warning
+9ef0126c-b0af-4a59-bd84-66b053b598c7;Corrientes;1;71.895596947258;0;0.0;0;0.0;First Warning
+9f788148-bd61-4911-aa1e-149d6f8be461;Salta;1;90.1901078630743;driver_first_time_offender_roa_fraud;1.0;0;0.0;Second Warning
+a0cb5556-cced-4ae3-bf7c-548f29bc3342;Tucuman;1;409.47660795918137;0;0.0;0;0.0;First Warning
+a0f58cb6-13c8-4304-a7a1-1ce474c69ba1;Corrientes;1;45.694727809920394;0;0.0;driver_second_time_offender_roa_fraud;1.0;Rejected
+a3ef889d-f320-45f0-96a6-bc058bc10d85;Tucuman;1;194.4037845750289;0;0.0;driver_second_time_offender_roa_fraud;1.0;Rejected
+a4060a18-f442-4667-a137-222862915418;Corrientes;1;96.07694849648199;0;0.0;driver_second_time_offender_roa_fraud;1.0;Rejected
+a4dc34bb-9287-48c4-8858-9c7acb7a09b9;Tucuman;1;263.8280069968168;0;0.0;driver_second_time_offender_roa_fraud;1.0;Rejected
+a67bfb60-8143-4325-9822-d905df73d2b5;Resistencia;1;533.7949172743735;driver_first_time_offender_roa_fraud;1.0;0;0.0;Second Warning
+a6d9fe08-2a3a-4e3d-9466-f2edec178ef1;Tucuman;1;283.3539072089946;0;0.0;0;0.0;First Warning
+a826996f-fb97-4d5b-a818-36e28431a60d;Salta;1;266.98617038190434;0;0.0;0;0.0;First Warning
+a83e6f8b-95af-4b6e-8f54-037c07acb36b;Corrientes;1;65.34410917052374;0;0.0;0;0.0;First Warning
+aae8a854-97e9-4abf-bd2c-8247b8441054;Corrientes;1;170.580567164257;0;0.0;driver_second_time_offender_roa_fraud;1.0;Rejected
+ab3d23a3-16c0-4de1-8d64-8b2a1047fcaf;Salta;1;262.24160216182474;0;0.0;0;0.0;First Warning
+ab3e8121-d8d2-4eb0-b108-4a831b74aa18;Tucuman;1;310.3963373603821;0;0.0;driver_second_time_offender_roa_fraud;1.0;Rejected
+ac06ded0-79c9-4bf8-8a10-13767d5819cc;Corrientes;1;195.44257292166907;driver_first_time_offender_roa_fraud;1.0;0;0.0;Second Warning
+ac3640d5-fd25-4f7b-ab90-99ea1533f773;Tucuman;1;116.90870695044087;0;0.0;0;0.0;First Warning
+ac865762-6f43-47bb-8b83-cbf29553e4da;Tucuman;1;317.2368890577992;0;0.0;driver_second_time_offender_roa_fraud;1.0;Rejected
+adaf9f70-ad0b-4717-b182-b8f2f6739f12;Tucuman;1;13.52302207262561;0;0.0;0;0.0;First Warning
+ae032ffb-da3d-41cd-ace4-4462828a7527;Tucuman;1;505.9063406704646;0;0.0;0;0.0;First Warning
+ae18de78-a0e2-4b30-9ab4-a7836e963b34;Tucuman;1;51.08450872092448;driver_first_time_offender_roa_fraud;1.0;0;0.0;Second Warning
+b17cda91-3fa1-46e3-bee4-2418cbdf9588;Tucuman;1;256.7039564076806;0;0.0;driver_second_time_offender_roa_fraud;1.0;Rejected
+b2029458-7acf-48ff-9971-c98a61671e7f;Rosario;1;739.8670191604481;0;0.0;0;0.0;First Warning
+b286794d-99fc-4126-9e91-9ea5d2948ee5;Corrientes;1;62.543915773454714;0;0.0;0;0.0;First Warning
+b3653daa-7f8a-4756-b7a0-b4c7f88cb345;Corrientes;1;74.0807166195153;driver_first_time_offender_roa_fraud;1.0;0;0.0;Second Warning
+b45c8a1d-ed2f-4fa0-85d8-d60625192b80;Tucuman;1;140.70291532933362;0;0.0;0;0.0;First Warning
+b4f5114f-3fa9-4a4b-afd9-fd6084c07bd5;Tucuman;1;288.371521601294;0;0.0;0;0.0;First Warning
+b568972f-5a91-4c49-a0f4-1dbe01e9632b;Corrientes;1;76.06788190540232;0;0.0;0;0.0;First Warning
+b5a217fc-249a-4c9f-ad12-be1b9d9aa50a;Corrientes;1;70.94147725736833;driver_first_time_offender_roa_fraud;1.0;0;0.0;Second Warning
+b7de8881-3b99-4c88-b530-4f35d32df3ba;Corrientes;1;74.56051188536378;driver_first_time_offender_roa_fraud;1.0;0;0.0;Second Warning
+b8169cfa-9e64-4157-ab98-30646e27e7e2;Tucuman;1;174.79673709763904;0;0.0;driver_second_time_offender_roa_fraud;1.0;Rejected
+b884d5e5-b004-4216-abe5-db2514871ac5;Corrientes;1;13.086795554153815;0;0.0;driver_second_time_offender_roa_fraud;1.0;Rejected
+b90b2092-90d7-4bf5-ab66-6837dca23527;Tucuman;1;552.0290284910027;driver_first_time_offender_roa_fraud;1.0;0;0.0;Second Warning
+b99a0d45-8e8c-483b-87e1-11dc4099faf3;Tucuman;1;20.896650260791723;0;0.0;0;0.0;First Warning
+ba74e3cf-f1f1-4cd5-861c-20b69a5d612d;Tucuman;1;587.2260281504331;0;0.0;0;0.0;First Warning
+bb5e7b5e-bf16-4b7e-80fc-a39cd1e35274;Tucuman;1;27.91849718219481;0;0.0;0;0.0;First Warning
+bcb327a3-a54a-4cc4-b642-46592d2f0edb;Tucuman;1;347.57848348777844;0;0.0;driver_second_time_offender_roa_fraud;1.0;Rejected
+bccd83ef-db41-4689-bea4-ae6186c125b7;Corrientes;1;55.54342499020121;0;0.0;0;0.0;First Warning
+bfe67ff9-4f55-4f2c-8cd6-ea3546c711df;Tucuman;1;436.1075827969637;0;0.0;0;0.0;First Warning
+c1877ae9-e56f-4305-90b3-950fa35ce7a7;Salta;1;179.27243265723052;0;0.0;driver_second_time_offender_roa_fraud;1.0;Rejected
+c1ba8694-b18d-45bd-bdd2-9e09cf4bfbe0;Corrientes;1;65.37897592937807;driver_first_time_offender_roa_fraud;1.0;0;0.0;Second Warning
+c2fbdf97-04b8-4732-b5d3-43a16c2343ab;Corrientes;1;71.1070115781803;driver_first_time_offender_roa_fraud;1.0;0;0.0;Second Warning
+c53ff067-7ba7-4d88-b7cc-7d1ab32e2e7a;Corrientes;1;621.8575995104736;0;0.0;0;0.0;First Warning
+c72876f3-a9d9-4554-b50a-a8a2386f1e8d;Tucuman;1;12.650569035682024;0;0.0;0;0.0;First Warning
+c974d6c7-e851-41ee-923f-0de478d61474;Tucuman;1;481.3852099165539;driver_first_time_offender_roa_fraud;1.0;0;0.0;Second Warning
+c99fb703-88e1-4ad0-9c9e-9904c3944cfe;Tucuman;1;74.54517212441282;0;0.0;driver_second_time_offender_roa_fraud;1.0;Rejected
+cae27b29-040c-4b9c-9015-7059657490c1;Salta;1;150.1540373802074;driver_first_time_offender_roa_fraud;1.0;0;0.0;Second Warning
+cbd70446-d7d4-452c-b311-f98f2f07f6bd;Corrientes;1;93.76590162782382;driver_first_time_offender_roa_fraud;1.0;0;0.0;Second Warning
+ccdb4589-9bf0-437c-bae5-adccc29cc495;Corrientes;1;64.374038405748;driver_first_time_offender_roa_fraud;1.0;0;0.0;Second Warning
+cd4bafbc-ebbc-4ce3-8c96-c77d7b2d18d5;Corrientes;1;71.45234607121651;driver_first_time_offender_roa_fraud;1.0;0;0.0;Second Warning
+ce7c160a-b5c6-42e2-9ff4-0988ce071cf7;Corrientes;1;107.04805385766105;driver_first_time_offender_roa_fraud;1.0;0;0.0;Second Warning
+cf5fd5ef-9fd9-420a-8d4f-209a8cb071a9;Corrientes;1;35.57399341723053;0;0.0;0;0.0;First Warning
+d1413f3b-5346-4446-aaf4-d0766958168c;Tucuman;1;587.4249233677184;0;0.0;0;0.0;First Warning
+d4bb448d-cd96-43c9-abec-3eb1a6ab5219;Tucuman;1;122.87066386238479;0;0.0;0;0.0;First Warning
+d5a05ee5-1304-4bf3-8389-c42703b3958e;Tucuman;1;169.36648621291997;0;0.0;driver_second_time_offender_roa_fraud;1.0;Rejected
+d5a41054-1dee-4d51-acb9-6b6325a57ef6;Tucuman;1;13.959248591097404;0;0.0;0;0.0;First Warning
+d5a7b211-242f-44c8-aef2-d00bae4ad1a2;Corrientes;1;33.15321540385633;0;0.0;driver_second_time_offender_roa_fraud;1.0;Rejected
+d637a829-ec97-45b6-8061-291593794496;Corrientes;1;74.3310484484836;0;0.0;0;0.0;First Warning
+d6f7cd84-4e69-43f6-897f-8a358476e565;Tucuman;1;659.7084460059712;0;0.0;driver_second_time_offender_roa_fraud;1.0;Rejected
+d7c40b20-f3a8-4563-9fba-52096a6f8cf2;Salta;1;87.19481813652229;0;0.0;0;0.0;First Warning
+d9898a17-1a0c-4a12-b9a3-e3c0937db5c7;Salta;1;87.19481813652229;0;0.0;0;0.0;First Warning
+d99d0884-1db5-4a01-a30e-13be2bb73552;Corrientes;1;75.88811553186052;0;0.0;0;0.0;First Warning
+da835802-bbcc-4e8c-86f7-a2a6ae18087b;Tucuman;1;14.395475109569198;0;0.0;driver_second_time_offender_roa_fraud;1.0;Rejected
+db1b433c-f557-4940-ba3b-9509e3a00c6d;Corrientes;1;139.66645643474087;driver_first_time_offender_roa_fraud;1.0;0;0.0;Second Warning
+dbb15d36-0dfa-40ef-91fa-366186231c6a;Mar del Plata;1;134.09663516891706;0;0.0;0;0.0;First Warning
+de292758-043c-4fca-8768-6911bd8a9f45;Tucuman;1;147.7718311984506;0;0.0;0;0.0;First Warning
+df0faec4-7782-44a5-aeea-3f9b354b752c;Tucuman;1;491.06987399676706;0;0.0;driver_second_time_offender_roa_fraud;1.0;Rejected
+df4dc576-e0d5-4a7c-9f0e-36b19e54bbd7;Tucuman;1;582.7262160927503;0;0.0;driver_second_time_offender_roa_fraud;1.0;Rejected
+df500fe0-469f-4c6f-b1dd-17ee514ed573;Corrientes;1;41.37944250820419;driver_first_time_offender_roa_fraud;1.0;0;0.0;Second Warning
+e054cc03-4703-47db-89e5-e9529ad7e1a6;Tucuman;1;451.6966254855733;0;0.0;driver_second_time_offender_roa_fraud;1.0;Rejected
+e0c09f57-ebd3-457e-8060-505c5d1c3de5;Corrientes;1;63.13307550415204;driver_first_time_offender_roa_fraud;1.0;0;0.0;Second Warning
+e1975809-20dc-4c4f-8099-29699bc093f8;Corrientes;1;62.93234905169574;0;0.0;0;0.0;First Warning
+e2a39690-2c07-4a0f-b14e-94fd6c7a07c4;Corrientes;1;71.91239703057273;0;0.0;0;0.0;First Warning
+e316a7ee-bc97-4bc5-b731-fed024aa8861;Tucuman;1;134.28867201490587;0;0.0;driver_second_time_offender_roa_fraud;1.0;Rejected
+e38cc1be-7d83-43b0-8099-ee8a67f420f9;Corrientes;1;341.211510987703;driver_first_time_offender_roa_fraud;1.0;0;0.0;Second Warning
+e3954dc3-5e0e-4a46-9c76-28ac78ea1b6c;Tucuman;1;265.47618799617544;0;0.0;driver_second_time_offender_roa_fraud;1.0;Rejected
+e3ef02a7-53a2-4577-9057-23b04be24a2c;Tucuman;1;60.9789723293331;driver_first_time_offender_roa_fraud;1.0;0;0.0;Second Warning
+e5688488-2f8d-4e9e-a176-bb35012421d1;Ciudad de Santa Fe;1;85.72303296254721;0;0.0;0;0.0;First Warning
+e5877022-4e57-403e-b743-baec1804a7c5;Salta;1;174.80535775670353;0;0.0;0;0.0;First Warning
+e711d731-a3d9-4d08-9c9d-361d5d005b3a;Rosario;1;262.4715599505843;0;0.0;0;0.0;First Warning
+e7a089e6-248a-46e7-a603-128447e2f905;Tucuman;1;486.9272378128468;0;0.0;driver_second_time_offender_roa_fraud;1.0;Rejected
+e7e8eff4-a65e-4c80-bd66-441c9acfd1ba;Tucuman;1;236.86818188361192;0;0.0;0;0.0;First Warning
+e905d80d-e36c-4b14-a113-3a8cbbe7f5d3;Tucuman;1;400.71083263256435;0;0.0;0;0.0;First Warning
+e91d1e64-685e-4b4a-9f93-ab91b809282f;Corrientes;1;63.1906159191243;0;0.0;0;0.0;First Warning
+e92abdb9-0143-44fa-bbd3-9f459fac91bb;Tucuman;1;206.07076112699477;0;0.0;driver_second_time_offender_roa_fraud;1.0;Rejected
+e93e2773-5889-4512-a3ce-f6069c1e9966;Tucuman;1;487.57172214093686;0;0.0;driver_second_time_offender_roa_fraud;1.0;Rejected
+e9e4a920-3950-4e76-91c2-ff3a007538ca;Salta;1;106.37017483271109;0;0.0;driver_second_time_offender_roa_fraud;1.0;Rejected
+eade179a-025e-416c-b006-a31f13416c82;Corrientes;1;31.408309329969164;0;0.0;driver_second_time_offender_roa_fraud;1.0;Rejected
+eb9e531b-bbb3-4038-ad73-36f60001d6e4;Corrientes;1;71.06363909587745;driver_first_time_offender_roa_fraud;1.0;0;0.0;Second Warning
+ec7b9bb6-85cd-4ebe-923e-a5217405f26a;Corrientes;1;6.790142580262668;driver_first_time_offender_roa_fraud;1.0;0;0.0;Second Warning
+ed737204-5277-49b8-8fd0-aa84bcbcd42b;Corrientes;1;70.84165828868615;driver_first_time_offender_roa_fraud;1.0;0;0.0;Second Warning
+edbb91cc-358a-494c-a330-09bb3631f5d8;Corrientes;1;12.520669899014322;driver_first_time_offender_roa_fraud;1.0;0;0.0;Second Warning
+ede847ef-61a3-4f8b-8114-569b526bfb94;Tucuman;1;489.1589786441986;0;0.0;0;0.0;First Warning
+ee4f4872-6b39-4b59-8d1b-5ecda0b2bb85;Tucuman;1;44.0340970985192;0;0.0;0;0.0;First Warning
+ee559a27-698b-4e17-9ef2-598b791d02c5;Corrientes;1;62.0394418035617;driver_first_time_offender_roa_fraud;1.0;0;0.0;Second Warning
+efee29d4-6775-411c-9fdd-613f5dd4b566;Corrientes;1;137.7664408226049;0;0.0;0;0.0;First Warning
+f05d8537-f6fa-45d4-92dd-5a75f9ca8b0e;Tucuman;1;13.959248591097404;0;0.0;0;0.0;First Warning
+f205ef53-840b-4484-a90e-3241932e866e;Posadas;1;348.774651132932;driver_first_time_offender_roa_fraud;1.0;0;0.0;Second Warning
+f550e5fa-dd90-4b04-b0f3-dec0210b1acb;Tucuman;1;157.87443372316906;0;0.0;driver_second_time_offender_roa_fraud;1.0;Rejected
+f67ec66e-250d-486c-b4b4-cb871f932e3f;Posadas;1;104.764783006088;0;0.0;0;0.0;First Warning
+f6d2d38b-2808-4e47-bb07-e0c40aea5e7d;Corrientes;1;63.28696054427074;driver_first_time_offender_roa_fraud;1.0;0;0.0;Second Warning
+f7e25256-b86a-40f4-a80a-4d114de11417;Tucuman;1;644.1988567312455;driver_first_time_offender_roa_fraud;1.0;0;0.0;Second Warning
+f841d8af-e131-4e6e-89ba-1ec60a76d918;Salta;1;266.46725079375267;driver_first_time_offender_roa_fraud;1.0;0;0.0;Second Warning
+fb24606a-71b7-4ea0-b1c5-e9f9bea04254;Corrientes;1;71.59120392079119;driver_first_time_offender_roa_fraud;1.0;0;0.0;Second Warning
+fb4654c7-072e-448e-905d-8eaac6fc7912;Corrientes;1;75.29164620034292;0;0.0;0;0.0;First Warning
+fb6436c8-a56e-4244-95a6-a5fdc5e39eda;Corrientes;1;126.2850602417198;0;0.0;0;0.0;First Warning
+fbe2adf4-6c34-4c63-b145-0b75c8a6f013;Tucuman;1;161.74274528874295;0;0.0;driver_second_time_offender_roa_fraud;1.0;Rejected
+fc6245e3-88ee-4b65-8425-9d659c0e48e8;Corrientes;1;68.97733839545464;0;0.0;0;0.0;First Warning
+fc7f0aca-3833-4360-ac54-b50023f67150;Tucuman;1;238.65732514968892;0;0.0;driver_second_time_offender_roa_fraud;1.0;Rejected
+feb15bdf-5d73-42f1-bed8-bf841991e6da;Salta;1;87.19481813652229;0;0.0;0;0.0;First Warning
+fec08489-440e-4189-8613-8dedb86e98ea;Posadas;1;13.980872521581945;0;0.0;0;0.0;First Warning
+ffeeaad7-dd74-44de-addf-2077ed84da88;Salta;1;262.0001758932258;0;0.0;0;0.0;First Warning

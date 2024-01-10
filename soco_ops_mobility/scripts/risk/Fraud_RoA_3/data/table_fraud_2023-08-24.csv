@@ -1,0 +1,9 @@
+driver_uuid;city_name;total_life_trips;last_trips;median_distance_km;unique_riders_rate;cash_trip_rate;is_fraudulent
+3fe1d494-cfd3-4b4c-a637-80408b0f6d75;Ciudad de Santa Fe;41;41;0.7;0.18;1.0;1.0
+465a1f4f-eadd-4690-8fd1-7bb810c1daa2;San Salvador de Jujuy;49;49;0.8;0.68;1.0;1.0
+66fbfe97-e0ff-49f1-8f92-450f6d916cb8;San Salvador de Jujuy;48;48;0.9;0.63;1.0;1.0
+6b70ae1e-5131-49fc-b076-57df952e73f8;San Salvador de Jujuy;37;37;0.8;0.94;1.0;1.0
+bbde75d3-b351-4ff6-ab4e-7ad7516a8f43;San Salvador de Jujuy;39;39;0.9;0.85;1.0;1.0
+dc70af52-97c6-4c59-99d9-0bd9e216ef20;San Salvador de Jujuy;41;41;0.8;0.76;1.0;1.0
+e069430e-4eba-49c5-8a4b-a3ade1da0d25;San Salvador de Jujuy;46;46;0.8;0.69;1.0;1.0
+fd24c6aa-a988-4a2e-b2a3-0b4c90315417;San Salvador de Jujuy;35;35;0.9;0.73;1.0;1.0

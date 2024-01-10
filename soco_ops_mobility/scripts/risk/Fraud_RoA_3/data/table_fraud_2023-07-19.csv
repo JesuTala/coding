@@ -1,0 +1,5 @@
+driver_uuid;city_name;total_life_trips;last_trips;median_distance_km;unique_riders_rate;cash_trip_rate;fraud_rate_same_riders;fraud_median_distance;fraud_cash_method;is_fraudulent
+162355b0-6c99-4a6e-b99e-f8c98ac5f1da;Corrientes;60;60;1.4;0.44;1.0;1.0;1.0;1.0;1.0
+b8291da5-7cce-4977-9da6-c194bf444533;Ciudad de Santa Fe;38;38;0.9;0.68;1.0;1.0;1.0;1.0;1.0
+c01a6193-bcd4-4eb2-9fcd-4cffa8bf60ac;Corrientes;35;35;1.2;0.22;1.0;1.0;1.0;1.0;1.0
+eceaa039-595a-454b-bffd-45c619b64deb;Ciudad de Santa Fe;32;32;1.0;0.75;1.0;1.0;1.0;1.0;1.0

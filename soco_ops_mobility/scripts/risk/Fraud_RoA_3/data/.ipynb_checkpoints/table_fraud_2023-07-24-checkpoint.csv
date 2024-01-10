@@ -1,0 +1,5 @@
+driver_uuid;city_name;total_life_trips;last_trips;median_distance_km;unique_riders_rate;cash_trip_rate;is_fraudulent
+5aedfc04-da91-4b50-9536-7438deac920d;Tucuman;150;150;0.0;0.93;1.0;1.0
+87cc166a-387f-456b-987a-4891f699cd20;Salta;37;37;0.0;0.58;1.0;1.0
+91bf0193-32ca-481c-bae6-faecc09de5fe;Tucuman;120;120;1.5;0.89;1.0;1.0
+944c14ec-32fe-44af-b211-cf9a4b5a936f;Tucuman;144;144;0.0;0.89;1.0;1.0

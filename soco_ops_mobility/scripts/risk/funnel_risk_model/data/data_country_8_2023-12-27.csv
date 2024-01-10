@@ -1,0 +1,9 @@
+,driver_uuid,status,city_name,first_completed_trip_timestamp,last_completed_trip_timestamp,days_active,class,pdl,doc_uuid,shared_vins_with_rejected_drivers,same_ids_with_rejected_drivers,shared_devices_with_rejected_drivers
+0,acb3ac8e-b9d0-4144-aa85-fd7914240d0e,Pending Interview,Salta,,,,,,,9.0,,0
+1,acb3ac8e-b9d0-4144-aa85-fd7914240d0e,Pending Interview,Salta,,,,,,,9.0,,12
+2,916dd4a8-97dd-458d-bb3e-3b7ae08716aa,Applied,Buenos Aires,,,,,,,,,3
+3,c6586347-0a35-42e1-af7b-71d64a72fa23,Active,Salta,2023-12-15 23:10:04.000,2023-12-16 19:32:53.000,11.0,a1.2 b1,No,,,,3
+4,a62132e5-89aa-4239-85d9-2d8410ced4b2,Waitlisted (Auto-Reactivation),Salta,2023-12-05 21:40:03.000,2023-12-07 17:59:45.000,21.0,,,,0.0,,3
+5,acfc73bc-04d7-4d8d-ae45-d7dc31a0535e,Active,Salta,2023-12-18 21:45:42.000,2023-12-19 12:23:24.000,8.0,A1.2 B2 C3 D1 D3,Yes,,,,3
+6,57606405-9f2e-4ba6-ba90-ccccb6e9349e,Active,Salta,2023-12-14 21:45:42.000,2023-12-15 11:09:56.000,12.0,B1,No,,1.0,,3
+7,57606405-9f2e-4ba6-ba90-ccccb6e9349e,Active,Salta,2023-12-14 21:45:42.000,2023-12-15 11:09:56.000,12.0,B1,No,,,,3

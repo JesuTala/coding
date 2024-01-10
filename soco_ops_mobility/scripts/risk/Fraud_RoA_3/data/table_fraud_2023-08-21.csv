@@ -1,0 +1,5 @@
+driver_uuid;city_name;total_life_trips;last_trips;median_distance_km;unique_riders_rate;cash_trip_rate;is_fraudulent
+1b119eef-b362-418e-9b18-fccafcf285a4;Comodoro Rivadavia;96;96;0.3;0.98;0.94;1.0
+603996fb-8c8a-4abb-8bb9-05403409785d;Corrientes;60;60;1.4;0.75;1.0;1.0
+a0e65700-d279-4bd7-9453-ae1a67a22a6f;Corrientes;61;61;1.5;0.57;1.0;1.0
+d257704d-5f1b-45d2-9165-8d2dbce9aa68;Tucuman;52;52;1.5;0.79;1.0;1.0

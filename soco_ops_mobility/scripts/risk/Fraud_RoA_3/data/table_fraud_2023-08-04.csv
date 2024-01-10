@@ -1,0 +1,10 @@
+driver_uuid;city_name;total_life_trips;last_trips;median_distance_km;unique_riders_rate;cash_trip_rate;is_fraudulent
+33524e1d-4b80-4e51-81ef-835582664384;Corrientes;39;39;1.5;0.2;1.0;1.0
+7b6c0a23-af2a-49c5-9340-f0a352069aa1;Corrientes;42;42;1.5;0.25;1.0;1.0
+7b8ec868-e6ff-4599-8329-535c4b8a33ea;Tucuman;80;80;0.0;1.0;1.0;1.0
+a3f21b7d-f09d-4159-83ec-84236630550c;San Salvador de Jujuy;34;34;0.5;0.41;1.0;1.0
+b5ee1d56-5e43-4cd3-9b6f-7306c504fcc6;San Salvador de Jujuy;32;32;0.2;0.41;1.0;1.0
+d3c02c7e-81f9-42f6-9e9b-a2d43e82f3e2;Tucuman;80;80;0.0;0.97;1.0;1.0
+d3c21c9f-d2d8-41bc-9df0-d539113d7071;Tucuman;81;81;0.0;1.0;1.0;1.0
+f429ba3e-06ff-4dc1-90c1-ace251c92233;Tucuman;57;57;0.0;1.0;1.0;1.0
+feb0fd41-583e-4f48-ba3a-3eee8b081c84;San Salvador de Jujuy;36;36;0.3;0.4;1.0;1.0

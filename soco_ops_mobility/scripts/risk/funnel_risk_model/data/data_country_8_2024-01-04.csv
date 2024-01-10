@@ -1,0 +1,12 @@
+,driver_uuid,status,city_name,first_completed_trip_timestamp,last_completed_trip_timestamp,days_active,class,pdl,doc_uuid,shared_vins_with_rejected_drivers,same_ids_with_rejected_drivers,shared_devices_with_rejected_drivers
+0,d416fa85-9196-404a-a575-ef37da6d7226,Applied,"Cordoba, AR",,,,,,,,,3.0
+1,82535630-d7fe-437b-99d8-9128e539ec88,Applied,Buenos Aires,,,,,,,,,3.0
+2,e049ea18-58ee-4666-9f72-4a738d42231c,Applied,Salta,,,,,,,,,15.0
+3,46b3a1b2-fe73-4c92-b431-8f91b29c461d,Applied,Bahia Blanca,,,,,,,2.0,3.0,2.0
+4,2bd6500f-17e4-45a9-baf7-2966495d9a11,Applied,La Rioja,,,,,,,,,3.0
+5,75e65160-2d53-4cc7-be80-ec192fe1252e,Applied,Buenos Aires,,,,,,,,1.0,4.0
+6,71609eae-83e6-4804-9d6c-282031f7aa03,Applied,Bahia Blanca,,,,,,,,,4.0
+7,621d8d81-8fd3-4c39-928f-3dc834ec1915,Applied,Salta,,,,,,,,,3.0
+8,98d5b6d9-c8df-4390-8851-832397013dce,Applied,Buenos Aires,,,,,,,5.0,,
+9,98d5b6d9-c8df-4390-8851-832397013dce,Applied,Buenos Aires,,,,,,,5.0,,1.0
+10,4e95d327-5237-4e99-815e-efef51c7c4c4,Applied,Bahia Blanca,,,,,,,,,4.0

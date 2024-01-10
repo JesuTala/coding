@@ -1,0 +1,67 @@
+uuidtoreject,dstatus,alast,tag,country_name
+b63c974f-168c-450c-a483-f1a3a4affc0b,Pending Interview,,PYiddedupe,Paraguay
+68d339d8-4cf5-404d-af1f-61a520f4dec8,Active,,PYiddedupe,Paraguay
+b5b5ed5d-78f6-490c-b6b1-2dc3d06439df,Applied,,BAiddedupe,Argentina
+336bf3cd-f318-4cb9-b335-239abbbe6323,Pending Interview,,BAiddedupe,Argentina
+48bddf10-d917-4545-acfa-1f3ea0adba7e,Applied,,BAiddedupe,Argentina
+b3901b14-9fbd-441d-8c4e-8c8f454d5be3,Applied,,BAiddedupe,Argentina
+61272fd2-61cd-4e20-abfb-9e454d2b3fe1,Pending Interview,,BAiddedupe,Argentina
+d827df3c-a3be-47c8-9825-18012ff2afc5,Rejected,,BAiddedupe,Argentina
+f0653e83-5580-4ea2-bda9-d2ee9974f160,Pending Interview,,BAiddedupe,Argentina
+ecec6d5e-5885-41db-9027-40b775b08c45,Applied,,BAiddedupe,Argentina
+a239a985-b26e-4b56-b688-b391d443b4fe,Pending Interview,,BAiddedupe,Argentina
+1ae82f2f-47e5-4952-95a5-1413fae8007d,Pending Interview,,BAiddedupe,Argentina
+0c64b31f-ffd7-486b-a7f3-993427d213d8,Rejected,,BAiddedupe,Argentina
+18a11964-409a-403a-af98-637804145555,Pending Interview,,BAiddedupe,Argentina
+544737f9-11f8-411f-a231-cae09b98e8f5,Pending Interview,,BAiddedupe,Argentina
+ef8a186d-81de-4697-bf89-6ef6164e3da7,Applied,,BAiddedupe,Argentina
+3fdc42b9-bc9f-4d22-a6b5-4938d2363e2e,Rejected,,BAiddedupe,Argentina
+2ebc0834-6921-4dbe-b3a0-5f50aea89a71,Rejected,,BAiddedupe,Argentina
+29233c6f-3032-4f3e-8b23-f4230c3f836b,Applied,,BAiddedupe,Argentina
+28960787-aabc-4ab4-b890-8fdfa02e6232,Waitlisted (Auto-Reactivation),,BAiddedupe,Argentina
+1b0fa4c1-54f2-42c4-9d91-a2ac2116dc89,Rejected,,BAiddedupe,Argentina
+50018403-eefb-46d1-ad89-35f37e2083d1,Pending Interview,,BAiddedupe,Argentina
+a05c306d-d7d5-4836-a34d-c939d90eb88c,Rejected,,soco_cl_risk_id_dedupe,Chile
+90a0da4b-b08a-46e8-b8fe-a3ce3bd5e80d,Pending Interview,,soco_cl_risk_id_dedupe,Chile
+78bdc506-67ac-4e25-8faf-eaab8d41a06a,Pending Interview,,soco_cl_risk_id_dedupe,Chile
+a810fe65-92f6-42b0-b489-f6d47aefe289,Pending Interview,,soco_cl_risk_id_dedupe,Chile
+021d8771-8f77-412d-9a31-e1efa0f4506a,Rejected,,soco_cl_risk_id_dedupe,Chile
+50bfc7f2-e01a-45e4-8b3a-b9e48e9c3637,Active,,soco_cl_risk_id_dedupe,Chile
+6e021e75-ea56-4257-b181-395002c51f7f,Applied,,soco_cl_risk_id_dedupe,Chile
+642b5a94-2804-4580-81cd-f157524fe2b9,Pending Interview,,soco_cl_risk_id_dedupe,Chile
+155eb2dc-79af-492a-bcab-6976e71d77b6,Pending Interview,,soco_cl_risk_id_dedupe,Chile
+0ef9bca4-00cd-469c-b39b-eaa200f8990d,Pending Interview,,soco_cl_risk_id_dedupe,Chile
+9a83a2e9-2360-4044-ab32-fcce575ba219,Pending Interview,,soco_cl_risk_id_dedupe,Chile
+dfa669a4-ec18-407b-a9ef-abe6b146cce8,Pending Interview,,soco_cl_risk_id_dedupe,Chile
+f82ff9aa-41af-4f46-9c65-ba6a2423801a,Pending Interview,,soco_cl_risk_id_dedupe,Chile
+f0c27312-df70-4b5f-bc3d-5478c7e8a0ed,Pending Interview,,soco_cl_risk_id_dedupe,Chile
+45da18fe-ff64-4ed2-9870-139ba29c8317,Pending Interview,,soco_cl_risk_id_dedupe,Chile
+f216bf5c-287d-4d87-91a0-a9fe1d2802a2,Pending Interview,,soco_cl_risk_id_dedupe,Chile
+938a4318-adb0-4b47-ab78-ca735ac7f622,Pending Interview,,soco_cl_risk_id_dedupe,Chile
+7359bba6-1205-441d-aa4e-409bcc3f9a47,Applied,,soco_cl_risk_id_dedupe,Chile
+68406467-d30d-4313-8d46-234d8cd93f1f,Pending Interview,,soco_cl_risk_id_dedupe,Chile
+57e8ae8f-d35d-4f16-b7fa-1dfb3dd8f238,Pending Interview,,soco_cl_risk_id_dedupe,Chile
+18551179-4ef3-46e8-8d12-0eaad4dc18d2,Pending Interview,,soco_cl_risk_id_dedupe,Chile
+f961ca13-b9ed-4ff4-8f3e-d649286d6567,Pending Interview,,soco_cl_risk_id_dedupe,Chile
+2a15a648-8da8-49c4-8a80-d1d6dd88580f,Pending Interview,,soco_cl_risk_id_dedupe,Chile
+20cf7910-f0ae-41e3-9a90-920e72d2fb48,Pending Interview,,soco_cl_risk_id_dedupe,Chile
+4bd3c4eb-8761-4a07-9069-b7ba5b9730fc,Pending Interview,,soco_cl_risk_id_dedupe,Chile
+21eb9a45-6266-43cc-a66c-3036e643ffff,Pending Interview,,soco_cl_risk_id_dedupe,Chile
+f6292fad-78ce-4e57-ba30-92dc00d268e3,Pending Interview,,soco_cl_risk_id_dedupe,Chile
+f001cac0-2c6a-4583-a1fd-18d819a7bab6,Pending Interview,,soco_cl_risk_id_dedupe,Chile
+ac9f69d5-d054-4c2f-a743-f5e1126e01ad,Active,,soco_cl_risk_id_dedupe,Chile
+d13e8dbf-c09c-40ec-9c2a-14d1cf079bac,Pending Interview,,soco_cl_risk_id_dedupe,Chile
+847c8501-eb26-4e9d-b365-31aa059ea5fa,Pending Interview,,soco_cl_risk_id_dedupe,Chile
+dee69340-ccad-4896-a174-d394d0792b38,Pending Interview,,soco_cl_risk_id_dedupe,Chile
+7642a219-6f51-4b5d-aa75-a0c1ccaa195b,Rejected,,soco_cl_risk_id_dedupe,Chile
+de068acc-60ca-4d93-bdba-79f4b8efc956,Pending Onboarding,,soco_cl_risk_id_dedupe,Chile
+b7db834d-9664-41df-9d32-354102ec2665,Rejected,,soco_cl_risk_id_dedupe,Chile
+31aa17f2-cb42-4947-a2fb-7d16fa596327,Pending Interview,,soco_cl_risk_id_dedupe,Chile
+6bc9eb29-e4f0-4697-ba00-5fe47b0b6024,Rejected,,soco_cl_risk_id_dedupe,Chile
+cdd2a79e-89d2-49ff-90f7-115bdfc8ff77,Pending Interview,,soco_cl_risk_id_dedupe,Chile
+3061961f-5453-4822-96b6-cf2d7b63d4aa,Rejected,,soco_cl_risk_id_dedupe,Chile
+a562ef4f-ed00-4f27-8104-6f4912ac62a7,Pending Interview,,soco_cl_risk_id_dedupe,Chile
+d79e6a0f-4240-4091-aa0d-bd1b76d5b801,Active,,soco_cl_risk_id_dedupe,Chile
+0f7da954-5d3e-4757-a3ea-74080a4c4c92,Pending Interview,,soco_cl_risk_id_dedupe,Chile
+4ad74dbc-ff84-4dcb-afec-659bcc0d8ab1,Pending Interview,,soco_cl_risk_id_dedupe,Chile-Taxi-P2P
+e69b2854-69e7-4464-b6a2-76f4e1c67d9b,Pending Interview,,soco_cl_risk_id_dedupe,Chile-Taxi-P2P

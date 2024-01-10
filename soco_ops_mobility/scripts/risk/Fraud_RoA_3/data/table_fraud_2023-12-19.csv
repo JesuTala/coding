@@ -1,0 +1,9 @@
+driver_uuid,city_name,days_in_app,total_incentives,total_life_trips,last_trips,median_distance_km,num_riders_fraud_flag,num_legit_riders,unique_riders_rate,cash_trip_rate,biggest_price_repetition,max_trips_per_hour,fraud_rate_same_riders,fraud_median_distance,fraud_amount_trips_per_hour,fraud_cash_method,fraud_biggest_price_repetition,fraud_points
+04f4032e-0a9b-4465-a2c1-7b1051be3356,Ciudad de Santa Fe,4,14865.0,30,30,0.89,7,1,0.13,1.0,2,11,12.0,0.0,0.0,0.0,0.0,12.0
+3b7633c7-89a3-48e4-9c11-ee7142aa1a25,Formosa,16,8900.0,21,21,3.99,3,8,0.73,0.9,1,3,12.0,0.0,0.0,0.0,0.0,12.0
+46a4f47f-63ec-4a30-b709-51ae99f437df,Posadas,10,6500.0,21,21,4.75,3,11,0.79,0.9,1,2,12.0,0.0,0.0,0.0,0.0,12.0
+4a84cac1-40ad-42d5-a256-467a196476fc,Tucuman,6,,26,26,0.16,8,1,0.11,1.0,3,7,12.0,12.0,0.0,0.0,0.0,24.0
+9b17abe5-be7c-44a1-b21e-dfdaefc943a0,Santiago del Estero,89,167694.0,373,178,1.77,11,146,0.93,0.86,6,4,0.0,0.0,0.0,0.0,12.0,12.0
+b805e49c-794e-41f3-a950-0b2c5fb1c130,Salta,35,226413.0,30,30,0.53,2,26,0.93,1.0,3,9,0.0,12.0,0.0,0.0,0.0,12.0
+bb4d7aee-9b36-49d4-80d3-40ecd58e697f,Posadas,18,6500.0,23,23,1.3,3,8,0.73,1.0,2,3,12.0,0.0,0.0,0.0,0.0,12.0
+d3450b81-a606-4abc-a0dc-4a6ffb465f36,Tucuman,40,7000.0,25,25,3.52,3,11,0.79,0.88,1,4,12.0,0.0,0.0,0.0,0.0,12.0

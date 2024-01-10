@@ -1,0 +1,13 @@
+,driver_uuid,status,city_name,first_completed_trip_timestamp,last_completed_trip_timestamp,days_active,class,pdl,doc_uuid,shared_vins_with_rejected_drivers,same_ids_with_rejected_drivers,shared_devices_with_rejected_drivers
+0,ba322eab-f717-4eca-b6d1-2f3e1874b836,Applied,Salta,,,,,,,,,3.0
+1,18f99f82-0da8-4551-88e6-4f102f76f967,Applied,Corrientes,,,,,,,11.0,,
+2,1d7f1dc7-51cd-48ee-bba6-e4f83ac3baf2,Applied,Buenos Aires,,,,,,,,,25.0
+3,99d8e9c3-986b-4e3f-a080-fd47f2b322a3,Applied,Buenos Aires,,,,,,,3.0,,0.0
+4,c3ac2920-4bde-4157-8bbb-491114d83689,Applied,Buenos Aires,,,,,,,,,25.0
+5,c534b9e5-dbb9-410a-8e6a-4a77b8e4dbf5,Pending Interview,Salta,,,,,,,5.0,,2.0
+6,dd130caa-9983-4b24-95f1-d1fc6ac658b7,Pending Interview,Salta,,,,,,,2.0,,3.0
+7,39c3d80e-360c-4a87-9b0b-528aeb4bef96,Applied,Ciudad de Santa Fe,,,,,,,6.0,,1.0
+8,97dce282-3933-4839-aaf5-8fa81d287f46,Applied,Salta,,,,,,,5.0,,2.0
+9,930a16d1-cb35-486e-b3aa-264db80ea2ac,Pending Interview,Salta,,,,,,,3.0,,
+10,06f83e8c-0627-4695-a887-0104ebbe442a,Applied,Rosario,,,,,,,,,3.0
+11,81251424-52ba-466d-8298-ef65bb372815,Waitlisted (Auto-Reactivation),Salta,2023-11-04 04:29:10.000,2023-11-04 05:32:43.000,58.0,,,,3.0,,

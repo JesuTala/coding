@@ -1,0 +1,7 @@
+driver_uuid;city_name;days_in_app;total_life_trips;last_trips;median_distance_km;unique_riders_rate;cash_trip_rate;rejected_date;is_fraudulent
+183075e4-95eb-4608-a5bd-0ab60fc3c838;Tucuman;36;305;305;1.8;0.74;1.0;2023-10-22 11:00:36.635;1.0
+60113677-9ab5-44f1-97d1-84b221467d11;Tucuman;20;160;160;0.0;0.45;1.0;2023-10-22 11:00:36.635;1.0
+7b3b5933-e779-4a00-bb43-d7ee71e8fe12;Tucuman;15;124;124;2.4;0.69;1.0;2023-10-22 11:00:36.635;1.0
+ab32a76d-32b6-4c78-a33f-fac4ca676123;Ciudad de Santa Fe;41;152;152;1.9;0.73;0.82;2023-10-22 11:00:36.635;1.0
+f6f52f71-b4b6-4726-a384-b5a7a25f0624;Tucuman;20;171;171;0.4;0.48;1.0;2023-10-22 11:00:36.635;1.0
+fd12acda-64ad-45d6-849e-ef618b4f5835;San Salvador de Jujuy;31;79;79;1.8;0.07;1.0;2023-10-22 11:00:36.635;1.0

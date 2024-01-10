@@ -1,0 +1,2 @@
+driver_uuid;city_name;days_in_app;total_life_trips;last_trips;median_distance_km;unique_riders_rate;cash_trip_rate;rejected_date;is_fraudulent
+8c2d47ff-a095-47eb-a1ec-c156e177ece6;Ciudad de Santa Fe;37;135;135;2.4;0.75;0.81;2023-10-18 11:00:48.994;1.0

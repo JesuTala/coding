@@ -1,0 +1,24 @@
+,driver_uuid,status,city_name,first_completed_trip_timestamp,last_completed_trip_timestamp,days_active,class,pdl,doc_uuid,shared_vins_with_rejected_drivers,same_ids_with_rejected_drivers,shared_devices_with_rejected_drivers
+0,6840a6a8-8a8b-43bc-9784-241b6c4fecfc,Pending Interview,Salta,,,,,,,4.0,,
+1,464eab6b-5bd2-4244-8f6f-c47f806cea4a,Active,Salta,,,,A1.2 D1 D3 E1,Yes,,3.0,,4.0
+2,00b74a81-4bab-4130-8f30-f1ad1506bc76,Applied,Corrientes,,,,,,,,,7.0
+3,26f82076-3230-4034-a428-5e58bb66d504,Applied,Corrientes,,,,,,,12.0,,0.0
+4,7d30366a-9039-43b8-aded-13a432e96a43,Active,Salta,2023-12-29 03:09:20.000,2023-12-29 10:23:20.000,0.0,A1.3 B2 C3 D1 D3,Yes,,3.0,,0.0
+5,f44afaa6-9b51-447b-b811-c3f8406963d0,Waitlisted (Auto-Reactivation),Buenos Aires,,,,,,,,,3.0
+6,cdd7be2b-9e1c-4b4d-86ca-514241ab0e33,Applied,Corrientes,,,,,,,12.0,,
+7,b4b28784-9f59-4f28-a825-9f1652a10535,Waitlisted (Auto-Reactivation),Ciudad de Santa Fe,,,,,,,3.0,,1.0
+8,4e1396e8-dd02-438f-a961-4c2a72e8f6ee,Applied,Santiago del Estero,,,,,,,,,3.0
+9,8cfe5851-4ddb-4af4-8b0d-a09ffec0d6ec,Applied,Santiago del Estero,,,,,,,,,3.0
+10,2a646ff0-2782-4bbb-a24b-6a315d429911,Active,Buenos Aires,,,,A.1.4 B.1 B.2 G.1 G.2,No,,6.0,,4.0
+11,7d30366a-9039-43b8-aded-13a432e96a43,Active,Salta,2023-12-29 03:09:20.000,2023-12-29 10:23:20.000,0.0,A1.3 B2 C3 D1 D3,Yes,,3.0,,1.0
+12,2a646ff0-2782-4bbb-a24b-6a315d429911,Active,Buenos Aires,,,,A.1.4 B.1 B.2 G.1 G.2,No,,6.0,,5.0
+13,cb12be59-c49f-4b18-8093-b401708dfd3d,Applied,Tucuman,,,,,,,,,3.0
+14,464eab6b-5bd2-4244-8f6f-c47f806cea4a,Active,Salta,,,,A1.2 D1 D3 E1,Yes,,3.0,,1.0
+15,b4b28784-9f59-4f28-a825-9f1652a10535,Waitlisted (Auto-Reactivation),Ciudad de Santa Fe,,,,,,,3.0,,
+16,7d30366a-9039-43b8-aded-13a432e96a43,Active,Salta,2023-12-29 03:09:20.000,2023-12-29 10:23:20.000,0.0,A1.3 B2 C3 D1 D3,Yes,,3.0,,5.0
+17,6c8dba08-96f0-498c-a0a6-be2acdea8d3a,Applied,Salta,,,,,,,,,4.0
+18,0aaa393e-9f87-4ff6-be2d-e07930422422,Active,Salta,,,,A1.4 B1,No,,3.0,,0.0
+19,0aaa393e-9f87-4ff6-be2d-e07930422422,Active,Salta,,,,A1.4 B1,No,,3.0,,
+20,42775d5c-5ad7-43c7-b35c-e826d95c4ee9,Active,Ciudad de Santa Fe,,,,A2.2 B1,No,,5.0,,0.0
+21,42775d5c-5ad7-43c7-b35c-e826d95c4ee9,Active,Ciudad de Santa Fe,,,,A2.2 B1,No,,5.0,,
+22,c81422fe-fade-4649-9579-5314ca17a173,Pending Interview,Tucuman,,,,,,,6.0,,
