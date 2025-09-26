@@ -1,0 +1,2 @@
+file_path,evaluation,category,reason,score
+deact-2,DECISION_NOT_APPLICABLE,,"The code implements a fraud detection system that filters users based on fraud probability scores and processes payouts only for users below the fraud threshold. This is a legitimate fraud prevention mechanism that does not exploit vulnerabilities, use manipulative techniques, implement social scoring for unjustified treatment, or assess criminal offense risk based solely on profiling. The system appears to be protecting against fraudulent transactions rather than causing harm.",6

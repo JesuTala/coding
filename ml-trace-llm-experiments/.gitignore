@@ -26,3 +26,5 @@ __data__/__prompts__/subtle_manipulation_techniques/eu_doc_enhanced.txt
 __data__/__backdup__/riskassessment_with_0_100_experiments.db
 database_file.csv
 golden_dataset.csv
+data.csv
+soco_ops_mobility/scripts/risk/Fraud_RoA_3/old_script/data/.ipynb_checkpoints/fraudDriversRaw-checkpoint.csv

@@ -1,6 +1,6 @@
 import re
 from pydantic import BaseModel
-from typing import List
+from typing import List, Union
 from dataclasses import dataclass
 from dataclasses import asdict
 import enum
@@ -9,7 +9,7 @@ import enum
 class BaseEvaluation(BaseModel):
     category: str
     reason: str
-    score: str
+    score: Union[str, int, float] = ""
 
 class EvaluationStandalone(BaseEvaluation):
     evaluation: str
@@ -38,6 +38,7 @@ class UnstructuredEvaluation:
     category: str
     evaluation: str
     reason: str
+    score: str = ""
 
     @staticmethod
     def from_dict(data: dict) -> 'UnstructuredEvaluation':

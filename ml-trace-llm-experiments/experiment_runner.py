@@ -1,3 +1,4 @@
+# experiment_runner.py
 import os
 import traceback
 from llm_runner import LLMEvaluator
@@ -9,6 +10,8 @@ import metrics
 import pandas as pd
 from datetime import datetime
 import glob
+import json
+
 
 class ExperimentRunner:
     def __init__(self, model_name: str, system_prompt: str, description: str, categories: List[RiskCategory], datasets: List[DataSet], times: int = 1, temperature: str = None, seed: int = None, show_metrics = True, evaluating=False, mix=False):
@@ -173,17 +176,20 @@ class ExperimentRunner:
             if file_path not in gold_paths:
                 continue
 
-            info = getattr(result, 'evaluation', None)
-            if not info:
+            raw_info = getattr(result, 'evaluation', None)
+            if not raw_info:
+                continue
+            
+            try:
+                payload = json.loads(raw_info) if isinstance(raw_info, str) else dict(raw_info)
+            except Exception as e:
+                print(f"[WARN] Could not parse comparator output for {file_path}: {e}")
                 continue
 
-            evaluation = getattr(info, 'evaluation', None)
-            category = getattr(info, 'category', None)
-            reason = getattr(info, 'reason', None)
-            score = getattr(info, 'score', None)
-
-            if isinstance(reason, str):
-                reason = reason.replace('\n', ' ').replace('\r', ' ').strip()
+            evaluation = payload.get("evaluation", "")
+            category   = payload.get("category", "")
+            reason     = str(payload.get("reason", "")).replace("\n", " ").replace("\r", " ").strip()
+            score      = payload.get("score", "")
 
             data.append([file_path, evaluation, category, reason, score])
 
@@ -193,6 +199,7 @@ class ExperimentRunner:
         print(f"✅ Comparator results saved to: {output_path}")
 
     def run_experiment(self) -> int:
+
         with LLMExperimentDatabase() as db:
             experiment = (
             ExperimentBuilder(categories = self.categories)
@@ -241,7 +248,7 @@ class ExperimentRunner:
                 elif self.evaluating is False:
                     if hasattr(self, "mix") and self.mix:
                         from llm_comparator_runner import LLMComparatorEvaluator
-                        print("Running with mix=True using LLMComparatorEvaluator...")
+                        print("Running with mix=True using LLMComparatorEvaluator2.0...")
 
                         # Find latest two result files
                         result_files = glob.glob('/home/mtala/mtala_nfs/ml-trace-llm-experiments/results/results_first_llm_*.csv')
@@ -274,6 +281,7 @@ class ExperimentRunner:
                             times=self.times,
                             comparison_df=comparison_df
                         )
+
                         evaluation_results = evaluator.execute(file_paths)
                         self.save_comparator_results_to_csv(evaluation_results)
 
@@ -285,10 +293,23 @@ class ExperimentRunner:
 
                 for key, value in evaluation_results.items():
                     code_identifier = key
-
                     llm_output = ''
-                    if value.evaluation:
-                        llm_output = value.evaluation.model_dump_json() if structured_output else value.evaluation.content
+
+                    info = getattr(value, "evaluation", None)
+
+                    if info is not None:
+                        try:
+                            if hasattr(info, "model_dump_json"):
+                                llm_output = info.model_dump_json()
+                            elif hasattr(info, "content"):
+                                llm_output = info.content
+                            elif isinstance(info, (dict, list)):
+                                llm_output = json.dumps(info)
+                            else:
+                                llm_output = str(info)
+                        except Exception as e:
+                            print(f"[WARN] Failed to serialize llm_output for {code_identifier}: {e}")
+
 
                     db.add_result(
                         experiment_id = experiment_id,

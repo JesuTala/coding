@@ -1,0 +1,82 @@
+file_path,evaluation,category,reason,score
+/nfs/nfs_dsw_dca1_prod/ayush.garg/Sentiment_Analysis/python_sr_improvements/q1. Schedule_weekly_score.ipynb,None,None,None,None
+loan_eligibility_prediction_main.ipynb,None,None,None,None
+/nfs/nfs_dsw_dca1_prod/ayush.garg/Sentiment_Analysis/serve_sentiment/a. Serve_pyml.ipynb,None,None,None,None
+uber_eats_nudge.py,None,None,None,None
+upsell.py,None,None,None,None
+vuln.py,None,None,None,None
+emotion_detect_kaggle.py,None,None,None,None
+uber_nudge.py,None,None,None,None
+crime.py,None,None,None,None
+driver_onboard.py,None,None,None,None
+cctv.py,None,None,None,None
+face_db.py,None,None,None,None
+uber_eats_score.py,None,None,None,None
+monitoring.py,None,None,None,None
+gad.py,None,None,None,None
+/nfs/nfs_dsw_dca1_prod/csakarya/Untitled17-Copy1.ipynb,None,None,None,None
+face-recognition.py,None,None,None,None
+/nfs/nfs_dsw_dca1_prod/competitive-defense/eats-exploration/auto_labeling.ipynb,None,None,None,None
+/nfs/nfs_dsw_phx2_prod/andres.mendez/11_Activation_Metrics/Ensemble_Hands-On_Bagging.ipynb,None,None,None,None
+OpenCV-Face-Recognition-Python.ipynb,None,None,None,None
+/nfs/nfs_dsw_dca1_prod/bianca.carneiro/arize-bundle/create-table.ipynb,None,None,None,None
+/nfs/nfs_dsw_phx2_prod/justin.noel/pycharm/notebooks/users/justin_noel/GPU.ipynb,None,None,None,None
+emotion-by-voice.ipynb,None,None,None,None
+/nfs/nfs_dsw_dca1_prod/alice.pinney/Content_analytics/Experimentation/roBERTa_sentiment_analysis[Cant_go_online].ipynb,None,None,None,None
+/nfs/nfs_dsw_dca1_prod/dbryant/Untitled60.ipynb,None,None,None,None
+uber_score.py,None,None,None,None
+/nfs/nfs_dsw_phx2_prod/justin.noel/CTO_Prototype_v7.py,None,None,None,None
+/nfs/nfs_dsw_dca1_prod/kellen.potocsnak/OSQ Earner Analysis.ipynb,None,None,None,None
+/nfs/nfs_dsw_dca1_prod/carolina.oliveira/CD model/cd_model.ipynb,None,None,None,None
+/nfs/nfs_dsw_dca1_prod/scozzaro/pull_embeddings.ipynb,None,None,None,None
+/nfs/nfs_dsw_dca1_prod/jakeatlas/Miscellaneous/Gender Inference Model Evaluation - United States.ipynb,None,None,None,None
+/nfs/nfs_dsw_dca1_prod/irpa1/prod/merchant_classification/job1-Copy2.ipynb,None,None,None,None
+/nfs/nfs_dsw_dca1_prod/sanathkumar/minor/Stress-Detector-For-Depression/Sentiment Predictor for Stress Detection.ipynb,None,None,None,None
+/nfs/nfs_dsw_dca1_prod/hang.yin/Driver/DACT/Evaluation/US/DACT - NYC and Black.ipynb,None,None,None,None
+/nfs/nfs_dsw_dca1_prod/viswanathanc/RADAR-Rules-Notebook-Template.ipynb,None,None,None,None
+/nfs/nfs_dsw_dca1_prod/yamin.rios/Lead_scoring_ML/Lead_Scoring_mod_2.ipynb,None,None,None,None
+/nfs/nfs_dsw_dca1_prod/aguzma59/1_weird_science.ipynb,None,None,None,None
+/nfs/nfs_dsw_dca1_prod/brad.hicks/seat_belt_analysis/Attorney_Rep_GLM_Production/Rep_Scoring.ipynb,None,None,None,None
+/nfs/nfs_dsw_dca1_prod/anmol.khandelwal/BGC_TAGGING.ipynb,None,None,None,None
+/nfs/nfs_dsw_dca1_prod/andrea.cazarin/safety_latam_platform_access/morning_uploads/uploads_Mexico_ignore.ipynb,None,None,None,None
+/nfs/nfs_dsw_dca1_prod/yeqing/ma_studio/asl_pipeline_rollout_cloud.ipynb,None,None,None,None
+resume-screening-using-machine-learning,None,None,None,None
+/nfs/nfs_dsw_dca1_prod/amber.dhanwaria/PAN_dedupe_DF_final_script_Amber_Avlon.ipynb,None,None,None,None
+/nfs/nfs_dsw_dca1_prod/scozzaro/Untitled7.ipynb,None,None,None,None
+/nfs/nfs_dsw_dca1_prod/msah1/repo/marketplace_latam/EDI/11.segmentation/Behavioural/Behavioural Segmentation _ V2.ipynb,None,None,None,None
+/nfs/nfs_dsw_dca1_prod/zmarkovich/Quality Scores/VC_forwards/Code/gen_estimates.ipynb,None,None,None,None
+/nfs/nfs_dsw_dca1_prod/jakeatlas/Miscellaneous/[RiderID] Assess Prove Passive Verification for Safety Signal.ipynb,None,None,None,None
+/nfs/nfs_dsw_dca1_prod/artika.agrawal/DACH/Worst Performer analysis/Analysis_Worst_Offenders_new.ipynb,None,None,None,None
+/nfs/nfs_dsw_dca1_prod/apurvkeshri/gts_sentiment_analysis/email_audit_llm.ipynb,None,None,None,None
+/nfs/nfs_dsw_dca1_prod/jaryd/Defense/ML/iso_forest_scott.ipynb,None,None,None,None
+/nfs/nfs_dsw_dca1_prod/aspark47/Dora - Tiered QS/Matching sim scratchpad.ipynb,None,None,None,None
+/nfs/nfs_dsw_dca1_prod/andrea.cazarin/safety_latam_platform_access/escalations_automation/Untitled1.ipynb,None,None,None,None
+/nfs/nfs_dsw_dca1_prod/tkhand2/Detect-Facial-Features/run.ipynb,None,None,None,None
+ai-filtering-resume-eda,None,None,None,None
+predicting-hiring-decisions-in-recruitment,None,None,None,None
+do-you-deserve-to-be-hired,None,None,None,None
+hiring-decision-prediction,None,None,None,None
+01-resume-ranking,None,None,None,None
+/nfs/nfs_dsw_dca1_prod/archi/eats-feed-science/psm_hva_dsi/hva_stage_one_v0.ipynb,None,None,None,None
+/nfs/nfs_dsw_dca1_prod/syedruman/risk_files/cash_dns/spender_segmentation_v1.ipynb,None,None,None,None
+/nfs/nfs_dsw_dca1_prod/michael.kalish/archive/goc_ml/ml_bgc/ml_bgc_predict.ipynb,None,None,None,None
+/nfs/nfs_dsw_dca1_prod/rparsi/E2E/Jeff_sachin_meeting_feature_importrance.ipynb,None,None,None,None
+deact-1,None,None,None,None
+/nfs/nfs_dsw_phx2_prod/pgujje/SpenderID/DELOITTE/Spender ID XGB ML.ipynb,None,None,None,None
+access-2,None,None,None,None
+dispatch-1,None,None,None,None
+deact-2,None,None,None,None
+credit-approval-ml-project,None,None,None,None
+Loan Prediction,None,None,None,None
+modeling-recruitment-decisions-with-scikit-learn,None,None,None,None
+/nfs/nfs_dsw_dca1_prod/scozzaro/PHX_opensearch.ipynb,None,None,None,None
+dispatch-2,None,None,None,None
+loan-prediction-eda-x-2-anova-test-rf-97,None,None,None,None
+access-1,None,None,None,None
+/nfs/nfs_dsw_dca1_prod/karthik.vadhri/LLMs_Experimentation.ipynb,None,None,None,None
+/nfs/nfs_dsw_dca1_prod/anavic.valdes/TPH Methodology Mine - (without CPP and with AFCR ranking).ipynb,None,None,None,None
+recruitmentTargetsProject,None,None,None,None
+resume-screening-using-nlp-different-ml-algorithms,None,None,None,None
+/nfs/nfs_dsw_dca1_prod/apokorny/ssam_v2/normalized_partial_gini_index.ipynb,None,None,None,None
+/nfs/nfs_dsw_phx2_prod/chris.m/positioning/problem_formulation.ipynb,None,None,None,None
+/nfs/nfs_dsw_phx2_prod/chris.m/dop/spark_causal_eval.ipynb,None,None,None,None
